@@ -421,3 +421,26 @@ ANSUR_II = {
         "Age":"age",
     }
 }
+
+NHANES = {
+    "unit": "cm",
+    "demo_get_columns": [
+        'Respondent sequence number', 
+        'Gender', 
+        'Age in years at screening',
+        'Pregnancy status at exam',
+    ],
+    "renaming_dict": {
+        "Respondent sequence number":"ID",
+        "Gender":"gender",
+        "Age":"age",
+        "Weight (kg)":"weight",
+        "Head Circumference (cm)":"head circumference",
+        "Standing Height (cm)":"height",
+        "Upper Leg Length (cm)":"upper leg length",
+        "Upper Arm Length (cm)":"upper arm length",
+        "Arm Circumference (cm)":"bicep circumference",
+        "Waist Circumference (cm)":"waist circumference",
+        "Hip Circumference (cm)":"hip circumference",
+    }
+}

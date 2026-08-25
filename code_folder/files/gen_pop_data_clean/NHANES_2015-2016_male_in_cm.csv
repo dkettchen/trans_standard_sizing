@@ -1,4 +1,4 @@
-Respondent sequence number,Gender,Age,Weight (kg),Head Circumference (cm),Standing Height (cm),Upper Leg Length (cm),Upper Arm Length (cm),Arm Circumference (cm),Waist Circumference (cm)
+ID,gender,age,weight,head circumference,height,upper leg length,upper arm length,bicep circumference,waist circumference
 83732.0,M,60+,94.8,0.0,184.5,43.3,43.6,35.9,101.1
 83733.0,M,50-59,90.4,0.0,171.4,38.0,40.0,33.2,107.9
 83734.0,M,60+,83.4,0.0,170.1,35.6,37.0,31.0,116.5

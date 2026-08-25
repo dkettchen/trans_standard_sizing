@@ -34,6 +34,7 @@ this file cleans the raw data
 import os
 import pandas as pd
 from code_folder.lookup import gen_pop_folder, clean_gen_pop_folder
+from code_folder.src.parsing_gen_pop_data.column_lookup import NHANES as lookup
 
 # retrieve all files from folder
 
@@ -94,28 +95,9 @@ for folder in folders:
 
         ## rename and sort by demo data
         if data == "DEMO":
-            get_columns = [
-                'Respondent sequence number', 'Data release cycle',
-                'Interview/Examination status', 'Gender', 'Age in years at screening',
-                'Race/Hispanic origin',
-                'Race/Hispanic origin w/ NH Asian',
-                'Country of birth',
-                'Pregnancy status at exam',
-                'Full sample 2-year interview weight',
-                'Full sample 2-year MEC exam weight', 'Masked variance pseudo-stratum',
-                'Masked variance pseudo-PSU', 'Ratio of family income to poverty'
-            ]
+            df = df.get(lookup["demo_get_columns"])
 
-            min_get_columns = [
-                'Respondent sequence number', 
-                'Gender', 
-                'Age in years at screening',
-                'Pregnancy status at exam',
-            ]
-
-            df = df.get(min_get_columns)
-
-            # check which number is which gender
+            # to check which number is which gender
             # df["Pregnancy status at exam"] = df["Pregnancy status at exam"].apply(lambda x: None if x == 0 else x)
             # who_be_pregnant = df.groupby("Gender").count()["Pregnancy status at exam"]
             # # women seem to be number 2 in all of them
@@ -176,16 +158,13 @@ for folder in folders:
     # arm circ & waist circ (unspecified), and only in recent years hip circ 
     # -> no chest measurements rip
     data_df = data_df.get(get_columns)
+    data_df = data_df.reset_index().rename(columns=lookup["renaming_dict"]).set_index("ID", drop=True)
     data_df = data_df.dropna(how="any") # remove empty measurement responses
 
     for gender in ["female", "male"]:
         # separate by gender
-        gender_df = data_df.where(data_df["Gender"] == gender[0].upper()).dropna(how="all")
+        gender_df = data_df.where(data_df["gender"] == gender[0].upper()).dropna(how="all")
 
         # save data
-        gender_df.to_csv(f"{clean_gen_pop_folder}/NHANES_{start_year}-{end_year}_{gender}.csv")
-
-
-
-
+        gender_df.to_csv(f"{clean_gen_pop_folder}/NHANES_{start_year}-{end_year}_{gender}_in_{lookup["unit"]}.csv")
 
