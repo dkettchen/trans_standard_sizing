@@ -72,7 +72,7 @@ def clean_ANSUR():
                     df[col] = df[col] / 10
 
             # print to a new file
-            df.to_csv(f"{clean_gen_pop_folder}/ANSUR_{year}_{gender}.csv", index=False)
+            df.to_csv(f"{clean_gen_pop_folder}/ANSUR_{year}_{gender}_in_{ref["unit"]}.csv", index=False)
 
 if __name__ == "__main__":
     clean_ANSUR()

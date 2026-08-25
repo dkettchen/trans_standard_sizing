@@ -1,6 +1,7 @@
 """lookup for column names and what they refer to in different datasets"""
 
 ANSUR_I = {
+    "unit": "cm",
     "all":[
         "SUBJECT_NUMBER", # ID
         "AB-EXT-DEPTH-SIT", # abdominal extension depth, sitting
@@ -244,6 +245,7 @@ ANSUR_I = {
     }
 }
 ANSUR_II = {
+    "unit": "cm",
     "all": [
         "subjectid", # 
         "abdominalextensiondepthsitting", # 
