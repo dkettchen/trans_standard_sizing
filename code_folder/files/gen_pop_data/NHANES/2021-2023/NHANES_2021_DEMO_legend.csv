@@ -1,0 +1,27 @@
+1,SEQN,Numeric,8,,,Respondent sequence number
+2,SDDSRVYR,Numeric,8,,,Data release cycle
+3,RIDSTATR,Numeric,8,,,Interview/Examination status
+4,RIAGENDR,Numeric,8,,,Gender
+5,RIDAGEYR,Numeric,8,,,Age in years at screening
+6,RIDAGEMN,Numeric,8,,,Age in months at screening - 0 to 24 mos
+7,RIDRETH1,Numeric,8,,,Race/Hispanic origin
+8,RIDRETH3,Numeric,8,,,Race/Hispanic origin w/ NH Asian
+9,RIDEXMON,Numeric,8,,,Six-month time period
+10,RIDEXAGM,Numeric,8,,,Age in months at exam - 0 to 19 years
+11,DMQMILIZ,Numeric,8,,,Served active duty in US Armed Forces
+12,DMDBORN4,Numeric,8,,,Country of birth
+13,DMDYRUSR,Numeric,8,,,Length of time in US
+14,DMDEDUC2,Numeric,8,,,Education level - Adults 20+
+15,DMDMARTZ,Numeric,8,,,Marital status
+16,RIDEXPRG,Numeric,8,,,Pregnancy status at exam
+17,DMDHHSIZ,Numeric,8,,,Total number of people in the Household
+18,DMDHRGND,Numeric,8,,,HH ref persons gender
+19,DMDHRAGZ,Numeric,8,,,HH ref persons age in years
+20,DMDHREDZ,Numeric,8,,,HH ref persons education level
+21,DMDHRMAZ,Numeric,8,,,HH ref persons marital status
+22,DMDHSEDZ,Numeric,8,,,HH ref persons spouses education level
+23,WTINT2YR,Numeric,8,20.6,,Full sample 2-year interview weight
+24,WTMEC2YR,Numeric,8,20.6,,Full sample 2-year MEC exam weight
+25,SDMVSTRA,Numeric,8,,,Masked variance pseudo-stratum
+26,SDMVPSU,Numeric,8,,,Masked variance pseudo-PSU
+27,INDFMPIR,Numeric,8,,,Ratio of family income to poverty

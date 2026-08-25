@@ -1,0 +1,29 @@
+1,SEQN,Numeric,8,,,Respondent sequence number
+2,SDDSRVYR,Numeric,8,,,Data release cycle
+3,RIDSTATR,Numeric,8,,,Interview/Examination status
+4,RIAGENDR,Numeric,8,,,Gender
+5,RIDAGEYR,Numeric,8,,,Age in years at screening
+6,RIDAGEMN,Numeric,8,,,Age in months at screening - 0 to 24 mos
+7,RIDRETH1,Numeric,8,,,Race/Hispanic origin
+8,RIDRETH3,Numeric,8,,,Race/Hispanic origin w/ NH Asian
+9,RIDEXMON,Numeric,8,,,Six month time period
+10,DMDBORN4,Numeric,8,,,Country of birth
+11,DMDYRUSZ,Numeric,8,,,Length of time in US
+12,DMDEDUC2,Numeric,8,,,Education level - Adults 20+
+13,DMDMARTZ,Numeric,8,,,Marital status
+14,RIDEXPRG,Numeric,8,,,Pregnancy status at exam
+15,SIALANG,Numeric,8,,,Language of SP Interview
+16,SIAPROXY,Numeric,8,,,Proxy used in SP Interview?
+17,SIAINTRP,Numeric,8,,,Interpreter used in SP Interview?
+18,FIALANG,Numeric,8,,,Language of Family Interview
+19,FIAPROXY,Numeric,8,,,Proxy used in Family Interview?
+20,FIAINTRP,Numeric,8,,,Interpreter used in Family Interview?
+21,MIALANG,Numeric,8,,,Language of MEC Interview
+22,MIAPROXY,Numeric,8,,,Proxy used in MEC Interview?
+23,MIAINTRP,Numeric,8,,,Interpreter used in MEC Interview?
+24,AIALANGA,Numeric,8,,,Language of ACASI Interview
+25,WTINTPRP,Numeric,8,15.6,15.6,Full sample interview weight
+26,WTMECPRP,Numeric,8,15.6,15.6,Full sample MEC exam weight
+27,SDMVPSU,Numeric,8,,,Masked variance pseudo-PSU
+28,SDMVSTRA,Numeric,8,,,Masked variance pseudo-stratum
+29,INDFMPIR,Numeric,8,,,Ratio of family income to poverty

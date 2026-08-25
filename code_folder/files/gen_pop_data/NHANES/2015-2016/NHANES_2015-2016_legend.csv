@@ -1,0 +1,26 @@
+1,SEQN,Numeric,8,,,Respondent sequence number
+2,BMDSTATS,Numeric,8,,,Body Measures Component Status Code
+3,BMXWT,Numeric,8,,,Weight (kg)
+4,BMIWT,Numeric,8,,,Weight Comment
+5,BMXRECUM,Numeric,8,,,Recumbent Length (cm)
+6,BMIRECUM,Numeric,8,,,Recumbent Length Comment
+7,BMXHEAD,Numeric,8,,,Head Circumference (cm)
+8,BMIHEAD,Numeric,8,,,Head Circumference Comment
+9,BMXHT,Numeric,8,,,Standing Height (cm)
+10,BMIHT,Numeric,8,,,Standing Height Comment
+11,BMXBMI,Numeric,8,,,Body Mass Index (kg/m**2)
+12,BMDBMIC,Numeric,8,,,BMI Category - Children/Youth
+13,BMXLEG,Numeric,8,,,Upper Leg Length (cm)
+14,BMILEG,Numeric,8,,,Upper Leg Length Comment
+15,BMXARML,Numeric,8,,,Upper Arm Length (cm)
+16,BMIARML,Numeric,8,,,Upper Arm Length Comment
+17,BMXARMC,Numeric,8,,,Arm Circumference (cm)
+18,BMIARMC,Numeric,8,,,Arm Circumference Comment
+19,BMXWAIST,Numeric,8,,,Waist Circumference (cm)
+20,BMIWAIST,Numeric,8,,,Waist Circumference Comment
+21,BMXSAD1,Numeric,8,,,Sagittal Abdominal Diameter 1st (cm)
+22,BMXSAD2,Numeric,8,,,Sagittal Abdominal Diameter 2nd (cm)
+23,BMXSAD3,Numeric,8,,,Sagittal Abdominal Diameter 3rd (cm)
+24,BMXSAD4,Numeric,8,,,Sagittal Abdominal Diameter 4th (cm)
+25,BMDAVSAD,Numeric,8,,,Average Sagittal Abdominal Diameter (cm)
+26,BMDSADCM,Numeric,8,,,Sagittal Abdominal Diameter Comment

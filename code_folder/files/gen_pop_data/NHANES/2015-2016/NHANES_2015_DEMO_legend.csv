@@ -1,0 +1,47 @@
+1,SEQN,Numeric,8,,,Respondent sequence number
+2,SDDSRVYR,Numeric,8,,,Data release cycle
+3,RIDSTATR,Numeric,8,,,Interview/Examination status
+4,RIAGENDR,Numeric,8,,,Gender
+5,RIDAGEYR,Numeric,8,,,Age in years at screening
+6,RIDAGEMN,Numeric,8,,,Age in months at screening - 0 to 24 mos
+7,RIDRETH1,Numeric,8,,,Race/Hispanic origin
+8,RIDRETH3,Numeric,8,,,Race/Hispanic origin w/ NH Asian
+9,RIDEXMON,Numeric,8,,,Six month time period
+10,RIDEXAGM,Numeric,8,,,Age in months at exam - 0 to 19 years
+11,DMQMILIZ,Numeric,8,,,Served active duty in US Armed Forces
+12,DMQADFC,Numeric,8,,,Served in a foreign country
+13,DMDBORN4,Numeric,8,,,Country of birth
+14,DMDCITZN,Numeric,8,,,Citizenship status
+15,DMDYRSUS,Numeric,8,,,Length of time in US
+16,DMDEDUC3,Numeric,8,,,Education level - Children/Youth 6-19
+17,DMDEDUC2,Numeric,8,,,Education level - Adults 20+
+18,DMDMARTL,Numeric,8,,,Marital status
+19,RIDEXPRG,Numeric,8,,,Pregnancy status at exam
+20,SIALANG,Numeric,8,,,Language of SP Interview
+21,SIAPROXY,Numeric,8,,,Proxy used in SP Interview?
+22,SIAINTRP,Numeric,8,,,Interpreter used in SP Interview?
+23,FIALANG,Numeric,8,,,Language of Family Interview
+24,FIAPROXY,Numeric,8,,,Proxy used in Family Interview?
+25,FIAINTRP,Numeric,8,,,Interpreter used in Family Interview?
+26,MIALANG,Numeric,8,,,Language of MEC Interview
+27,MIAPROXY,Numeric,8,,,Proxy used in MEC Interview?
+28,MIAINTRP,Numeric,8,,,Interpreter used in MEC Interview?
+29,AIALANGA,Numeric,8,,,Language of ACASI Interview
+30,DMDHHSIZ,Numeric,8,,,Total number of people in the Household
+31,DMDFMSIZ,Numeric,8,,,Total number of people in the Family
+32,DMDHHSZA,Numeric,8,,,# of children 5 years or younger in HH
+33,DMDHHSZB,Numeric,8,,,# of children 6-17 years old in HH
+34,DMDHHSZE,Numeric,8,,,# of adults 60 years or older in HH
+35,DMDHRGND,Numeric,8,,,HH ref person's gender
+36,DMDHRAGE,Numeric,8,,,HH ref person's age in years
+37,DMDHRBR4,Numeric,8,,,HH ref person's country of birth
+38,DMDHREDU,Numeric,8,,,HH ref person's education level
+39,DMDHRMAR,Numeric,8,,,HH ref person's marital status
+40,DMDHSEDU,Numeric,8,,,HH ref person's spouse's education level
+41,WTINT2YR,Numeric,8,,,Full sample 2 year interview weight
+42,WTMEC2YR,Numeric,8,,,Full sample 2 year MEC exam weight
+43,SDMVPSU,Numeric,8,,,Masked variance pseudo-PSU
+44,SDMVSTRA,Numeric,8,,,Masked variance pseudo-stratum
+45,INDHHIN2,Numeric,8,,,Annual household income
+46,INDFMIN2,Numeric,8,,,Annual family income
+47,INDFMPIR,Numeric,8,,,Ratio of family income to poverty
