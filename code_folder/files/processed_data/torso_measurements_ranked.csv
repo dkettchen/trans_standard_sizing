@@ -1,0 +1,41 @@
+,biggest,middle,smallest,count,%,study,year,gender
+2,hip,chest,waist,27,71.05,TSS,2026,transmasc - top surgery
+4,hip,waist,chest,6,15.79,TSS,2026,transmasc - top surgery
+1,chest & hip,chest & hip,waist,2,5.26,TSS,2026,transmasc - top surgery
+0,chest,hip,waist,1,2.63,TSS,2026,transmasc - top surgery
+3,hip,chest & waist,chest & waist,1,2.63,TSS,2026,transmasc - top surgery
+5,waist,hip,chest,1,2.63,TSS,2026,transmasc - top surgery
+3,hip,chest,waist,8,61.54,TSS,2026,transmasc - no top surgery
+2,chest & hip,chest & hip,waist,3,23.08,TSS,2026,transmasc - no top surgery
+0,chest,hip,waist,1,7.69,TSS,2026,transmasc - no top surgery
+1,chest,waist & hip,waist & hip,1,7.69,TSS,2026,transmasc - no top surgery
+2,hip,chest,waist,21,70.0,TSS,2026,transfemme
+0,chest,hip,waist,7,23.33,TSS,2026,transfemme
+1,chest,waist & hip,waist & hip,1,3.33,TSS,2026,transfemme
+3,hip,waist,chest,1,3.33,TSS,2026,transfemme
+0,chest,hip,waist,2861,70.09,ANSUR,2012,male
+4,hip,chest,waist,786,19.26,ANSUR,2012,male
+1,chest,waist,hip,324,7.94,ANSUR,2012,male
+6,waist,chest,hip,36,0.88,ANSUR,2012,male
+5,hip,waist,chest,27,0.66,ANSUR,2012,male
+3,chest & hip,chest & hip,waist,19,0.47,ANSUR,2012,male
+2,chest,waist & hip,waist & hip,17,0.42,ANSUR,2012,male
+8,waist,hip,chest,9,0.22,ANSUR,2012,male
+9,waist & hip,waist & hip,chest,2,0.05,ANSUR,2012,male
+7,waist,chest & hip,chest & hip,1,0.02,ANSUR,2012,male
+3,hip,chest,waist,1671,84.14,ANSUR,2012,female
+0,chest,hip,waist,189,9.52,ANSUR,2012,female
+5,hip,waist,chest,101,5.09,ANSUR,2012,female
+1,chest,waist,hip,7,0.35,ANSUR,2012,female
+2,chest & hip,chest & hip,waist,7,0.35,ANSUR,2012,female
+8,waist,hip,chest,6,0.3,ANSUR,2012,female
+6,waist,chest,hip,3,0.15,ANSUR,2012,female
+4,hip,chest & waist,chest & waist,1,0.05,ANSUR,2012,female
+7,waist,chest & hip,chest & hip,1,0.05,ANSUR,2012,female
+0,chest,hip,waist,1007,56.76,ANSUR,1988,male
+3,hip,chest,waist,754,42.5,ANSUR,1988,male
+2,chest & hip,chest & hip,waist,12,0.68,ANSUR,1988,male
+1,chest,waist,hip,1,0.06,ANSUR,1988,male
+2,hip,chest,waist,1988,90.04,ANSUR,1988,female
+0,chest,hip,waist,213,9.65,ANSUR,1988,female
+1,chest & hip,chest & hip,waist,7,0.32,ANSUR,1988,female
