@@ -59,12 +59,17 @@ def check_against_standard_dev(input_df:pd.DataFrame, print_what_is_removed:bool
                 # check any values that are outside of standard dev:
                     # x4 seems to catch all the obviously incorrect ones 
                     # while leaving the ones I suspect to be real ones
-                min_val = col_avg - stan_dev*4
-                max_val = col_avg + stan_dev*4
+                if "hip circumference" in col:
+                    multiplier = 3  # make sure we catch the 65 hip we want to exclude too 
+                                    # bc even if it's real it's too far out to be useful
+                else: multiplier = 4
+                min_val = col_avg - stan_dev*multiplier
+                max_val = col_avg + stan_dev*multiplier
 
                 outliers = col_srs.where(
                     (col_srs < min_val) | (col_srs > max_val)
                 )
+
                 # if there were such outliers
                 if len(outliers.dropna()) > 0:
                     # check each value
@@ -79,7 +84,8 @@ def check_against_standard_dev(input_df:pd.DataFrame, print_what_is_removed:bool
 
                         # check if the flagged measurement was already marked as proportionally sound
                         if col in torso_meas and (outlier_responses["TORSO_MEASUREMENTS"].unique()) == [True]:
-                            continue
+                            if not ("hip circumference" in col and value < 70):
+                                continue
                         elif col in torso_dist and (outlier_responses["TORSO_DISTANCES"].unique()) == [True]:
                             continue
                         elif col in [ # measurements that have been checked
