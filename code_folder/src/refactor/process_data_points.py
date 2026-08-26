@@ -1,5 +1,5 @@
 from code_folder.src.refactor.read_clean_data import read_all_data
-from code_folder.src.refactor.biggest_measurement import ranked_torso_measurements
+from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
