@@ -116,8 +116,8 @@ def ranked_torso_measurements(all_data):
                 if gender not in ["male", "female", "transmasc - no top surgery", "transmasc - top surgery", "transfemme"]:
                     continue
 
-                # unpack data
-                df = all_data[study][year][gender]
+                # unpack data & drop any empty columns
+                df = all_data[study][year][gender].dropna(how="all", axis=1)
                 if "transmasc" in gender: # excluding this value here for now until we can fix it in cleaning
                     df = df.mask(df["hip circumference (REQUIRED)"] == 65).dropna(how="all")
 
@@ -125,9 +125,10 @@ def ranked_torso_measurements(all_data):
                 chest = None
                 for col_name in [
                     "chest circumference",
-                    "chest circumference (post-op or binder)", # transmasc data
+                    "binder circumference", # transmasc data
+                    "post-op chest circumference", # transmasc data
                     "bust circumference",
-                    'bust circumference (standing/no binder)', # transfemme data
+                    'bust circumference (standing)', # transfemme data
                 ]:
                     if col_name in df.columns:
                         chest = col_name
