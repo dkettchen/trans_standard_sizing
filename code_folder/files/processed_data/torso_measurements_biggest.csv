@@ -1,13 +1,14 @@
 biggest,count,%,study,year,gender
-hip,34,89.47,TSS,2026,transmasc - top surgery
-chest & hip,2,5.26,TSS,2026,transmasc - top surgery
-chest,1,2.63,TSS,2026,transmasc - top surgery
-waist,1,2.63,TSS,2026,transmasc - top surgery
-hip,8,61.54,TSS,2026,transmasc - no top surgery
-chest & hip,3,23.08,TSS,2026,transmasc - no top surgery
-chest,2,15.38,TSS,2026,transmasc - no top surgery
-hip,22,73.33,TSS,2026,transfemme
-chest,8,26.659999999999997,TSS,2026,transfemme
+hip,44,89.8,TSS,2026,transmasc - top surgery
+chest,2,4.08,TSS,2026,transmasc - top surgery
+chest & hip,2,4.08,TSS,2026,transmasc - top surgery
+waist,1,2.04,TSS,2026,transmasc - top surgery
+hip,10,66.67,TSS,2026,transmasc - no top surgery
+chest & hip,3,20.0,TSS,2026,transmasc - no top surgery
+chest,2,13.34,TSS,2026,transmasc - no top surgery
+hip,32,76.19000000000001,TSS,2026,transfemme
+chest,9,21.43,TSS,2026,transfemme
+chest & hip,1,2.38,TSS,2026,transfemme
 chest,3202,78.45,ANSUR,2012,male
 hip,813,19.92,ANSUR,2012,male
 waist,46,1.12,ANSUR,2012,male
