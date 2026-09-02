@@ -1,5 +1,6 @@
 from code_folder.src.refactor.read_clean_data import read_all_data
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
+from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
@@ -17,8 +18,11 @@ data = read_all_data()
 
 # what is people's biggest, middlest and smallest torso measurement
 ranked_torso_measurements(data)
+    # creates 4 files with the following naming format: torso_measurements_{specific info}.csv
+    # in processed files folder
 
 # chest measurements for transmascs
+transmasc_chest_comparison(data)
     # only transmasc data
     # need to differentiate columns between post-op, pre-op binder & pre-op no binder
     # also underbust for comparison

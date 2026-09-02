@@ -51,6 +51,8 @@ def read_all_data():
     """
     reads in all clean data 
 
+    separates and renames trans chest measurement columns as needed
+
     returns a dict in same format as CLEAN_MEAS_FILEPATHS except with dfs instead of filepaths
     """
     data = deepcopy(CLEAN_MEAS_FILEPATHS)
