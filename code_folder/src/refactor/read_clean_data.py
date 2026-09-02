@@ -1,6 +1,7 @@
 import os
 import pandas as pd
 from copy import deepcopy
+from code_folder.src.refactor.rename_and_separate_chest_measurements import separate_transmasc_chests, rename_bust
 
 # get all relevant cleaned files
 TSS_FOLDER = "code_folder/files/separated_data"
@@ -76,8 +77,10 @@ def read_all_data():
 
                 # add differentiated columns for transmasc chest measurements
                 if gender == "transmasc":
-                    df["binder"] = df["chest circumference (post-op or binder)"].where(df["top surgery"] == "No")
-                    df["post-op chest"] = df["chest circumference (post-op or binder)"].where(df["top surgery"] == "Yes")
+                    df = separate_transmasc_chests(df)
+                # rename bust circumference for trans data
+                if "trans" in gender:
+                    df = rename_bust(df, gender)
 
                 data[study][year][gender] = df
 
