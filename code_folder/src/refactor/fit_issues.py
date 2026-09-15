@@ -1,5 +1,4 @@
 import pandas as pd
-import os
 from re import sub
 from code_folder.lookup import processed_data_folder
 TSS_FOLDER = "code_folder/files/separated_data"
@@ -17,13 +16,6 @@ def get_fit_issues(meas_data:dict):
     and one file of the height ranges for both directions that were used
     """
 
-    # TODO refactor get all data func to work for all data, not just meas data
-    fit_issues_filepaths = {
-        "TSS": {
-            2026: {file[19:-4].lower(): f"{TSS_FOLDER}/{file}" for file in os.listdir(TSS_FOLDER) if "standard_sizing_qs" in file}
-        }
-    }
-
     collector = {
         "heights": {},
         "issues_reported": {},
@@ -33,7 +25,7 @@ def get_fit_issues(meas_data:dict):
     for direction in ["transmasc", "transfemme"]:
 
         # also read in fit issues data
-        fit_issues = pd.read_csv(fit_issues_filepaths["TSS"][2026][direction], index_col="Timestamp")
+        fit_issues = meas_data["TSS"][2026]["standard_sizing"][direction]
         # get fit issue columns
         fit_issues = fit_issues.get(
             [c for c in fit_issues.columns if "fit issue" in c]
@@ -44,7 +36,7 @@ def get_fit_issues(meas_data:dict):
         })
 
         # add height data
-        fit_issues["height"] = meas_data["TSS"][2026][direction]["height (REQUIRED)"]
+        fit_issues["height"] = meas_data["TSS"][2026]["measurements"][direction]["height (REQUIRED)"]
 
         collector["heights"][direction] = {}
         collector["issues_reported"][direction] = {}

@@ -109,15 +109,12 @@ def ranked_torso_measurements(all_data):
         for year in all_data[study]:
             data[study][year] = {}
             averages[study][year] = {}
-            for gender in all_data[study][year]:
-
-                # start & end years are in there too for nhanes 
-                # & we want to select which transmasc data we are using
-                if gender not in ["male", "female", "transmasc - no top surgery", "transmasc - top surgery", "transfemme"]:
+            for gender in all_data[study][year]["measurements"]:
+                if gender == "transmasc": # exclude general transmasc data, we want the separated groups
                     continue
 
                 # unpack data & drop any empty columns
-                df = all_data[study][year][gender].dropna(how="all", axis=1)
+                df = all_data[study][year]["measurements"][gender].dropna(how="all", axis=1)
                 if "transmasc" in gender: # excluding this value here for now until we can fix it in cleaning
                     df = df.mask(df["hip circumference (REQUIRED)"] == 65).dropna(how="all")
 

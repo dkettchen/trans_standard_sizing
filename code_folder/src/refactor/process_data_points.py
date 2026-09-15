@@ -1,4 +1,4 @@
-from code_folder.src.refactor.read_clean_data import read_all_data
+from code_folder.src.refactor.read_all_data import read_all_data
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
 from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
 from code_folder.src.refactor.fit_issues import get_fit_issues

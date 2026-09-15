@@ -74,7 +74,7 @@ def transmasc_chest_comparison(data:dict):
         # get relevant data
         if data_case == "post-op chest": yn = ""
         else: yn = "no "
-        surgery = data["TSS"][2026][f"transmasc - {yn}top surgery"]
+        surgery = data["TSS"][2026]["measurements"][f"transmasc - {yn}top surgery"]
 
         # make sure required columns weren't removed by cleaning 
         # to ensure averages will be correctly calculated for full data

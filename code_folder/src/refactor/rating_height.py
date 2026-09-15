@@ -13,17 +13,10 @@ def rating_height(data):
     the files are in the processed data folder and labelled: height_ratings_{direction}.csv
     """
 
-    # TODO refactor get all data func to work for all data, not just meas data
-    demo_filepaths = {
-        "TSS": {
-            2026: {file[15:-4].lower(): f"{TSS_FOLDER}/{file}" for file in os.listdir(TSS_FOLDER) if "demographic_qs" in file}
-        }
-    }
-
     for direction in ["transmasc", "transfemme"]:
         
         # also read in demo data
-        demo = pd.read_csv(demo_filepaths["TSS"][2026][direction], index_col="Timestamp")
+        demo = data["TSS"][2026]["demo"][direction]
         # get height rating columns
         demo = demo.get(
             [c for c in demo.columns if "extra" in c]
@@ -31,7 +24,7 @@ def rating_height(data):
 
         rating = pd.DataFrame(index=demo.index, columns=["afab", "amab", "height"])
         # add height data
-        demo["height"] = data["TSS"][2026][direction]["height (REQUIRED)"]
+        demo["height"] = data["TSS"][2026]["measurements"][direction]["height (REQUIRED)"]
         rating["height"] = demo["height"]
 
         def get_rating(row, direction, agab):
