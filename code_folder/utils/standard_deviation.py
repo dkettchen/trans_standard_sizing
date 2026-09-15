@@ -1,21 +1,26 @@
 from statistics import mean
-from math import sqrt
+from math import sqrt, isnan
 
-# ✅ TESTED
+# ✅ TESTED # TODO retest/add tests
 def standard_deviation(list_of_nums:list[float|int]):
     """
     calculates the standard deviation of the given list of numbers
     """
+    # TODO input checking
+    
+    # make sure there are no nan values
+    clean_list = [num for num in list_of_nums if not isnan(num)]
+
     if len(list_of_nums) == 0:
         raise ValueError("List must contain at least one value.")
 
     # calculate mean of numbers
-    avg = mean(list_of_nums)
+    avg = mean(clean_list)
 
     variance_nums = []
 
     # for each number
-    for num in list_of_nums:
+    for num in clean_list:
         # substract mean
         diff = num - avg
 
