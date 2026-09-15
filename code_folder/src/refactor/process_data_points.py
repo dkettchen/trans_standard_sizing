@@ -2,6 +2,7 @@ from code_folder.src.refactor.read_clean_data import read_all_data
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
 from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
 from code_folder.src.refactor.fit_issues import get_fit_issues
+from code_folder.src.refactor.rating_height import rating_height
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
@@ -45,9 +46,10 @@ get_fit_issues(data)
     # and a file of the average number of fit issues for each direction's total & categories
 
 # rating height
-    # only trans data
-        # -> can save as a separate file 
-        # bc we need to do some organising of the data & it's only like 4 columns total
+rating_height(data)
+    # two files, one for each direction with 
+    # how people rated themselves by afab & amab standards (short, average, tall)
+    # and their actual height to compare
 
 # suggestions
     # only trans data
