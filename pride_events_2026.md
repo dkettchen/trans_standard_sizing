@@ -11,10 +11,11 @@ In summer of 2026, I plan on attending a variety of pride events across the UK (
 **Sat 25 Jul - 🚶‍♂️ Trans Pride London** ✅ <br>
 **Sun 26 Jul - 🎪🪑 Stockport Pride (Greater Manchester)** ✅ <br>
 **Sat 01 Aug - 🚶‍♂️ Trans Pride Manchester** ✅ <br>
-**Sat 29, Sun 30, Mon 31 Aug - 🎪🪑 Manchester Village Pride** ✅
+**Sat 29, Sun 30, Mon 31 Aug - 🎪🪑 Manchester Village Pride** ✅ <br>
+**Sun 20 Sep - 🚶‍♂️ Trans Pride Liverpool** ✅
 
 ### Upcoming events:
-**Sun 20 Sep - 🚶‍♂️ Trans Pride Liverpool**
+(Pride season 2026 is done now! Look forward to next year's events - to be announced)
 
 🎪🪑 = A stall (staffed with myself and some friends) where you can come and get measured <br>
 🚶‍♂️ = Catch me (and friends) walking around with a sign and handing out flyers and measuring tapes
