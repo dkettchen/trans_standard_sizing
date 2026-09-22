@@ -3,6 +3,7 @@ from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_meas
 from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
 from code_folder.src.refactor.fit_issues import get_fit_issues
 from code_folder.src.refactor.rating_height import rating_height
+from code_folder.src.refactor.suggestions import parse_suggestions
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
@@ -52,6 +53,7 @@ rating_height(data)
     # and their actual height to compare
 
 # suggestions
+parse_suggestions(data, print_info=True)
     # only trans data
     # count relevant items
         # -> save as new file
