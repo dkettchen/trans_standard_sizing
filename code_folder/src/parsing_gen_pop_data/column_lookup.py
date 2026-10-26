@@ -446,3 +446,182 @@ NHANES = {
         "Hip Circumference (cm)":"hip circumference",
     }
 }
+
+CAESAR = {
+    "unit": "cm",
+    "all": [
+        'Gender', 
+        'Recorder', 
+        'Measurer', 
+        'Age', 
+        'Race', 
+        'Reported Height', 
+        'Reported Weight', 
+        'Acromial Height, Sitting', 
+        'Ankle Circumference', 
+        'Spine-to-Shoulder', 
+        'Spine-to-Elbow', 
+        'Arm Length (Spine to Wrist)', 
+        'Shoulder to Wrist', 
+        'Shoulder to Elbow', 
+        'Armscye Circumference', 
+        'Bizygomatic Breadth', 
+        'Chest Circumference', 
+        'Chest Circumference Under Bust', 
+        'Buttock-Knee Length', 
+        'Chest Girth at Scye', 
+        'Crotch Height', 
+        'Elbow Height, Sitting', 
+        'Eye Height, Sitting', 
+        'Face Length', 
+        'Foot Length', 
+        'Hand Circumference', 
+        'Hand Length', 
+        'Head Breadth', 
+        'Head Circumference', 
+        'Head Length', 
+        'Hip Breadth, Sitting', 
+        'Hip Circumference, Maximum', 
+        'Hip Circ Max Height', 
+        'Knee Height', 
+        'Neck Base Circumference', 
+        'Shoulder Breadth', 
+        'Sitting Height', 
+        'Stature', 
+        'Subscapular Skinfold', 
+        'Thigh Circumference', 
+        'Thigh Circumference Max Sitting', 
+        'Thumb Tip Reach', 
+        'TTR 1', 
+        'TTR 2', 
+        'TTR 3', 
+        'Triceps Skinfold', 
+        'Total Crotch Length', 
+        'Vertical Trunk Circumference', 
+        'Waist Circumference, Pref', 
+        'Waist Front Length', 
+        'Waist Height, Preferred', 
+        'Weight', 
+        'BMI', 
+        'SH/S', 
+        'Waist/Hip', 
+        'Chest/Waist',
+        'Acromial Ht Stand Lt', 
+        'Acromial Ht Stand Rt', 
+        'Acromion-Radiale Len Lt', 
+        'Acromion-Radiale Len Rt', 
+        'Ankle Ht Lt (Malleolus, Lateral)', 
+        'Ankle Ht Rt (Malleolus, Lateral)', 
+        'Arm Inseam Lt', 
+        'Arm Inseam Rt', 
+        'Axilla Ht Lt', 
+        'Axilla Ht Rt', 
+        'Biacromial Brth', 
+        'Bicristale Brth', 
+        'Bigonial Brth', 
+        'Bispinous Brth', 
+        'Bitragion Brth', 
+        'Bitrochanteric Brth Stand', 
+        'Bustpoint Brth', 
+        'Cervicale Ht', 
+        'Chest Ht Stand', 
+        'Elbow Ht Stand Lt', 
+        'Elbow Ht Stand Rt', 
+        'Foot Brth Lt', 
+        'Foot Brth Rt', 
+        'Infraorbitale Ht Lt Stand', 
+        'Infraorbitale Ht Rt Stand', 
+        'Inter-pupillary Dst', 
+        'Interscye Dst Stand', 
+        'Knee Ht Stand Lt', 
+        'Knee Ht Stand Rt', 
+        'Malleolus Med Lt', 
+        'Malleolus Med Rt', 
+        'Neck Ht', 
+        'Radiale-Stylion Len Lt', 
+        'Radiale-Stylion Len Rt', 
+        'Sellion Supramenton', 
+        'Sleeve Outseam Len Lt', 
+        'Sleeve Outseam Len Rt', 
+        'Sphyrion Ht Lt', 
+        'Sphyrion Ht Rt', 
+        'Suprasternale Ht', 
+        'Trochanterion Ht Lt', 
+        'Trochanterion Ht Rt', 
+        'Waist Back',
+    ],
+    "to_compare": [
+        "Subject Number",
+        'Gender', 
+        'Age', 
+        # 'Race', 
+        'Reported Weight', 
+        'Ankle Circumference', 
+        'Shoulder to Wrist',
+        'Shoulder to Elbow',
+        'Armscye Circumference',
+        'Chest Circumference', # chest circ
+        'Chest Circumference Under Bust', # underbust
+        'Chest Girth at Scye', # overbust
+        'Crotch Height', # inseam??
+        'Elbow Height, Sitting', # from seat to elbow/waist
+        'Hand Circumference', # without thumb
+        'Head Circumference', 
+        'Hip Circumference, Maximum', # hip circumference
+        # 'Hip Circ Max Height', # distance hip circ to floor
+        'Knee Height', 
+        'Neck Base Circumference', # base of neck
+        'Shoulder Breadth', 
+        'Stature', # height
+        'Thigh Circumference', # thigh circumference
+        'Total Crotch Length', # crotch length
+        'Waist Circumference, Pref', 
+        'Waist Front Length', # clavicle to waist
+        'Waist Height, Preferred', # outseam?
+        'Weight', 
+        'BMI', 
+        'SH/S', 
+        'Waist/Hip', 
+        'Chest/Waist',
+        'Ankle Ht Lt (Malleolus, Lateral)', # ankle height
+        'Ankle Ht Rt (Malleolus, Lateral)', 
+        'Biacromial Brth', # shoulder width front ??
+        'Bustpoint Brth', # bust point distance
+        'Cervicale Ht', # nape to floor
+        'Interscye Dst Stand', # back width
+        'Knee Ht Stand Lt', # knee to floor
+        'Knee Ht Stand Rt',  
+        'Sleeve Outseam Len Lt', # arm length
+        'Sleeve Outseam Len Rt', 
+        'Waist Back', # nape to waist
+    ],
+    "renaming_dict": {
+        "Subject Number":"ID",
+        'Gender':"gender", 
+        'Age':"age", 
+        'Reported Weight':"weight", 
+        'Chest Circumference Under Bust':"underbust circumference", # underbust
+        'Chest Girth at Scye':"overbust", # overbust
+        'Crotch Height':"inseam", # inseam??
+        'Elbow Height, Sitting':"crotch height", # from seat to elbow/waist
+        'Hip Circumference, Maximum':"hip circumference", # hip circumference
+        'Neck Base Circumference':"base of neck circumference", # base of neck
+        'Shoulder Breadth':"shoulder width", 
+        'Stature':"height", # height
+        'Total Crotch Length':"crotch depth", # crotch length
+        'Waist Circumference, Pref':"waist circumference", # preferred -> ??? 
+        'Waist Front Length':"distance from clavicle to waist (front)", # clavicle to waist
+        'Waist Height, Preferred':"outseam (preferred waist)", # outseam?
+        'Ankle Ht Lt (Malleolus, Lateral)':"ankle height (left)", # ankle height
+        'Ankle Ht Rt (Malleolus, Lateral)':"ankle height (right)", 
+        'Biacromial Brth':"shoulder width (front)", # shoulder width front ??
+        'Bustpoint Brth':"nipple/bust point distance", # bust point distance
+        'Cervicale Ht':"nape to floor", # nape to floor
+        'Interscye Dst Stand':"back width", # back width
+        'Knee Ht Stand Lt':"knee height (left)", # knee to floor
+        'Knee Ht Stand Rt':"knee height (right)",  
+        'Sleeve Outseam Len Lt':"arm length (left)", # arm length
+        'Sleeve Outseam Len Rt':"arm length (right)", 
+        'Waist Back':"distance from nape of the neck to waist (back)", # nape to waist
+    }
+}

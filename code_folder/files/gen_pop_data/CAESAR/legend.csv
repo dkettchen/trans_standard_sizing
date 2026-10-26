@@ -1,0 +1,100 @@
+No.,CAESAR Name,ISO Name,Data File Name
+1,"ACROMIAL HEIGHT, SITTING","Shoulder Height, Sitting","Acromial Height, Sitting"
+2,ANKLE CIRCUMFERENCE,,Ankle Circumference
+3,ARM LENGTH (SHOULDER-ELBOW),,Arm Length (Shoulder to Elbow)
+4,ARM LENGTH (SHOULDER-WRIST),,Arm Length (Shoulder to Wrist)
+5,ARM LENGTH (SPINE-WRIST),,Arm Length (Spine to Wrist)
+6,ARMSCYE CIRCUMFERENCE. (SCYE CIRCUMFERENCE OVER ACROMION),,Armscye Circumference (Scye Circ Over Acromion)
+7,BIZYGOMATIC BREADTH,,Bizygomatic Breadth
+8,BUST/CHEST CIRCUMFERENCE,Chest Circumference,Chest Circumference
+9,BUST/CHEST CIRCUMFERENCE UNDER BUST,,Bust/Chest Circumference Under Bust
+10,"BUTTOCK-KNEE LENGTH, RIGHT",Buttock-Knee Length,Buttock-Knee Length
+11,CHEST GIRTH (CHEST CIRCUMFERENCE AT SCYE),,Chest Girth at Scye (Chest Circumference at Scye)
+12,CROTCH HEIGHT,,Crotch Height
+13,"ELBOW HEIGHT, SITTING, RIGHT","Elbow Height, Sitting","Elbow Height, Sitting"
+14,"EYE HEIGHT, SITTING, RIGHT","Eye Height, Sitting","Eye Height, Sitting"
+15,FACE LENGTH (MENTON-SELLION LENGTH),Face Length,(Nasion- Menton) Face Length
+16,"FOOT LENGTH, RIGHT",Foot Length,Foot Length
+17,"HAND CIRCUMFERENCE, RIGHT",,Hand Circumference
+18,"HAND LENGTH, RIGHT",Hand Length,Hand Length
+19,HEAD BREADTH,,Head Breadth
+20,HEAD CIRCUMFERENCE,,Head Circumference
+21,HEAD LENGTH,,Head Length
+22,"HIP BREADTH, SITTING",,"Hip Breadth, Sitting"
+23,"HIP CIRCUMFERENCE, MAXIMUM",,"Hip Circumference, Maximum"
+24,"HIP CIRCUMFERENCE, MAXIMUM, HEIGHT",,Hip Circ Max Height
+25,"KNEE HEIGHT, SITTING, RIGHT",Knee Height,Knee Height
+26,NECK BASE CIRCUMFERENCE,,Neck Base Circumference
+27,SHOULDER BREADTH (BIDELTOID),Shoulder (Bideltoid) Breadth,Shoulder Breadth
+28,SITTING HEIGHT,Sitting Height,(Erect) Sitting Height
+29,STATURE,Body Height,Stature
+30,"SUBSCAPULAR SKINFOLD, RIGHT",,Subscapular Skinfold
+31,"THIGH CIRCUMFERENCE, MAXIMUM, RIGHT",,Thigh Circumference
+32,"THIGH CIRCUMFERENCE, MAXIMUM, SITTING, RIGHT",,Thigh Circumference Max Sitting
+33,"THUMB TIP REACH, RIGHT",,Thumb Tip Reach
+34,TOTAL CROTCH LENGTH,,Total Crotch Length (Crotch Length)
+35,TRICEPS SKINFOLD,,Triceps Skinfold
+36,"VERTICAL TRUNK CIRCUMFERENCE, RIGHT",,Vertical Trunk Circumference
+37,"WAIST CIRCUMFERENCE, PREFERRED",,"Waist Circumference, Pref"
+38,WAIST FRONT LENGTH,,Waist Front Length
+39,"WAIST HEIGHT, PREFERRED",,"Waist Height, Preferred"
+40,WEIGHT (MASS),,Weight
+41,"ACROMIAL HEIGHT, STANDING, LEFT",Shoulder Height,Acromial Ht Stand Lt
+42,"ACROMIAL HEIGHT, STANDING, RIGHT",Shoulder Height,Acromial Ht Stand Rt
+43,"ACROMION-RADIALE LENGTH, LEFT",Shoulder-Elbow Length,Acromion-Radiale Len Lt
+44,"ACROMION-RADIALE LENGTH, RIGHT",Shoulder-Elbow Length,Acromion-Radiale Len Rt
+45,"ARM INSEAM, LEFT",,Arm Inseam Lt
+46,"ARM INSEAM, RIGHT",,Arm Inseam Rt
+47,"AXILLA HEIGHT, LEFT",,Axilla Ht Lt
+48,"AXILLA HEIGHT, RIGHT",,Axilla Ht Rt
+49,BIACROMIAL BREADTH,Shoulder (Biacromial) Breadth,Biacromial Brth
+50,BI-CRISTALE BREADTH,,Bicristale Brth
+51,BI-SPINOUS BREADTH,,Bispinous Brth
+52,BIGONIAL BREADTH,,Bigonial Brth
+53,BITRAGION BREADTH,,Bitragion Brth
+54,"BI-TROCHANTERIC BREADTH, STANDING",,Bitrochanteric Brth Stand
+55,BUSTPOINT-BUSTPOINT BREADTH,,Bustpoint Brth
+56,CERVICALE HEIGHT,,Cervicale Ht
+57,CHEST HEIGHT,,Chest Ht Stand
+58,"ELBOW HEIGHT, STANDING, LEFT",Elbow Height,Elbow Ht Stand Lt
+59,"ELBOW HEIGHT, STANDING, RIGHT",Elbow Height,Elbow Ht Stand Rt
+60,"FOOT BREADTH, LEFT",Foot Breadth,Foot Brth Lt
+61,"FOOT BREADTH, RIGHT",Foot Breadth,Foot Brth Rt
+62,"INFRAORBITALE HEIGHT, STANDING, LEFT",,Infraorbitale Ht Lt Stand
+63,"INFRAORBITALE HEIGHT, STANDING, RIGHT",,Infraorbitale Ht Rt Stand
+64,INTER-PUPILLARY DISTANCE,,Inter-pupillary Dst
+65,INTERSCYE DISTANCE,,Interscye Dst Stand
+66,"KNEE HEIGHT, STANDING, LEFT",,Knee Ht Stand Lt
+67,"KNEE HEIGHT, STANDING, RIGHT",,Knee Ht Stand Rt
+68,"MALLEOLUS HEIGHT, LATERAL, LEFT",,"Ankle Ht Lt (Malleolus, Lateral)"
+69,"MALLEOLUS HEIGHT, LATERAL, RIGHT",,"Ankle Ht Rt (Malleolus, Lateral)"
+70,"MALLEOLUS HEIGHT, MEDIAL, LEFT",,Malleolus Med Lt
+71,"MALLEOLUS HEIGHT, MEDIAL, RIGHT",,Malleolus Med Rt
+72,NECK HEIGHT,,Neck Ht
+73,"RADIALE-STYLION LENGTH, LEFT",,Radiale-Stylion Len Lt
+74,"RADIALE-STYLION LENGTH, RIGHT",,Radiale-Stylion Len Rt
+75,SELLION-SUPRAMENTON LENGTH,,Sellion Supramenton
+76,"SLEEVE OUTSEAM LENGTH, LEFT",,Sleeve Outseam Len Lt
+77,"SLEEVE OUTSEAM LENGTH, RIGHT",,Sleeve Outseam Len Rt
+78,"SPHYRION HEIGHT, LEFT",,Sphyrion Ht Lt
+79,"SPHYRION HEIGHT, RIGHT",,Sphyrion Ht Rt
+80,SUPRASTERNALE HEIGHT,,Suprasternale Ht
+81,"TROCHANTER HEIGHT, LEFT",,Trochanterion Ht Lt
+82,"TROCHANTER HEIGHT, RIGHT",,Trochanterion Ht Rt
+83,WAIST BACK (CERVICALE TO WAIST) LENGTH,,Waist Back
+84,"ACROMIAL HEIGHT, SITTING (COMFORTABLE), LEFT",,Acromial Ht Sit Lt
+85,"ACROMIAL HEIGHT, SITTING (COMFORTABLE), RIGHT",,Acromial Ht Sit Rt
+86,"BI-LATERAL FEMORAL EPICONDYLE BREADTH, SITTING (COMFORTABLE)",,Bi-lateral Femoral Epicondyle Brth Sit
+87,"BI-LATERAL HUMERAL EPICONDYLE BREADTH, SITTING (COMFORTABLE)",,Bi-lateral Humeral Epicondyle Brth Sit
+88,"BI-TROCHANTERIC BREADTH, SITTING (COMFORTABLE)",,Bitrochanteric Brth Sit
+89,BUTTOCK TO TROCHANTER LENGTH (COMFORTABLE),,Buttock to Trochanter Lth
+90,"ELBOW HEIGHT, SITTING (COMFORTABLE), LEFT",,Elbow Ht Sit Lt
+91,"ELBOW HEIGHT, SITTING (COMFORTABLE), RIGHT",,Elbow Ht Sit Rt
+92,"FEMORAL EPICONDYLE, LATERAL, LEFT TO MALLEOLUS, LATERAL (COMFORTABLE), LEFT",,Femoral Epicondyle Lat to Malleolus Lat Lt
+93,"FEMORAL EPICONDYLE, LATERAL, RIGHT TO MALLEOLUS, LATERAL (COMFORTABLE), RIGHT",,Femoral Epicondyle Lat to Malleolus Lat Rt
+94,"INFRAORBITALE HEIGHT, SITTING (COMFORTABLE), LEFT",,Infraorbitale Ht Sit Lt
+95,"INFRAORBITALE HEIGHT, SITTING (COMFORTABLE), RIGHT",,Infroarbitale Ht Sit Rt
+96,"TROCHANTER TO FEMORAL EPICONDYLE, LATERAL (COMFORTABLE), LEFT",,Trochanter to Femoral Epicondyle Lat Lt
+97,"TROCHANTER TO FEMORAL EPICONDYLE, LATERAL (COMFORTABLE), RIGHT",,Trochanter to Femoral Epicondyle Lat Rt
+98,"TROCHANTER TO SEATED SURFACE (COMFORTABLE), LEFT",,Trochanter to Seated Surface Lt
+99,"TROCHANTER TO SEATED SURFACE (COMFORTABLE), RIGHT",,Trochanter to Seated Surface Rt
