@@ -2,12 +2,11 @@ from typing import Literal
 import os
 from re import split
 import pandas as pd
+from code_folder.lookup import separated_files_folder as TSS_FOLDER, clean_gen_pop_folder as GEN_POP_FOLDER
 from code_folder.src.refactor.rename_and_separate_chest_measurements import separate_transmasc_chests, rename_bust
+from code_folder.utils.height_increment import height_increments
 
-TSS_FOLDER = "code_folder/files/separated_data"
-GEN_POP_FOLDER = "code_folder/files/gen_pop_data_clean"
-
-def get_all_filepaths(study:Literal["TSS", "ANSUR", "NHANES"], year:int=None):
+def get_all_filepaths(study:Literal["TSS", "ANSUR", "NHANES", "CAESAR"], year:int=None):
     """
     takes a study acronym and optionally a year the study took place in
 
@@ -15,6 +14,7 @@ def get_all_filepaths(study:Literal["TSS", "ANSUR", "NHANES"], year:int=None):
     - TSS (2026)
     - ANSUR (1988, 2012)
     - NHANES (we currently only have the 2013-2023 data, as it has limited measurement data)
+    - CAESAR (2002)
 
     gets all clean/separated filepaths for the requested study's data
 
@@ -98,12 +98,23 @@ def get_all_filepaths(study:Literal["TSS", "ANSUR", "NHANES"], year:int=None):
                     }
 
                 files[year_group]["measurements"][gender] = f"{GEN_POP_FOLDER}/{file}"
+    
+    elif study == "CAESAR":
+        year = 2002
+        files[year] = {"measurements":{}}
+        for file in os.listdir(GEN_POP_FOLDER):
+            if "CAESAR" in file:
+                # split file name
+                split_file_name = split(r"[_\.]",file)
+                gender = split_file_name[-4]
+
+                files[year]["measurements"][gender] = f"{GEN_POP_FOLDER}/{file}" 
 
     return files
 
 def read_in_filepath(
     filepath:str, 
-    study:Literal["TSS", "ANSUR", "NHANES"], 
+    study:Literal["TSS", "ANSUR", "NHANES", "CAESAR"], 
     gender:Literal["male", "female", "transmasc", "transfemme"],
     subject:Literal["measurements", "demo", "standard_sizing", "survey_origin"]
 ):
@@ -112,7 +123,8 @@ def read_in_filepath(
     according to the relevant study/gender case, 
     including things like setting the index where included, 
     separating transmasc chest measurements, 
-    and renaming trans bust measurements based on gender case
+    renaming trans bust measurements based on gender case, 
+    and adding height increments for easier comparisons
 
     returns a df
     """
@@ -123,7 +135,7 @@ def read_in_filepath(
     # set index col if any
     if study == "TSS":
         df = df.set_index("Timestamp")
-    elif study == "NHANES":
+    elif study in ["NHANES", "CAESAR"]:
         df = df.set_index("ID")
 
     if subject == "measurements":
@@ -133,6 +145,16 @@ def read_in_filepath(
         # rename bust circumference for trans data
         if "trans" in gender:
             df = rename_bust(df, gender)
+
+        # add height increment column for all measurement data
+        height_col = False
+        # identify correct column
+        for col in df.columns:
+            if len(col) >= 6 and col[:6].lower() == "height":
+                height_col = col
+                break
+        if height_col:
+            df["height_increment"] = height_increments(df[height_col])
 
     return df
 
@@ -154,6 +176,7 @@ def read_all_data():
         "TSS": get_all_filepaths("TSS"),
         "ANSUR": get_all_filepaths("ANSUR"),
         "NHANES": get_all_filepaths("NHANES"),
+        "CAESAR": get_all_filepaths("CAESAR"),
     }
 
     data = {}
