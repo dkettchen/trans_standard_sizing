@@ -1,6 +1,6 @@
 from code_folder.src.refactor.read_all_data import read_all_data
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
-# from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
+from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
 # from code_folder.src.refactor.fit_issues import get_fit_issues
 # from code_folder.src.refactor.rating_height import rating_height
 # from code_folder.src.refactor.suggestions import parse_suggestions
@@ -25,10 +25,10 @@ ranked_torso_measurements(data)
     # creates 4 files with the following naming format: torso_measurements_{specific info}.csv
     # in processed files folder
 
-# # chest measurements for transmascs
-# transmasc_chest_comparison(data)
-#     # creates 4 files with the following naming format: transmasc_chest_measurements_{case}.csv|.json
-#     # in processed files folder
+# chest measurements for transmascs
+transmasc_chest_comparison(data)
+    # creates 4 files with the following naming format: transmasc_chest_measurements_{case}.csv|.json
+    # in processed files folder
 
 # # how did fit change
 # fit_change(data)

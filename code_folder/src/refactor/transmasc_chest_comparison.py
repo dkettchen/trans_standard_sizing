@@ -1,6 +1,6 @@
 from code_folder.lookup import processed_data_folder
 from re import split
-from code_folder.src.process_data_points.cup_sizes import calculate_cup
+from code_folder.utils.calculate_cup import calculate_cup
 from code_folder.utils.convert_unit import convert_measurement
 from code_folder.utils.standard_deviation import standard_deviation
 from json import dump
