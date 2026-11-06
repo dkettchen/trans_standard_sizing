@@ -15,6 +15,12 @@ def fix_decimal_places(input_df:pd.DataFrame, print_updates:bool=True):
     returns a new df
     """
     new_df = input_df.copy()
+
+    # remove any non-numeric values that may have gotten into our measurements 
+    # (as some measurements weren't being type checked in the questionnaire ToT I've fixed it now)
+    for col in chest_meas + meas:
+        new_df[col] = pd.to_numeric(new_df[col], errors="coerce")
+
     # check each unit separately
     for unit in ["cm", "inch"]:
         if print_updates:
