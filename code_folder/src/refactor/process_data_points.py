@@ -1,10 +1,10 @@
 from code_folder.src.refactor.read_all_data import read_all_data
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
 from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
-# from code_folder.src.refactor.fit_issues import get_fit_issues
-# from code_folder.src.refactor.rating_height import rating_height
-# from code_folder.src.refactor.suggestions import parse_suggestions
 # from code_folder.src.refactor.fit_change import fit_change
+from code_folder.src.refactor.fit_issues import get_fit_issues
+from code_folder.src.refactor.rating_height import rating_height
+from code_folder.src.refactor.suggestions import parse_suggestions
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
@@ -30,6 +30,7 @@ transmasc_chest_comparison(data)
     # creates 4 files with the following naming format: transmasc_chest_measurements_{case}.csv|.json
     # in processed files folder
 
+# TODO check where we were at with this one
 # # how did fit change
 # fit_change(data)
 #     # only trans data
@@ -38,21 +39,21 @@ transmasc_chest_comparison(data)
 # # -> also extract percentages for certain cases 
 #     # ex ppl who fit well or very well & how it changed for them
 
-# # fit issues
-# get_fit_issues(data)
-#     # creates files for fit issues by direction in total & by height category (short, average, tall)
-#     # a file of the numbers those height categories were calculated as
-#     # and a file of the average number of fit issues for each direction's total & categories
+# fit issues
+get_fit_issues(data)
+    # creates files for fit issues by direction in total & by height category (short, average, tall)
+    # a file of the numbers those height categories were calculated as
+    # and a file of the average number of fit issues for each direction's total & categories
 
-# # rating height
-# rating_height(data)
-#     # two files, one for each direction with 
-#     # how people rated themselves by afab & amab standards (short, average, tall)
-#     # and their actual height to compare
+# rating height
+rating_height(data)
+    # two files, one for each direction with 
+    # how people rated themselves by afab & amab standards (short, average, tall)
+    # and their actual height to compare
 
-# # suggestions
-# parse_suggestions(data, print_info=False)
-#     # one file with counts for different items for transmascs & transfemmes respectively
+# suggestions
+parse_suggestions(data, print_info=False)
+    # one file with counts for different items for transmascs & transfemmes respectively
 
 ## just columns:
 
