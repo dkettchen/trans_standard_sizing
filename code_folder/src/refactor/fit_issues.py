@@ -32,7 +32,7 @@ def get_fit_issues(meas_data:dict):
         )
         # shorten column names
         fit_issues = fit_issues.rename(columns={
-            col: sub("fit issue with ", "", col) for col in fit_issues.columns
+            col: sub("fit issue with ", "", col).strip() for col in fit_issues.columns
         })
 
         # add height data

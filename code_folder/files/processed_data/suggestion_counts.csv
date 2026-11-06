@@ -1,21 +1,22 @@
 ,transfemme,transmasc
-pants,10,34
-no_suggestions,12,23
+pants,11,44
+no_suggestions,14,24
 shorts,2,9
-underwear bottoms,4,4
-bra,4,0
+underwear bottoms,5,4
+bra,7,0
 lingerie,2,1
-swimwear,1,4
-dress,9,2
-shirt,8,24
-t-shirt,1,6
-skirt,2,0
-waistcoat,1,5
-jacket,6,19
-suitwear,8,33
-jumpsuit,4,1
-sportswear/athleisure,1,6
+swimwear,2,4
+dress,12,2
+shirt,9,30
+t-shirt,2,6
+skirt,3,0
+waistcoat,1,6
+jacket,6,24
+suitwear,9,40
+jumpsuit,4,2
+sportswear/athleisure,3,6
 tank top,0,2
-blouse,1,1
-tops,10,22
-shoes,1,1
+blouse,2,1
+tops,14,25
+shoes,2,1
+nightwear,1,0

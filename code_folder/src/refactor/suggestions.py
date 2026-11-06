@@ -29,7 +29,7 @@ items = {
             "dress", "maxi", "pinafore",
         ],
         "shirt": [
-            "shirt", "button-up", "long-sleeve", "suit", "3-piece", "three piece","formal",
+            "shirt", "button-up", "long-sleeve", "suit", "3-piece", "three piece","formal", "button-down",
         ],
         "t-shirt": [
             "t-shirt",
@@ -64,8 +64,11 @@ items = {
             "top", "shirt", "blouse", "upper body",
         ],
         "shoes": [
-            "shoe",
+            "shoe", "flats",
         ],
+        "nightwear": [
+            "pyjama", "pajama",
+        ]
         # shoes (shouldn't be here but I guess we'll count it if people put it)
         # scrubs / workwear
         # adjustable waists (this is not a garment babes)
@@ -119,7 +122,7 @@ items = {
         ],
         "jacket": [
             "waistcoat", "suit style trousers", "suited", "jumpsuit", "t-shirt", "shirt dress", "swim",
-            "button-up shirt",
+            "button-up shirt", "formal trousers",
         ],
         "suitwear": [
             "suited", "jumpsuit", "t-shirt", "shirt dress", "swim", "track",
@@ -141,7 +144,10 @@ items = {
         ],
         "shoes": [
 
-        ],
+        ],        
+        "nightwear": [
+
+        ]
     }
 }
 
@@ -180,7 +186,7 @@ def parse_suggestions(data, print_info=False):
             lambda x: [sub(r"\s+"," ", y) for y in x]
         )
         # reintroduce dashes to make easier to identify
-        for word in ["button-up", "t-shirt", "long-sleeve", "3-piece"]:
+        for word in ["button-up", "button-down", "t-shirt", "long-sleeve", "3-piece"]:
             # t shirt -> t-shirt
             parsed_col = parsed_col.apply(
                 lambda x: [sub(sub("-", " ", word),word, y) for y in x]
@@ -232,6 +238,8 @@ def parse_suggestions(data, print_info=False):
                                 or (item in ["suitwear", "shirt"] and word == "suited" and "button-up" in s)\
                                 or (item in ["pants"] and word == "shorts" and "pant" in sub("shorts", " ", s))\
                                 or (item in ["pants"] and word == "shorts" and "trouser" in sub("shorts", " ", s))\
+                                or (item in ["pants"] and word == "button-up shirt" and "slacks" in s)\
+                                or (item in ["jacket"] and word == "button-up shirt" and "blazer" in s)\
                                 or (item in ["shirt", "pants"] and word == "jacket" and "suits" in s)\
                                 or (item in ["shirt"] and word == "jacket" and "shirts" in s):
                                     continue

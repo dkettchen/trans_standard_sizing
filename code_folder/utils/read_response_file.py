@@ -112,7 +112,7 @@ def read_responses_file(csv_filepath:str):
         elif (i >= 11 and i <= 22) or (i >= 38 and i <= 56):
             new_column += " (transfemmes)"
 
-        renaming_columns[column] = new_column
+        renaming_columns[column] = new_column.strip()
 
     df = df.rename(columns=renaming_columns)
 

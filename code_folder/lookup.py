@@ -8,7 +8,7 @@ charts_folder = f"{file_folder}/charts"
 gen_pop_folder = f"{file_folder}/gen_pop_data"
 clean_gen_pop_folder = f"{gen_pop_folder}_clean"
 
-source_raw_file = "responses_2_september_2026.csv" # latest download -> not final data yet!
+source_raw_file = "responses_19_october_2026.csv" # latest download -> not final data yet!
 """raw response data file as downloaded from google forms/sheets"""
 
 response_file = f"{file_folder}/{source_raw_file}"
@@ -215,9 +215,9 @@ fit_issues = [
     'fit issue with sleeve circumference', 
     'fit issue with sleeve length', 
     'fit issue with chest width', 
-    'fit issue with breast space ', 
+    'fit issue with breast space', 
     'fit issue with waist size', 
-    'fit issue with torso length ', 
+    'fit issue with torso length', 
     'fit issue with hip width', 
     'fit issue with pant crotch fit', 
     'fit issue with leg circumference', 

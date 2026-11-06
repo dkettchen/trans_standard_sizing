@@ -1,7 +1,7 @@
 from code_folder.src.refactor.read_all_data import read_all_data
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
 from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
-# from code_folder.src.refactor.fit_change import fit_change
+from code_folder.src.refactor.fit_change import fit_change
 from code_folder.src.refactor.fit_issues import get_fit_issues
 from code_folder.src.refactor.rating_height import rating_height
 from code_folder.src.refactor.suggestions import parse_suggestions
@@ -31,13 +31,13 @@ transmasc_chest_comparison(data)
     # in processed files folder
 
 # TODO check where we were at with this one
-# # how did fit change
-# fit_change(data)
-#     # only trans data
-#     # separate by trans direction
-#     # count each combo
-# # -> also extract percentages for certain cases 
-#     # ex ppl who fit well or very well & how it changed for them
+# how did fit change
+fit_change(data)
+    # only trans data
+    # separate by trans direction
+    # count each combo
+# -> also extract percentages for certain cases 
+    # ex ppl who fit well or very well & how it changed for them
 
 # fit issues
 get_fit_issues(data)
@@ -54,6 +54,7 @@ rating_height(data)
 # suggestions
 parse_suggestions(data, print_info=False)
     # one file with counts for different items for transmascs & transfemmes respectively
+    # TODO check the new ones for these to make sure they're sorted correctly
 
 ## just columns:
 
