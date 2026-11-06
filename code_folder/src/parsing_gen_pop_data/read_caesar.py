@@ -6,6 +6,9 @@ NOTES:
 - there is sampling involved
 - US was chosen bc biggest population in NATO, netherlands bc tallest, italian bc shortest
     - file only seems to include US one tho, I guess the others only did scans, not normal measurements hm
+
+- the men's data doesn't have an underbust measurement
+- the waist measurement is unspecified, simply labelled as "preferred" (ok bud sure)
 """
 from re import split, sub
 import pandas as pd
@@ -125,7 +128,6 @@ def read_caesar():
         # turn mm into cm
         for col in list(legend["Data File Name"]) + [
             "Reported Height",
-            "Reported Weight",
             "Spine-to-Shoulder",
             "Spine-to-Elbow",
             "Shoulder to Wrist",
@@ -140,17 +142,20 @@ def read_caesar():
             "TTR 3",
             "Total Crotch Length"
         ]:
+            if "weight" in col.lower(): # weight is not in mm
+                continue
             if col in df.columns:
                 df[col] = df[col].apply(lambda x : x/10)
 
+        second_renaming_dict = {}
         for col in df:
             if col in CAESAR["to_compare"] and col not in CAESAR["renaming_dict"]:
                 if col.upper() != col:
-                    df = df.rename(columns={col:col.lower()})
+                    second_renaming_dict[col] = col.lower()
 
         df = df.get(
             [col for col in CAESAR["to_compare"] if col in df.columns]
-        ).rename(columns=CAESAR["renaming_dict"])
+        ).rename(columns=CAESAR["renaming_dict"]).rename(columns=second_renaming_dict)
 
         df_list.append(df.set_index("ID", drop=True))
 
@@ -168,7 +173,7 @@ def read_caesar():
         gender_df["gender"] = gender_df["gender"].apply(lambda x : x[0].upper())
         
         # save to files
-        gender_df.to_csv(f"{clean_folder}/CAESAR_2002_{gender}.csv")
+        gender_df.to_csv(f"{clean_folder}/CAESAR_2002_{gender}_in_cm.csv")
 
 
     # CAESAR_Anthro_US cols not in legend's Data File Name column:
