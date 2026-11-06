@@ -8,6 +8,11 @@ waist,39,92.86000000000001,TSS,2026,transfemme
 chest,1,2.38,TSS,2026,transfemme
 chest & waist,1,2.38,TSS,2026,transfemme
 waist & hip,1,2.38,TSS,2026,transfemme
+waist,1087,96.53,CAESAR,2002,male
+chest,20,1.77,CAESAR,2002,male
+hip,19,1.69,CAESAR,2002,male
+waist,1256,99.69,CAESAR,2002,female
+chest,4,0.32,CAESAR,2002,female
 waist,3666,89.82000000000001,ANSUR,2012,male
 hip,360,8.82,ANSUR,2012,male
 chest,38,0.93,ANSUR,2012,male

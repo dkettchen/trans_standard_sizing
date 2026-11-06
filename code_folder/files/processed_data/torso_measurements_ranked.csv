@@ -15,6 +15,18 @@
 2,chest & hip,chest & hip,waist,1,2.38,TSS,2026,transfemme
 4,hip,chest & waist,chest & waist,1,2.38,TSS,2026,transfemme
 5,hip,waist,chest,1,2.38,TSS,2026,transfemme
+3,hip,chest,waist,593,52.66,CAESAR,2002,male
+0,chest,hip,waist,485,43.07,CAESAR,2002,male
+1,chest,waist,hip,16,1.42,CAESAR,2002,male
+4,hip,waist,chest,13,1.15,CAESAR,2002,male
+2,chest & hip,chest & hip,waist,9,0.8,CAESAR,2002,male
+6,waist,hip,chest,7,0.62,CAESAR,2002,male
+5,waist,chest,hip,3,0.27,CAESAR,2002,male
+2,hip,chest,waist,1182,93.81,CAESAR,2002,female
+0,chest,hip,waist,70,5.56,CAESAR,2002,female
+1,chest & hip,chest & hip,waist,4,0.32,CAESAR,2002,female
+3,hip,waist,chest,3,0.24,CAESAR,2002,female
+4,waist,hip,chest,1,0.08,CAESAR,2002,female
 0,chest,hip,waist,2861,70.09,ANSUR,2012,male
 4,hip,chest,waist,786,19.26,ANSUR,2012,male
 1,chest,waist,hip,324,7.94,ANSUR,2012,male
