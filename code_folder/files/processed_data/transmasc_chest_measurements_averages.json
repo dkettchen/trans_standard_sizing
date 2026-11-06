@@ -1,78 +1,78 @@
 {
     "post-op chest": {
         "averages_complete_data": {
-            "post-op chest circumference": 95.29,
-            "underbust circumference": 90.47,
-            "difference": 4.83,
-            "ratio": 1.05
+            "post-op chest circumference": 94.83,
+            "underbust circumference": 89.77,
+            "difference": 5.06,
+            "ratio": 1.06
         },
         "averages_all_data_for_surgery_status": {
-            "post-op chest circumference": 95.1,
-            "underbust circumference": 90.47
+            "post-op chest circumference": 94.44,
+            "underbust circumference": 89.77
         },
         "standard_deviation_complete_data": {
-            "post-op chest circumference": 13.08,
-            "underbust circumference": 12.33,
-            "difference": 2.62,
+            "post-op chest circumference": 12.68,
+            "underbust circumference": 12.0,
+            "difference": 2.7,
             "ratio": 0.03
         },
         "standard_deviation_all_data_for_surgery_status": {
-            "post-op chest circumference": 12.55,
-            "underbust circumference": 12.33
+            "post-op chest circumference": 12.28,
+            "underbust circumference": 12.0
         }
     },
     "binder": {
         "averages_complete_data": {
-            "binder circumference": 98.59,
-            "underbust circumference": 92.26,
-            "difference": 6.34,
+            "binder circumference": 98.2,
+            "underbust circumference": 92.16,
+            "difference": 6.04,
             "ratio": 1.07
         },
         "averages_all_data_for_surgery_status": {
-            "binder circumference": 98.59,
-            "underbust circumference": 91.84
+            "binder circumference": 98.2,
+            "underbust circumference": 91.81
         },
         "standard_deviation_complete_data": {
-            "binder circumference": 12.41,
-            "underbust circumference": 11.6,
-            "difference": 3.74,
+            "binder circumference": 13.2,
+            "underbust circumference": 12.49,
+            "difference": 3.61,
             "ratio": 0.04
         },
         "standard_deviation_all_data_for_surgery_status": {
-            "binder circumference": 12.41,
-            "underbust circumference": 12.04
+            "binder circumference": 13.2,
+            "underbust circumference": 12.7
         }
     },
     "bust": {
         "averages_complete_data": {
-            "bust circumference": 101.71,
-            "underbust circumference": 91.3,
-            "difference": 10.42,
+            "bust circumference": 101.5,
+            "underbust circumference": 91.31,
+            "difference": 10.19,
             "ratio": 1.11
         },
         "averages_all_data_for_surgery_status": {
-            "bust circumference": 101.71,
-            "underbust circumference": 91.84
+            "bust circumference": 101.5,
+            "underbust circumference": 91.81
         },
         "standard_deviation_complete_data": {
-            "bust circumference": 14.45,
-            "underbust circumference": 12.19,
-            "difference": 4.0,
+            "bust circumference": 14.77,
+            "underbust circumference": 12.9,
+            "difference": 3.85,
             "ratio": 0.04
         },
         "standard_deviation_all_data_for_surgery_status": {
-            "bust circumference": 14.45,
-            "underbust circumference": 12.04
+            "bust circumference": 14.77,
+            "underbust circumference": 12.7
         }
     },
     "summary": {
-        "average_bust_to_post-op_chest_difference": 5.59,
+        "average_bust_to_post-op_chest_difference": 5.13,
         "average_bust_to_post-op_chest_difference - comment": "average difference in cm between post-op chests and unbound busts (on average people go down around 2 cup sizes with top surgery)",
-        "average_binder_ease_required": 1.51,
+        "average_binder_ease_required": 0.98,
         "average_binder_ease_required - comment": "average difference in cm between post-op chests and bound chests",
-        "standard_deviation_for_binder_ease": 1.12,
+        "standard_deviation_for_binder_ease": 0.91,
         "standard_deviation_for_binder_ease - comment": "standard deviation difference between post-op chests and bound chests",
-        "reasonable_binder_ease_max": 2.63,
+        "reasonable_binder_ease_max": 1.8900000000000001,
         "reasonable_binder_ease_max - comment": "if you add roughly this much ease, it should be able to accomodate most bound chests, without messing up look for post-op ones'"
     }
 }

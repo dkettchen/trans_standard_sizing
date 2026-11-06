@@ -1,13 +1,14 @@
 smallest,count,%,study,year,gender
-waist,40,81.63,TSS,2026,transmasc - top surgery
-chest,8,16.33,TSS,2026,transmasc - top surgery
-chest & waist,1,2.04,TSS,2026,transmasc - top surgery
-waist,14,93.34,TSS,2026,transmasc - no top surgery
-waist & hip,1,6.67,TSS,2026,transmasc - no top surgery
-waist,39,92.86000000000001,TSS,2026,transfemme
-chest,1,2.38,TSS,2026,transfemme
-chest & waist,1,2.38,TSS,2026,transfemme
-waist & hip,1,2.38,TSS,2026,transfemme
+waist,46,83.64,TSS,2026,transmasc - top surgery
+chest,8,14.55,TSS,2026,transmasc - top surgery
+chest & waist,1,1.82,TSS,2026,transmasc - top surgery
+waist,15,88.24,TSS,2026,transmasc - no top surgery
+chest,1,5.88,TSS,2026,transmasc - no top surgery
+waist & hip,1,5.88,TSS,2026,transmasc - no top surgery
+waist,49,94.23,TSS,2026,transfemme
+chest,1,1.92,TSS,2026,transfemme
+chest & waist,1,1.92,TSS,2026,transfemme
+waist & hip,1,1.92,TSS,2026,transfemme
 waist,1087,96.53,CAESAR,2002,male
 chest,20,1.77,CAESAR,2002,male
 hip,19,1.69,CAESAR,2002,male

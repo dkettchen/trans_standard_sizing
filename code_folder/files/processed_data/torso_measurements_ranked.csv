@@ -1,20 +1,21 @@
 ,biggest,middle,smallest,count,%,study,year,gender
-2,hip,chest,waist,36,73.47,TSS,2026,transmasc - top surgery
-4,hip,waist,chest,7,14.29,TSS,2026,transmasc - top surgery
-0,chest,hip,waist,2,4.08,TSS,2026,transmasc - top surgery
-1,chest & hip,chest & hip,waist,2,4.08,TSS,2026,transmasc - top surgery
-3,hip,chest & waist,chest & waist,1,2.04,TSS,2026,transmasc - top surgery
-5,waist,hip,chest,1,2.04,TSS,2026,transmasc - top surgery
-3,hip,chest,waist,10,66.67,TSS,2026,transmasc - no top surgery
-2,chest & hip,chest & hip,waist,3,20.0,TSS,2026,transmasc - no top surgery
-0,chest,hip,waist,1,6.67,TSS,2026,transmasc - no top surgery
-1,chest,waist & hip,waist & hip,1,6.67,TSS,2026,transmasc - no top surgery
-3,hip,chest,waist,30,71.43,TSS,2026,transfemme
-0,chest,hip,waist,8,19.05,TSS,2026,transfemme
-1,chest,waist & hip,waist & hip,1,2.38,TSS,2026,transfemme
-2,chest & hip,chest & hip,waist,1,2.38,TSS,2026,transfemme
-4,hip,chest & waist,chest & waist,1,2.38,TSS,2026,transfemme
-5,hip,waist,chest,1,2.38,TSS,2026,transfemme
+2,hip,chest,waist,41,74.55,TSS,2026,transmasc - top surgery
+4,hip,waist,chest,7,12.73,TSS,2026,transmasc - top surgery
+0,chest,hip,waist,3,5.45,TSS,2026,transmasc - top surgery
+1,chest & hip,chest & hip,waist,2,3.64,TSS,2026,transmasc - top surgery
+3,hip,chest & waist,chest & waist,1,1.82,TSS,2026,transmasc - top surgery
+5,waist,hip,chest,1,1.82,TSS,2026,transmasc - top surgery
+3,hip,chest,waist,11,64.71,TSS,2026,transmasc - no top surgery
+2,chest & hip,chest & hip,waist,3,17.65,TSS,2026,transmasc - no top surgery
+0,chest,hip,waist,1,5.88,TSS,2026,transmasc - no top surgery
+1,chest,waist & hip,waist & hip,1,5.88,TSS,2026,transmasc - no top surgery
+4,hip,waist,chest,1,5.88,TSS,2026,transmasc - no top surgery
+3,hip,chest,waist,36,69.23,TSS,2026,transfemme
+0,chest,hip,waist,12,23.08,TSS,2026,transfemme
+1,chest,waist & hip,waist & hip,1,1.92,TSS,2026,transfemme
+2,chest & hip,chest & hip,waist,1,1.92,TSS,2026,transfemme
+4,hip,chest & waist,chest & waist,1,1.92,TSS,2026,transfemme
+5,hip,waist,chest,1,1.92,TSS,2026,transfemme
 3,hip,chest,waist,593,52.66,CAESAR,2002,male
 0,chest,hip,waist,485,43.07,CAESAR,2002,male
 1,chest,waist,hip,16,1.42,CAESAR,2002,male
