@@ -30,7 +30,6 @@ transmasc_chest_comparison(data)
     # creates 4 files with the following naming format: transmasc_chest_measurements_{case}.csv|.json
     # in processed files folder
 
-# TODO check where we were at with this one
 # how did fit change
 fit_change(data)
     # only trans data
@@ -54,7 +53,6 @@ rating_height(data)
 # suggestions
 parse_suggestions(data, print_info=False)
     # one file with counts for different items for transmascs & transfemmes respectively
-    # TODO check the new ones for these to make sure they're sorted correctly
 
 ## just columns:
 

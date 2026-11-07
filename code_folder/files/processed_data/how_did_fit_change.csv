@@ -1,0 +1,38 @@
+,transfemme,transmasc,% of total transfemme,% of ref fit transfemme,% of total transmasc,% of ref fit transmasc
+Ref - Very poorly/better,,1.0,,,1.52,33.33
+Ref - Very poorly/neutral,,2.0,,,3.03,66.67
+Ref - Very poorly/worse,,,,,,
+Ref - Poorly/better,4.0,4.0,8.33,57.14,6.06,30.77
+Ref - Poorly/neutral,2.0,4.0,4.17,28.57,6.06,30.77
+Ref - Poorly/worse,1.0,5.0,2.08,14.29,7.58,38.46
+Ref - Well/better,3.0,9.0,6.25,15.0,13.64,23.08
+Ref - Well/neutral,10.0,15.0,20.83,50.0,22.73,38.46
+Ref - Well/worse,7.0,15.0,14.58,35.0,22.73,38.46
+Ref - Very well/better,1.0,,2.08,4.76,,
+Ref - Very well/neutral,3.0,2.0,6.25,14.29,3.03,18.18
+Ref - Very well/worse,17.0,9.0,35.42,80.95,13.64,81.82
+Total,48.0,66.0,100.0,,100.0,
+Total (very well),21.0,11.0,43.75,100.0,16.67,100.0
+Total (well),20.0,39.0,41.67,100.0,59.09,100.0
+Well or very well,41.0,50.0,85.42,195.24,75.76,454.55
+Worse (very well/well),24.0,24.0,50.0,58.54,36.36,48.0
+Neutral (very well/well),13.0,17.0,27.08,31.71,25.76,34.0
+Better (very well/well),4.0,9.0,8.33,9.76,13.64,18.0
+Neutral or worse (well),17.0,30.0,35.42,85.0,45.45,76.92
+Neutral or worse (very well),20.0,11.0,41.67,95.24,16.67,100.0
+Neutral or worse (very well/well),37.0,41.0,77.08,90.24,62.12,82.0
+Neutral or better (well),13.0,24.0,27.08,65.0,36.36,61.54
+Neutral or better (very well),4.0,2.0,8.33,19.05,3.03,18.18
+Neutral or better (very well/well),17.0,26.0,35.42,41.46,39.39,52.0
+Total (very poorly),,3.0,,,4.55,100.0
+Total (poorly),7.0,13.0,14.58,100.0,19.7,100.0
+Poorly or very poorly,7.0,16.0,14.58,,24.24,533.33
+Worse (very poorly/poorly),1.0,5.0,2.08,14.29,7.58,31.25
+Neutral (very poorly/poorly),2.0,6.0,4.17,28.57,9.09,37.5
+Better (very poorly/poorly),4.0,5.0,8.33,57.14,7.58,31.25
+Neutral or worse (poorly),3.0,9.0,6.25,42.86,13.64,69.23
+Neutral or worse (very poorly),,2.0,,,3.03,66.67
+Neutral or worse (very poorly/poorly),3.0,11.0,6.25,42.86,16.67,68.75
+Neutral or better (poorly),6.0,8.0,12.5,85.71,12.12,61.54
+Neutral or better (very poorly),,3.0,,,4.55,100.0
+Neutral or better (very poorly/poorly),6.0,11.0,12.5,85.71,16.67,68.75
