@@ -5,6 +5,7 @@ from code_folder.src.refactor.fit_change import fit_change
 from code_folder.src.refactor.fit_issues import get_fit_issues
 from code_folder.src.refactor.rating_height import rating_height
 from code_folder.src.refactor.suggestions import parse_suggestions
+from code_folder.src.refactor.calculate_cup_sizes import calculate_cup_sizes
 from code_folder.src.refactor.crotch_volume import crotch_volume
 
 # get all our clean data, both from TSS and from gen pop data
@@ -56,7 +57,10 @@ parse_suggestions(data, print_info=False)
     # one file with counts for different items for transmascs & transfemmes respectively
 
 # compare cup sizes between transfemmes & cis women
-    # TODO we have the func for this, we just need to add it to this file & possibly refactor w input data
+calculate_cup_sizes(data)
+    # 4 files
+    # one for each data set w underbust measurements' actual cup sizes & average measurments per cup size
+    # one comparing all of their cup sizes & percentages, as well as proportionally adjusted cup sizes of the transfemmes
 
 ## just columns:
 

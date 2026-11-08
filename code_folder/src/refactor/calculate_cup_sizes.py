@@ -1,22 +1,13 @@
 import pandas as pd
-from code_folder.lookup import clean_gen_pop_folder, separated_files_folder, processed_data_folder
+from code_folder.lookup import processed_data_folder
 from code_folder.utils.calculate_cup import calculate_cup
 from code_folder.utils.convert_unit import convert_measurement
-from re import split
 from string import ascii_uppercase
 from typing import Literal
 
-CAESAR_2002_female_data_file = f"{clean_gen_pop_folder}/CAESAR_2002_female_in_cm.csv"
-ANSUR_1988_female_data_file = f"{clean_gen_pop_folder}/ANSUR_1988_female_in_cm.csv"
-transfemme_data_file = f"{separated_files_folder}/measurements_in_cm_Transfemme.csv"
-
-# TODO add CAESAR data to reading ref data func
-# TODO document & refactor this func to replace original attempt's file
-
-
 renaming_dict = {
     "underbust circumference":"underbust",
-    "bust circumference (standing/no binder)":"bust",
+    "bust circumference (standing)":"bust",
     "chest circumference":"bust",
     "height (REQUIRED)":"height",
     "overbust circumference":"overbust",
@@ -125,7 +116,7 @@ def proportional_cup(data_dict:dict, sorting_order:dict):
     proportional_df.to_csv(f"{processed_data_folder}/cup_sizes_proportional.csv")
 
 
-def calculate_boob_sizes():
+def calculate_cup_sizes(data):
     """
     creates files for cup sizes and average data for each data set, 
     as well as a file with just the cup sizes and the proportional cup sizes for the transfemmes 
@@ -139,80 +130,79 @@ def calculate_boob_sizes():
 
     data_dict = {}
 
-    for filepath in [CAESAR_2002_female_data_file, ANSUR_1988_female_data_file, transfemme_data_file]:
+    # get all studies/years w underbust data
+    for study in data:
+        if study not in ["CAESAR", "ANSUR", "TSS"]:
+            continue
+        for year in data[study]:
+            if year not in [2002, 1988, 2026]:
+                continue
+            for gender in data[study][year]["measurements"]:
+                # we only want the women & transfemmes for this one
+                if "fem" not in gender.lower():
+                    continue
+                df = data[study][year]["measurements"][gender]
 
-        # read in file
-        df = pd.read_csv(filepath)
-        df = df.rename(columns=renaming_dict)
-        df = df.get(["height", "underbust", "bust", "overbust"])
+                # read in file
+                df = df.rename(columns=renaming_dict)
+                df = df.get(["height", "underbust", "bust", "overbust"])
 
-        # get ratios between underbust & bust & overbust respectively
-        for meas_1, meas_2 in [
-            ["underbust", "overbust"],
-            ["underbust", "bust"],
-        ]:
-            df[f"{meas_1}-{meas_2}"] = df[meas_2] - df[meas_1]
+                # get ratios between underbust & bust & overbust respectively
+                for meas_1, meas_2 in [
+                    ["underbust", "overbust"],
+                    ["underbust", "bust"],
+                ]:
+                    df[f"{meas_1}-{meas_2}"] = df[meas_2] - df[meas_1]
 
-        # calculate actual cup_size
-        df["cup_size"] = actual_cup(df)
+                # calculate actual cup_size
+                df["cup_size"] = actual_cup(df)
 
-        # create new df to summarise the results
-        new_df = pd.DataFrame()
-        # how many people had each cup size?
-        new_df["size_count"] = df.groupby("cup_size")["height"].count()
-        # how much of the total population surveyed is that in %?
-        new_df["% of total"] = round((new_df["size_count"] / new_df["size_count"].sum()) * 100, 2)
+                # create new df to summarise the results
+                new_df = pd.DataFrame()
+                # how many people had each cup size?
+                new_df["size_count"] = df.groupby("cup_size")["height"].count()
+                # how much of the total population surveyed is that in %?
+                new_df["% of total"] = round((new_df["size_count"] / new_df["size_count"].sum()) * 100, 2)
 
-        # what is the average measurement for each cup size
-        for meas in df.columns:
-            if meas != "cup_size":
-                new_df[f"avg_{meas}"] = df.groupby("cup_size")[meas].mean().apply(round, args=[2])
+                # what is the average measurement for each cup size
+                for meas in df.columns:
+                    if meas != "cup_size":
+                        new_df[f"avg_{meas}"] = df.groupby("cup_size")[meas].mean().apply(round, args=[2])
 
-        # reorder columns
-        first_cols = []
-        second_cols = []
-        for col in new_df.columns:
-            if "-" in col:
-                second_cols.append(col)
-            else:
-                first_cols.append(col)
-        new_cols = first_cols + second_cols
-        new_df = new_df.get(new_cols)
+                # reorder columns
+                first_cols = []
+                second_cols = []
+                for col in new_df.columns:
+                    if "-" in col:
+                        second_cols.append(col)
+                    else:
+                        first_cols.append(col)
+                new_cols = first_cols + second_cols
+                new_df = new_df.get(new_cols)
+                
+                # ensure AA sorts correctly
+                new_df = new_df.reset_index()
+                sorting_order = {}
+                counter = 0
+                for l in ["AA"] + [l for l in ascii_uppercase]:
+                    sorting_order[l] = counter
+                    counter += 1
+                new_df["cup_size"] = pd.Categorical(new_df["cup_size"], sorting_order, ordered=True)
+                new_df = new_df.sort_values(by="cup_size").set_index("cup_size", drop=True)
 
-        # figure out which study the data is from
-        if "trans" in filepath.lower():
-            study = "TSS"
-            year = 2026
-        else:
-            split_path = split(r"/", filepath)[-1]
-            split_name = split(r"_", split_path)
-            
-            study = split_name[0]
-            year = split_name[1]
-        
-        # ensure AA sorts correctly
-        new_df = new_df.reset_index()
-        sorting_order = {}
-        counter = 0
-        for l in ["AA"] + [l for l in ascii_uppercase]:
-            sorting_order[l] = counter
-            counter += 1
-        new_df["cup_size"] = pd.Categorical(new_df["cup_size"], sorting_order, ordered=True)
-        new_df = new_df.sort_values(by="cup_size").set_index("cup_size", drop=True)
+                # save to dict
+                data_dict[f"{study}_{year}"] = {
+                    "detail": df,
+                    "summary": new_df,
+                    "avg_underbust": df["underbust"].mean(),
+                }
 
-        # save to dict
-        data_dict[f"{study}_{year}"] = {
-            "detail": df,
-            "summary": new_df,
-            "avg_underbust": df["underbust"].mean(),
-        }
-
-        # print summary info to files
-        new_df.to_csv(f"{processed_data_folder}/cup_sizes_fem_{study}_{year}.csv")
+                # print summary info to files
+                new_df.to_csv(f"{processed_data_folder}/cup_sizes_fem_{study}_{year}.csv")
 
     # calculate proportional cup size for transfemmes
     proportional_cup(data_dict, sorting_order)
 
 
 if __name__ == "__main__":
-    calculate_boob_sizes()
+    calculate_cup_sizes()
