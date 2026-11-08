@@ -5,6 +5,7 @@ from code_folder.src.refactor.fit_change import fit_change
 from code_folder.src.refactor.fit_issues import get_fit_issues
 from code_folder.src.refactor.rating_height import rating_height
 from code_folder.src.refactor.suggestions import parse_suggestions
+from code_folder.src.refactor.crotch_volume import crotch_volume
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
@@ -54,16 +55,27 @@ rating_height(data)
 parse_suggestions(data, print_info=False)
     # one file with counts for different items for transmascs & transfemmes respectively
 
+# compare cup sizes between transfemmes & cis women
+    # TODO we have the func for this, we just need to add it to this file & possibly refactor w input data
+
 ## just columns:
 
 # crotch volume
     # only trans data
     # just count the responses for that question
+crotch_volume(data)
 
 # torso proportions
     # vis all available torso measurements
     # -> just need to find correct columns for each data set
         # -> no need to save as a separate data file I think
 
+# proportions by reported pre-transition fit -> one diagram for each category, 
+# so we can see if the shapes align more closely for f.e. very well folks
+
 # various ratios
     # -> all just raw measurements I think, so should be fine with just columns
+
+# quadrants comparing biggest or average torso measurement & height 
+# -> as grading assumes going from small/small to big/big 
+# & I wanna see just how many ppl won't be served by that I guess
