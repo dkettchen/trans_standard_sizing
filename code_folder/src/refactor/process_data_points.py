@@ -1,4 +1,5 @@
 from code_folder.src.refactor.read_all_data import read_all_data
+
 from code_folder.src.refactor.ranked_torso_measurements import ranked_torso_measurements
 from code_folder.src.refactor.transmasc_chest_comparison import transmasc_chest_comparison
 from code_folder.src.refactor.fit_change import fit_change
@@ -7,6 +8,12 @@ from code_folder.src.refactor.rating_height import rating_height
 from code_folder.src.refactor.suggestions import parse_suggestions
 from code_folder.src.refactor.calculate_cup_sizes import calculate_cup_sizes
 from code_folder.src.refactor.crotch_volume import crotch_volume
+
+from code_folder.lookup import charts_folder
+from code_folder.src.refactor.vis_fit_issues import vis_fit_issues
+
+# switch for turning vis on or off to speed up running time if no vis is needed
+vis_things = True
 
 # get all our clean data, both from TSS and from gen pop data
 data = read_all_data()
@@ -45,6 +52,17 @@ get_fit_issues(data)
     # creates files for fit issues by direction in total & by height category (short, average, tall)
     # a file of the numbers those height categories were calculated as
     # and a file of the average number of fit issues for each direction's total & categories
+if vis_things:
+    fit_issues_fig_dict = vis_fit_issues()
+    for direction in fit_issues_fig_dict:
+        for c in fit_issues_fig_dict[direction]:
+            fig = fit_issues_fig_dict[direction][c]
+
+            fig.write_image(
+                f"{charts_folder}/fit_issues_{direction}_{c}.png",
+                width=1000,
+                height=500,
+            )
 
 # rating height
 rating_height(data)
