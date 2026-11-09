@@ -6,11 +6,12 @@ from code_folder.src.refactor.fit_change import fit_change
 from code_folder.src.refactor.fit_issues import get_fit_issues
 from code_folder.src.refactor.rating_height import rating_height
 from code_folder.src.refactor.suggestions import parse_suggestions
-from code_folder.src.refactor.calculate_cup_sizes import calculate_cup_sizes
+from code_folder.src.refactor.calculate_cup_sizes import calculate_cup_sizes, cups_by_height, transition_related_cup_sizes
 from code_folder.src.refactor.crotch_volume import crotch_volume
 
 from code_folder.lookup import charts_folder
 from code_folder.src.refactor.vis_fit_issues import vis_fit_issues
+from code_folder.src.refactor.vis_cup_sizes import vis_cup_sizes
 
 # switch for turning vis on or off to speed up running time if no vis is needed
 vis_things = True
@@ -79,6 +80,41 @@ calculate_cup_sizes(data)
     # 4 files
     # one for each data set w underbust measurements' actual cup sizes & average measurments per cup size
     # one comparing all of their cup sizes & percentages, as well as proportionally adjusted cup sizes of the transfemmes
+if vis_things:
+    cup_sizes_fig = vis_cup_sizes()
+    cup_sizes_fig.write_image(
+        f"{charts_folder}/cup_sizes.png",
+        width=1200,
+        height=500,
+    )
+# TODO is there any way we can get a bell curve to go with each trace to make it look nicer???
+
+cups_by_height(data)
+    # calculate cup sizes for height increments with more than 1 person across all data sets
+        # (ie between 165 and 185 in these data sets)
+        # -> to compare cup sizes of cis women & transfemmes of same height
+        # makes one file for each increment, with % of that height respondants of relevant data set that had each cup size
+if vis_things:
+    cup_sizes_by_height_fig_dict = vis_cup_sizes("by_height")
+    for incr in cup_sizes_by_height_fig_dict:
+        fig = cup_sizes_by_height_fig_dict[incr]
+        fig.write_image(
+            f"{charts_folder}/cup_sizes_{incr}.png",
+            width=1200,
+            height=500,
+        )
+
+transition_related_cup_sizes(data)
+    # - transfemmes grouped by 
+        # - whether they've had surgery or no 
+        # - whether they're on progesterone or no
+if vis_things:
+    cup_sizes_fig = vis_cup_sizes("transfemme_categories")
+    cup_sizes_fig.write_image(
+        f"{charts_folder}/cup_sizes_transfemmes.png",
+        width=1200,
+        height=500,
+    )
 
 ## just columns:
 

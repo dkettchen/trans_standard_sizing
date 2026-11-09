@@ -1,0 +1,7 @@
+,AA,A,B,C,D,E,F
+size_count (Mammo:Yes/Pro:No),0.0,0.0,0.0,0.0,1.0,1.0,1.0
+% of total (Mammo:Yes/Pro:No),0.0,0.0,0.0,0.0,33.33,33.33,33.33
+size_count (Mammo:No/Pro:Yes),0.0,3.0,5.0,5.0,6.0,1.0,0.0
+% of total (Mammo:No/Pro:Yes),0.0,15.0,25.0,25.0,30.0,5.0,0.0
+size_count (Mammo:No/Pro:No),1.0,3.0,7.0,5.0,2.0,3.0,1.0
+% of total (Mammo:No/Pro:No),4.55,13.64,31.82,22.73,9.09,13.64,4.55
