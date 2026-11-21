@@ -11,11 +11,16 @@ from code_folder.src.refactor.crotch_volume import crotch_volume
 from code_folder.src.refactor.find_size_meas import find_size_meas
 
 from code_folder.lookup import charts_folder
+from code_folder.src.refactor.vis_ranked_torso_meas import vis_ranked_torso_measurements
 from code_folder.src.refactor.vis_fit_issues import vis_fit_issues
 from code_folder.src.refactor.vis_cup_sizes import vis_cup_sizes
 from code_folder.src.refactor.vis_torso_proportions import vis_torso_proportions
 from code_folder.src.refactor.vis_letter_sizes import vis_letter_sizes
 from code_folder.src.refactor.vis_crotch_vol import vis_crotch_volume
+from code_folder.src.refactor.vis_two_ratios import vis_ratios
+from code_folder.src.refactor.vis_scars import vis_scars
+
+from re import sub
 
 # switch for turning vis on or off to speed up running time if no vis is needed
 vis_things = False
@@ -40,6 +45,14 @@ print("Ranking torso measurements...")
 ranked_torso_measurements(data)
     # creates 4 files with the following naming format: torso_measurements_{specific info}.csv
     # in processed files folder
+if vis_things:
+    fig = vis_ranked_torso_measurements()
+    fig.write_image(
+        f"{charts_folder}/biggest_torso_measurement.png",
+        width=1500,
+        height=400,
+    )
+
 
 # chest measurements for transmascs
 print("Comparing transmasc chest measurements...")
@@ -153,12 +166,13 @@ if vis_things:
     # just count the responses for that question
 print("Checking for reported crotch volume...")
 crotch_volume(data)
-fig = vis_crotch_volume()
-fig.write_image(
-    f"{charts_folder}/crotch_volume.png",
-    width=800,
-    height=500,
-)
+if vis_things:
+    fig = vis_crotch_volume()
+    fig.write_image(
+        f"{charts_folder}/crotch_volume.png",
+        width=800,
+        height=500,
+    )
 
 # torso proportions
     # vis all available torso measurements
@@ -189,7 +203,71 @@ if vis_things:
         )
 
 # various ratios
-    # -> all just raw measurements I think, so should be fine with just columns
+    # TODO add separation for nipple distance in transmascs who had & had not top surgery
+if vis_things:
+    print("Comparing measurements to height and to body circumference")
+    for meas in [
+        "shoulder",
+        "chest", 
+        "waist",
+        "hip", 
+        "underbust circumference",
+
+        "front width",
+        "back width",
+        "shoulder width (front)",
+        "shoulder width (back)",
+        "clavicle to waist",
+        "nipple distance",
+
+        "arm length",
+        "wrist circumference",
+        "elbow circumference",
+        "bicep circumference",
+
+        "inseam",
+        "outseam",
+        "rise",
+        "ankle circumference",
+        "calf circumference",
+        "knee circumference",
+        "thigh circumference",
+
+        "head circumference",
+        "neck circumference",
+        "base of neck circumference",
+        
+
+
+    ]:
+        fig_dict = vis_ratios(data, meas)
+        for direction in fig_dict:
+            fig = fig_dict[direction]
+            fig.write_image(
+                f"{charts_folder}/ratios/ratios_{meas}_{direction}.png",
+                width=1000,
+                height=600,
+            )
+
+# transmasc scar measurements compared to chest & height
+    # make a new func bc it's only transmascs & we only need to look at chest not full torso measurements
+if vis_things:
+    print("Compare transmasc scar measurements to height and chest circumference")
+    for scar_meas in [
+        'clavicle to inner end', 
+        'between inner ends',
+        'clavicle to outer end', 
+        'between outer ends',
+        'clavicle to the lowest/bending/middle point',
+        'between lowest/bending/middle points',
+    ]:
+        fig = vis_scars(data, scar_meas)
+        fig.write_image(
+            f"{charts_folder}/ratios/transmasc_scar_ratios_{sub("/", "_",scar_meas)}.png",
+            width=1000,
+            height=600,
+        )
+
 
 # quadrants comparing biggest or average torso measurement & height 
 # -> as grading assumes going from small/small to big/big 
