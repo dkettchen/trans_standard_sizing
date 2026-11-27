@@ -58,24 +58,12 @@ def separate_into_files():
             additional_columns = ["unit"]
             if direction == "Transmasc":
                 additional_columns += ["top surgery"]
+            elif direction == "Transfemme":
+                additional_columns += ["progesterone", "breast augmentation"]
             meas_df = dir_df.get(additional_columns + chest_meas + meas)
             # remove empty columns (only used by other direction)
             meas_df = meas_df.dropna(how="all", axis=1)
             # write to file
             meas_file = f"{separated_files_folder}/measurements_in_{unit}_{direction}.csv"
             meas_df.to_csv(meas_file, index=True)
-
-            if unit == "cm":
-                ratio_df = meas_df.copy()
-                for col in ratio_df.columns:
-                    if col in ["unit", "top surgery", "height (REQUIRED)"]:
-                        continue
-                    
-                    # calculate ratio to height
-                    ratio_df[col] = ratio_df[col] / ratio_df["height (REQUIRED)"]
-                
-                ratio_df.pop("unit")
-
-                ratio_file = f"{separated_files_folder}/measurement_ratio_to_height_{direction}.csv"
-                ratio_df.to_csv(ratio_file, index=True)
 
