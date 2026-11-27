@@ -14,7 +14,6 @@ from code_folder.src.refactor.chest_v_hip import chest_v_hip
 
 from code_folder.lookup import charts_folder
 from code_folder.src.refactor.vis_chest_v_hip import vis_chest_v_hip
-from code_folder.src.refactor.vis_ranked_torso_meas import vis_ranked_torso_measurements
 from code_folder.src.refactor.vis_fit_issues import vis_fit_issues
 from code_folder.src.refactor.vis_cup_sizes import vis_cup_sizes
 from code_folder.src.refactor.vis_torso_proportions import vis_torso_proportions
@@ -48,23 +47,17 @@ print("Ranking torso measurements...")
 ranked_torso_measurements(data)
     # creates 4 files with the following naming format: torso_measurements_{specific info}.csv
     # in processed files folder
-if vis_things:
-    fig = vis_ranked_torso_measurements()
-    fig.write_image(
-        f"{charts_folder}/biggest_torso_measurement.png",
-        width=1500,
-        height=400,
-    )
-
+print("Comparing chest and hip circumference...")
+# is chest or hip bigger & what is the difference between them
 chest_v_hip(data)
-for data_case in ["biggest", "difference"]:
-    fig = vis_chest_v_hip(data_case)
-    fig.write_image(
-        f"{charts_folder}/chest_v_hip_{data_case}.png",
-        width=1000,
-        height=600,
-    )
-
+if vis_things:
+    for data_case in ["biggest", "difference"]:
+        fig = vis_chest_v_hip(data_case)
+        fig.write_image(
+            f"{charts_folder}/chest_v_hip_{data_case}.png",
+            width=1000,
+            height=600,
+        )
 
 # chest measurements for transmascs
 print("Comparing transmasc chest measurements...")
@@ -149,8 +142,8 @@ if vis_things:
         width=1200,
         height=500,
     )
-check_cups(data)
-
+check_cups(data) # for transfemmes who supplied all abrathatfits required measurements, 
+                 # get their measurements & the cup sizes we calculated for them
 
 
 # get prospective sizes of people to check their actual measurements by size
@@ -218,13 +211,14 @@ if vis_things:
         )
 
 # various ratios
-    # TODO add separation for nipple distance in transmascs who had & had not top surgery
 if vis_things:
-    print("Comparing measurements to height and to body circumference")
+    print("Comparing measurements to height and to body circumference...")
+    print("Warning: this one takes a while!")
     for meas in [
         "shoulder",
         "chest", 
         "waist",
+        "low waist",
         "hip", 
         "underbust circumference",
 
@@ -251,10 +245,8 @@ if vis_things:
         "head circumference",
         "neck circumference",
         "base of neck circumference",
-        
-
-
     ]:
+        print("Comparing: ",meas)
         fig_dict = vis_ratios(data, meas)
         for direction in fig_dict:
             fig = fig_dict[direction]

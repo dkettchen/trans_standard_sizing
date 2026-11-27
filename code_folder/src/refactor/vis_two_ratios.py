@@ -18,7 +18,14 @@ def vis_ratios(data:pd.DataFrame, measurement:str):
     fig_dict = {}
 
     for direction in data["TSS"][2026]["measurements"]:
-        if " - " in direction: # skip sub categories
+        # for nipple distance, separate by pre & post top surgery
+        if measurement == "nipple distance" and (
+            (" - " in direction and "transmasc" not in direction) \
+            or direction == "transmasc" \
+            or "binder" in direction
+        ):
+            continue
+        elif measurement != "nipple distance" and " - " in direction: # skip sub categories
             continue
         df = data["TSS"][2026]["measurements"][direction].dropna(how="all", axis=1)
 
@@ -40,6 +47,8 @@ def vis_ratios(data:pd.DataFrame, measurement:str):
                 renaming_dict[col] = "nipple distance"
             elif "rise to natural waist" in col:
                 renaming_dict[col] = "rise"
+            elif "high hip/low waist circumference" in col:
+                renaming_dict[col] = "low waist"
 
         # rename columns
         df = df.rename(columns=renaming_dict)
