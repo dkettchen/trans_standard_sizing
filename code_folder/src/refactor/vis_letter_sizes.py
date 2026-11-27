@@ -19,12 +19,19 @@ def vis_letter_sizes():
         df = pd.read_csv(f"{processed_data_folder}/letter_sizes_measurements_{direction}.csv").set_index("letter_sizes")
 
         avg_meas = df.get(["chest", "waist", "hip"]).iloc[::-1]
+        art_meas = df.get(["artificial chest", "artificial waist", "artificial hip"]).iloc[::-1]
         ratios = df.get(["waist_to_chest", "waist_to_hip", "chest_to_hip"])
 
         meas_fig = go.Figure()
         meas_fig.update_yaxes(range=[60,125])
         meas_fig.update_layout(
             title=f"Average circumference measurements by letter size ({direction})"
+        )
+
+        art_fig = go.Figure()
+        art_fig.update_yaxes(range=[60,125])
+        art_fig.update_layout(
+            title=f"Artificial vs average circumference measurements by letter size ({direction})"
         )
 
         ratio_fig = go.Figure()
@@ -45,8 +52,26 @@ def vis_letter_sizes():
                     marker_color = palette[counter_1],
                 )
             )
+            art_fig.add_trace(
+                go.Scatter(
+                    x = avg_meas.columns,
+                    y = avg_meas.loc[letter_size],
+                    mode = "lines+markers",
+                    name = letter_size,
+                    marker_color = palette[counter_1],
+                )
+            )
+            art_fig.add_trace(
+                go.Scatter(
+                    x = avg_meas.columns,
+                    y = art_meas.loc[letter_size],
+                    mode = "lines+markers",
+                    name = "artificial " + letter_size,
+                    marker_color = "black",
+                )
+            )
             counter_1 += 1
-        
+
         counter_2 = 0
         for ratio in ratios.columns:
             ratio_fig.add_trace(
@@ -76,6 +101,7 @@ def vis_letter_sizes():
 
         fig_dict[direction] = {
             "measurements": meas_fig,
+            "artificial sizes": art_fig,
             "ratios": ratio_fig,
         }
     return fig_dict

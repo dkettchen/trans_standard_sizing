@@ -144,6 +144,23 @@ def find_size_meas(data):
         # add ratios between the measurements
         for a, b in [["waist", "chest"], ["waist", "hip"], ["chest", "hip"]]:
             avg_meas[f"{a}_to_{b}"] = (avg_meas[a] / avg_meas[b]).apply(round, args=[4])
+        
+
+        # calculate increments & articial measurements based on them
+        total_sizes = len(avg_meas)
+        increment = (avg_meas.get(["chest", "waist", "hip"]).iloc[-1] - avg_meas.get(["chest", "waist", "hip"]).iloc[0]) / (total_sizes-1)
+        increment = increment.apply(lambda x: round(x*20) / 20) # round to nearest 0.05
+        for col in increment.index:
+            incr = increment[col]
+            biggest_size = avg_meas[col].max()
+            biggest_size = round(biggest_size*2) / 2
+            art_sizes = []
+            curr_size = biggest_size
+            for i in range(total_sizes):
+                art_sizes.append(round(curr_size,2))
+                curr_size -= incr
+            art_sizes = art_sizes[::-1]
+            avg_meas[f"artificial {col}"] = art_sizes
 
         # save average measurements to file
         avg_meas.to_csv(f"{processed_data_folder}/letter_sizes_measurements_{direction}.csv")

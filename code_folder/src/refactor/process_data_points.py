@@ -149,14 +149,20 @@ check_cups(data) # for transfemmes who supplied all abrathatfits required measur
 # get prospective sizes of people to check their actual measurements by size
 print("Assigning letter sizes...")
 find_size_meas(data)
-if vis_things:
+if True:
     letter_size_fig_dict = vis_letter_sizes()
     for direction in letter_size_fig_dict:
         meas_fig = letter_size_fig_dict[direction]["measurements"]
+        art_fig = letter_size_fig_dict[direction]["artificial sizes"]
         ratio_fig = letter_size_fig_dict[direction]["ratios"]
 
         meas_fig.write_image(
             f"{charts_folder}/letter_sizes_average_measurements_{direction}.png",
+            width=800,
+            height=500,
+        )
+        art_fig.write_image(
+            f"{charts_folder}/letter_sizes_artificial_measurements_{direction}.png",
             width=800,
             height=500,
         )
@@ -166,6 +172,7 @@ if vis_things:
             height=500,
         )
 
+# TODO add other torso measurement (ie low waist, underbust, etc) to prep for grading
 
 ## just columns:
 
@@ -275,7 +282,6 @@ if vis_things:
             height=600,
         )
 
-
 # quadrants comparing biggest or average torso measurement & height 
 # -> as grading assumes going from small/small to big/big 
 # & I wanna see just how many ppl won't be served by that I guess
@@ -293,10 +299,3 @@ if vis_things:
         width=800,
         height=800,
     )
-# for c in height_fig_dict:
-#     fig = height_fig_dict[c]
-#     fig.write_image(
-#         f"{charts_folder}/torso_vs_height_{c}.png",
-#         width=1000,
-#         height=500,
-#     )
