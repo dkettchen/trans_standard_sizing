@@ -19,6 +19,11 @@ def chest_v_hip(data):
     for study in data:
         for year in data[study]:
             for gender in data[study][year]["measurements"]:
+                # skip transfemme sub categories except for the two totals & neither 
+                # -> gives us 3 categories same as transmascs
+                if "only" in gender or "and" in gender:
+                    continue
+
                 # get data
                 full_df = data[study][year]["measurements"][gender]
 
