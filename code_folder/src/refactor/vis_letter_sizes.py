@@ -59,7 +59,8 @@ def vis_letter_sizes():
                     opacity = 0.5
                 )
             )
-            trendline = calculate_trendline([i for i in range(len(ratios))], list(ratios[ratio]))
+            # make sure it doesn't round as that messes it up here (due to <1 small numbers)
+            trendline = calculate_trendline([i for i in range(len(ratios))], list(ratios[ratio]), round_values=False)
             ratio_fig.add_trace(
                 go.Scatter(
                     x = ratios.index,
