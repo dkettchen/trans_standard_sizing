@@ -1,5 +1,11 @@
 ,avg chest where biggest,avg chest where smallest,avg waist where biggest,avg waist where smallest,avg hip where biggest,avg hip where smallest,avg height
 TSS_2026_transfemme,109.67,110.0,,88.65,107.73,,176.5
+TSS_2026_transfemme - no progesterone or breast augmentation,107.84,110.0,,88.9,108.15,,177.08
+TSS_2026_transfemme - progesterone,115.28,,,88.34,106.89,,176.15
+TSS_2026_transfemme - breast augmentation,110.8,,,90.67,116.0,,175.92
+TSS_2026_transfemme - progesterone only,116.84,,,87.81,106.89,,175.98
+TSS_2026_transfemme - breast augmentation only,108.33,,,89.0,116.0,,174.88
+TSS_2026_transfemme - progesterone and breast augmentation,114.5,,,94.0,,,178.0
 TSS_2026_transmasc - no top surgery,118.11,113.03,,86.75,103.27,,164.56
 TSS_2026_transmasc - top surgery,109.25,104.67,144.78,83.61,103.27,,164.47
 ANSUR_1988_female,97.46,,,72.55,96.89,,162.94

@@ -18,7 +18,7 @@ def vis_ratios(data:pd.DataFrame, measurement:str):
     fig_dict = {}
 
     for direction in data["TSS"][2026]["measurements"]:
-        if "surgery" in direction: # skip subdivided transmascs
+        if " - " in direction: # skip sub categories
             continue
         df = data["TSS"][2026]["measurements"][direction].dropna(how="all", axis=1)
 

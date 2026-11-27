@@ -138,8 +138,8 @@ def calculate_cup_sizes(data):
             if year not in [2002, 1988, 2026]:
                 continue
             for gender in data[study][year]["measurements"]:
-                # we only want the women & transfemmes for this one
-                if "fem" not in gender.lower():
+                # we only want the women & general transfemmes for this one
+                if "fem" not in gender.lower() or " - " in gender:
                     continue
                 df = data[study][year]["measurements"][gender]
 
@@ -215,7 +215,7 @@ def cups_by_height(data):
                 continue
             for gender in data[study][year]["measurements"]:
                 # we only want the women & transfemmes for this one
-                if "fem" not in gender.lower():
+                if "fem" not in gender.lower() or " - " in gender:
                     continue
                 df = data[study][year]["measurements"][gender]
 
@@ -271,58 +271,56 @@ def cups_by_height(data):
 
 def transition_related_cup_sizes(data):
 
-    demo_df = data["TSS"][2026]["demo"]["transfemme"]
-    df = data["TSS"][2026]["measurements"]["transfemme"]
-
-    for col in ["breast augmentation", "progesterone"]:
-        df[col] = demo_df[col]
-
     concat_list = []
 
-    # check for each combo
-        # (we don't have overbusts for those who had both atm it seems rip)
-    for mammo in ["Yes", "No"]:
-        mammo_df = df.where(df["breast augmentation"] == mammo).dropna(how="all")
-        for pro in ["Yes", "No"]:
-            pro_mammo_df = mammo_df.where(df["progesterone"] == pro).dropna(how="all")
+    for group in data["TSS"][2026]["measurements"]:
+        if "femme" not in group or not " - " in group or group in [
+            "transfemme - progesterone","transfemme - breast augmentation" # totals, not separated
+        ]:
+            continue
 
-            pro_mammo_df = pro_mammo_df.rename(columns=renaming_dict)
-            pro_mammo_df = pro_mammo_df.get(["height", "underbust", "bust", "overbust"]).dropna(how="any")
-            if len(pro_mammo_df) == 0:
-                continue
+        pro_mammo_df = data["TSS"][2026]["measurements"][group]
 
-            # get ratios between underbust & bust & overbust respectively
-            for meas_1, meas_2 in [
-                ["underbust", "overbust"],
-                ["underbust", "bust"],
-            ]:
-                pro_mammo_df[f"{meas_1}-{meas_2}"] = pro_mammo_df[meas_2] - pro_mammo_df[meas_1]
+        mammo = "Yes" if "breast augmentation" in group and "no" not in group else "No"
+        pro = "Yes" if "progesterone" in group and "no" not in group else "No"
 
-            # calculate actual cup_size
-            pro_mammo_df["cup_size"] = actual_cup(pro_mammo_df)
+        pro_mammo_df = pro_mammo_df.rename(columns=renaming_dict)
+        pro_mammo_df = pro_mammo_df.get(["height", "underbust", "bust", "overbust"]).dropna(how="any")
+        if len(pro_mammo_df) == 0:
+            continue
 
-            # create new df to summarise the results
-            new_df = pd.DataFrame()
-            # how many people had each cup size?
-            new_df["size_count"] = pro_mammo_df.groupby("cup_size")["height"].count()
-            # how much of the total population surveyed is that in %?
-            new_df["% of total"] = round((new_df["size_count"] / new_df["size_count"].sum()) * 100, 2)
+        # get ratios between underbust & bust & overbust respectively
+        for meas_1, meas_2 in [
+            ["underbust", "overbust"],
+            ["underbust", "bust"],
+        ]:
+            pro_mammo_df[f"{meas_1}-{meas_2}"] = pro_mammo_df[meas_2] - pro_mammo_df[meas_1]
 
-            # ensure AA sorts correctly
-            new_df = new_df.reset_index()
-            sorting_order = {}
-            counter = 0
-            for l in ["AA"] + [l for l in ascii_uppercase]:
-                sorting_order[l] = counter
-                counter += 1
-            new_df["cup_size"] = pd.Categorical(new_df["cup_size"], sorting_order, ordered=True)
-            new_df = new_df.sort_values(by="cup_size").set_index("cup_size", drop=True)
+        # calculate actual cup_size
+        pro_mammo_df["cup_size"] = actual_cup(pro_mammo_df)
 
-            new_df = new_df.rename(columns={
-                col: f"{col} (Mammo:{mammo}/Pro:{pro})" for col in new_df.columns
-            })
+        # create new df to summarise the results
+        new_df = pd.DataFrame()
+        # how many people had each cup size?
+        new_df["size_count"] = pro_mammo_df.groupby("cup_size")["height"].count()
+        # how much of the total population surveyed is that in %?
+        new_df["% of total"] = round((new_df["size_count"] / new_df["size_count"].sum()) * 100, 2)
 
-            concat_list.append(new_df.transpose())
+        # ensure AA sorts correctly
+        new_df = new_df.reset_index()
+        sorting_order = {}
+        counter = 0
+        for l in ["AA"] + [l for l in ascii_uppercase]:
+            sorting_order[l] = counter
+            counter += 1
+        new_df["cup_size"] = pd.Categorical(new_df["cup_size"], sorting_order, ordered=True)
+        new_df = new_df.sort_values(by="cup_size").set_index("cup_size", drop=True)
+
+        new_df = new_df.rename(columns={
+            col: f"{col} (Mammo:{mammo}/Pro:{pro})" for col in new_df.columns
+        })
+
+        concat_list.append(new_df.transpose())
 
     # turn into one df & sort
     df = pd.concat(concat_list).transpose().sort_index().transpose().fillna(0)

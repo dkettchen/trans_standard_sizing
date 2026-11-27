@@ -10,6 +10,22 @@
 0,chest,hip,waist,1,5.88,TSS,2026,transmasc - no top surgery
 1,chest,waist & hip,waist & hip,1,5.88,TSS,2026,transmasc - no top surgery
 4,hip,waist,chest,1,5.88,TSS,2026,transmasc - no top surgery
+2,hip,chest,waist,19,90.48,TSS,2026,transfemme - progesterone only
+0,chest,hip,waist,1,4.76,TSS,2026,transfemme - progesterone only
+1,chest & hip,chest & hip,waist,1,4.76,TSS,2026,transfemme - progesterone only
+0,chest,hip,waist,2,100.0,TSS,2026,transfemme - progesterone and breast augmentation
+2,hip,chest,waist,19,82.61,TSS,2026,transfemme - progesterone
+0,chest,hip,waist,3,13.04,TSS,2026,transfemme - progesterone
+1,chest & hip,chest & hip,waist,1,4.35,TSS,2026,transfemme - progesterone
+2,hip,chest,waist,16,64.0,TSS,2026,transfemme - no progesterone or breast augmentation
+0,chest,hip,waist,6,24.0,TSS,2026,transfemme - no progesterone or breast augmentation
+1,chest,waist & hip,waist & hip,1,4.0,TSS,2026,transfemme - no progesterone or breast augmentation
+3,hip,chest & waist,chest & waist,1,4.0,TSS,2026,transfemme - no progesterone or breast augmentation
+4,hip,waist,chest,1,4.0,TSS,2026,transfemme - no progesterone or breast augmentation
+0,chest,hip,waist,3,75.0,TSS,2026,transfemme - breast augmentation only
+1,hip,chest,waist,1,25.0,TSS,2026,transfemme - breast augmentation only
+0,chest,hip,waist,5,83.33,TSS,2026,transfemme - breast augmentation
+1,hip,chest,waist,1,16.67,TSS,2026,transfemme - breast augmentation
 3,hip,chest,waist,36,69.23,TSS,2026,transfemme
 0,chest,hip,waist,12,23.08,TSS,2026,transfemme
 1,chest,waist & hip,waist & hip,1,1.92,TSS,2026,transfemme

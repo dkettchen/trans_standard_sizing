@@ -201,10 +201,33 @@ def read_all_data():
 
                         data[study][year][subject][gender] = df
 
-                        # add transmasc sub categories separately too
+                        # add transmasc sub categories for top surgery separately too
                         if gender == "transmasc" and subject == "measurements":
                             data[study][year][subject]["transmasc - no top surgery"] = df.where(df["top surgery"] == "No").dropna(how="all")
                             data[study][year][subject]["transmasc - top surgery"] = df.where(df["top surgery"] == "Yes").dropna(how="all")
+
+                        # add transfemme sub categories for progesterone & mammoplasty
+                        if gender == "transfemme" and subject == "measurements":
+                            # people who had neither
+                            data[study][year][subject]["transfemme - no progesterone or breast augmentation"] = df.where(
+                                (df["progesterone"] == "No") & (df["breast augmentation"] == "No")
+                            ).dropna(how="all")
+                            # people who had progesterone (total)
+                            data[study][year][subject]["transfemme - progesterone"] = df.where(df["progesterone"] == "Yes").dropna(how="all")
+                            # people who had mammoplasty (total)
+                            data[study][year][subject]["transfemme - breast augmentation"] = df.where(df["breast augmentation"] == "Yes").dropna(how="all")
+                            # people who only had progesterone
+                            data[study][year][subject]["transfemme - progesterone only"] = df.where(
+                                (df["progesterone"] == "Yes") & (df["breast augmentation"] == "No")
+                            ).dropna(how="all")
+                            # people who only had mammoplasty
+                            data[study][year][subject]["transfemme - breast augmentation only"] = df.where(
+                                (df["progesterone"] == "No") & (df["breast augmentation"] == "Yes")
+                            ).dropna(how="all")
+                            # people who had both
+                            data[study][year][subject]["transfemme - progesterone and breast augmentation"] = df.where(
+                                (df["progesterone"] == "Yes") & (df["breast augmentation"] == "Yes")
+                            ).dropna(how="all")
 
                 else: # for survey origin which isn't gender differentiated
                     # read in relevant data

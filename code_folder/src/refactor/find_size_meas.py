@@ -62,7 +62,7 @@ def find_size_meas(data):
     size_lookup = compile_size_lookup()
 
     for direction in data["TSS"][2026]["measurements"]:
-        if "surgery" in direction:
+        if " - " in direction:
             continue
         df = data["TSS"][2026]["measurements"][direction]
 

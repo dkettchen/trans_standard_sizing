@@ -37,7 +37,7 @@ def vis_torso_proportions(data, data_case="all"):
             continue
         for year in data[study]:
             for gender in data[study][year]["measurements"]:
-                if "transmasc" in gender and gender != "transmasc": # don't separate by pre- and post-op transmascs
+                if " - " in gender: # don't separate by trans sub categories
                     continue
 
                 df = data[study][year]["measurements"][gender]

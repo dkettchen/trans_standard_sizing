@@ -6,6 +6,19 @@ waist,1,1.82,TSS,2026,transmasc - top surgery
 hip,12,70.58999999999999,TSS,2026,transmasc - no top surgery
 chest & hip,3,17.65,TSS,2026,transmasc - no top surgery
 chest,2,11.76,TSS,2026,transmasc - no top surgery
+hip,19,90.48,TSS,2026,transfemme - progesterone only
+chest,1,4.76,TSS,2026,transfemme - progesterone only
+chest & hip,1,4.76,TSS,2026,transfemme - progesterone only
+chest,2,100.0,TSS,2026,transfemme - progesterone and breast augmentation
+hip,19,82.61,TSS,2026,transfemme - progesterone
+chest,3,13.04,TSS,2026,transfemme - progesterone
+chest & hip,1,4.35,TSS,2026,transfemme - progesterone
+hip,18,72.0,TSS,2026,transfemme - no progesterone or breast augmentation
+chest,7,28.0,TSS,2026,transfemme - no progesterone or breast augmentation
+chest,3,75.0,TSS,2026,transfemme - breast augmentation only
+hip,1,25.0,TSS,2026,transfemme - breast augmentation only
+chest,5,83.33,TSS,2026,transfemme - breast augmentation
+hip,1,16.67,TSS,2026,transfemme - breast augmentation
 hip,38,73.07000000000001,TSS,2026,transfemme
 chest,13,25.0,TSS,2026,transfemme
 chest & hip,1,1.92,TSS,2026,transfemme
