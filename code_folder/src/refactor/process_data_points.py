@@ -7,10 +7,13 @@ from code_folder.src.refactor.fit_issues import get_fit_issues
 from code_folder.src.refactor.rating_height import rating_height
 from code_folder.src.refactor.suggestions import parse_suggestions
 from code_folder.src.refactor.calculate_cup_sizes import calculate_cup_sizes, cups_by_height, transition_related_cup_sizes
+from code_folder.src.refactor.check_cups_against_abrathatfits import check_cups
 from code_folder.src.refactor.crotch_volume import crotch_volume
 from code_folder.src.refactor.find_size_meas import find_size_meas
+from code_folder.src.refactor.chest_v_hip import chest_v_hip
 
 from code_folder.lookup import charts_folder
+from code_folder.src.refactor.vis_chest_v_hip import vis_chest_v_hip
 from code_folder.src.refactor.vis_ranked_torso_meas import vis_ranked_torso_measurements
 from code_folder.src.refactor.vis_fit_issues import vis_fit_issues
 from code_folder.src.refactor.vis_cup_sizes import vis_cup_sizes
@@ -51,6 +54,15 @@ if vis_things:
         f"{charts_folder}/biggest_torso_measurement.png",
         width=1500,
         height=400,
+    )
+
+chest_v_hip(data)
+for data_case in ["biggest", "difference"]:
+    fig = vis_chest_v_hip(data_case)
+    fig.write_image(
+        f"{charts_folder}/chest_v_hip_{data_case}.png",
+        width=1000,
+        height=600,
     )
 
 
@@ -137,6 +149,9 @@ if vis_things:
         width=1200,
         height=500,
     )
+check_cups(data)
+
+
 
 # get prospective sizes of people to check their actual measurements by size
 print("Assigning letter sizes...")
