@@ -108,13 +108,17 @@ def calculate_y_intercept(x_axis_values:list, y_axis_values:list, slope:float): 
     return y_intercept
 
 
-def calculate_trendline(x_axis_values:list, y_axis_values:list): # tested
+def calculate_trendline(x_axis_values:list, y_axis_values:list, round_values:bool=True): # tested 
     """
     takes x and y axis' values 
 
     calculates their trendline
 
     returns a list of new y values to use for the trendline on the graph
+
+    by default it rounds the values to 2 decimal places 
+    but this can be turned off with round=False 
+    (resulting in unrounded values)
     """
     if len(x_axis_values) == 0 or len(y_axis_values) == 0:
         return None
@@ -129,7 +133,12 @@ def calculate_trendline(x_axis_values:list, y_axis_values:list): # tested
     # y_axis_values = a * x_axis_values + b
     trendline_y_axis_values = []
     for x in x_axis_values:
-        new_value = round((a * x + b), 2)
+        # let end-user decide if we want it rounded or not
+        if round_values:
+            new_value = round((a * x + b), 2)
+        else:
+            new_value = a * x + b
+
         if new_value < 0: # we can't ever get less than 0 characters
             new_value = 0
         trendline_y_axis_values.append(new_value)

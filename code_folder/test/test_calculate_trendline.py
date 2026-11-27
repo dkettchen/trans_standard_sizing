@@ -322,3 +322,23 @@ class TestTrendline:
         input_4 = [0, 4, 2, 7]
         result_2 = calculate_trendline(input_3, input_4)
         assert result_2 == [0.4, 2.3, 4.2, 6.1]
+
+    def test_returns_list_of_values_rounded_to_two_decimal_places_by_default(self):
+        input_1 = [1, 2, 3.5, 4, 6, 7, 8, 9]
+        input_2 = [8, 7, 7, 5.5, 5, 3.5, 2.5, 2.5]
+        result = calculate_trendline(input_1, input_2)
+
+        for value in result:
+            assert round(value, 2) == value
+    
+    def test_returns_unrounded_list_of_values_for_round_False(self):
+        input_1 = [1, 2, 3.5, 4, 6, 7, 8, 9]
+        input_2 = [8, 7, 7, 5.5, 5, 3.5, 2.5, 2.5]
+        result = calculate_trendline(input_1, input_2, round_values=False)
+        rounded_result = calculate_trendline(input_1, input_2, round_values=True)
+
+        for i in range(len(result)):
+            value = result[i]
+            assert round(value, 2) != value
+            rounded_value = rounded_result[i]
+            assert round(value, 2) == rounded_value
