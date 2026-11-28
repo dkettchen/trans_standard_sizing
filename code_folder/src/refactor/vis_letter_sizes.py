@@ -31,7 +31,8 @@ def vis_letter_sizes():
         art_fig = go.Figure()
         art_fig.update_yaxes(range=[60,125])
         art_fig.update_layout(
-            title=f"Artificial vs average circumference measurements by letter size ({direction})"
+            title=f"Artificial vs average circumference measurements by letter size ({direction})",
+            showlegend=False
         )
 
         ratio_fig = go.Figure()
@@ -57,7 +58,7 @@ def vis_letter_sizes():
                     x = avg_meas.columns,
                     y = avg_meas.loc[letter_size],
                     mode = "lines+markers",
-                    name = letter_size,
+                    name = "average " + letter_size,
                     marker_color = palette[counter_1],
                 )
             )

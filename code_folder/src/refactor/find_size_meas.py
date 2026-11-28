@@ -155,7 +155,9 @@ def find_size_meas(data):
             biggest_size = avg_meas[col].max()
             biggest_size = round(biggest_size*2) / 2
             art_sizes = []
-            curr_size = biggest_size
+            # start from biggest size & increment down from there
+            # add half an increment to ensure average person in that size can fit comfortably
+            curr_size = biggest_size + round(incr/2*20)/20
             for i in range(total_sizes):
                 art_sizes.append(round(curr_size,2))
                 curr_size -= incr
