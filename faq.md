@@ -35,8 +35,8 @@ Even the trans standard sizing we aim to create from the survey data will still 
 ### The heck is anthropometry?
 Check out our [vocab section](methodology.md/#vocab)!
 
-### What pride events will you be at?
-Check out the up-to-date list [here](pride_events_2026.md).
+### What events will you be at this year?
+Check out the up-to-date list [here](events_2027.md).
 
 ### Is this a UK-specific project?
 No! The project is open to anyone around the world unless specified otherwise (ex. if we're talking about UK PPE regulations).

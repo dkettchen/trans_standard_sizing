@@ -12,16 +12,17 @@ You can follow my own socials (@dkettchen) for now, but I am also working on mak
 - [Bsky](https://bsky.app/profile/dkettchen.bsky.social)
 - [Youtube](https://www.youtube.com/@DKettchen)
 
+Find us at events:
+- [List of events 2026](events_2026.md) (concluded)
+- [List of events 2027](events_2027.md) (upcoming)
+
 ### Trans body measurements survey
 - For trans people who have been 3+ years on HRT (see participation info for more details)
 - Runs until end of 2026 (another version will be opened afterwards, to keep collecting measurements 2027-onwards to add to the data set over time)
 - Link to the 2026 survey: https://www.tinyurl.com/trans-standard-sizing
-- [Copy of the participation info](survey_participation_information_sheet.md)
-- [Copy of the questionnaire](survey_questionnaire.md)
-- [Excel file with measurements list](survey_questions_and_measurements_list.xlsx) - there is a download button on github you can click in the top-right of the file page (see [below](README.md#downloading-files) for a screenshot)
-
-We tabled at various pride events this summer, where people could get measured in person
-- [List of pride events 2026](pride_events_2026.md)
+- [Copy of the participation info](body_measurements_survey/body_measurements_2026_participation_information_sheet.md)
+- [Copy of the questionnaire](body_measurements_survey/body_measurements_2026_questionnaire.md)
+- [Excel file with measurements list](body_measurements_survey/body_measurements_2026_survey_questions_and_measurements_list.xlsx) - there is a download button on github you can click in the top-right of the file page (see [below](README.md#downloading-files) for a screenshot)
 
 We have now reached our minimum goal of 50 responses per direction, but the survey is still open, so we are now aiming for a stretch goal of 100 responses per direction. We are currently at: (last updated 15 Nov 2026):
 - Transmascs &emsp; IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII | IIIII IIIII IIIII IIIII IIIII IIIII I (81) - (19 until stretch goal of 100)
@@ -154,10 +155,10 @@ These patterning resources will be published for anyone to use.
 
 A survey to gather post-transitional trans people's body measurements, as well as context data.
 - The survey is currently live at this link: https://tinyurl.com/Trans-Standard-Sizing - Any sharing is appreciated.
-- A copy of the participation information can be found [here](survey_participation_information_sheet.md).
-- The survey at minimum collects [14 required measurements](questionnaire_images/required%20measurements%20-%20the%20bare%20minimum.png) and data about the respondents' bodies and relationship to standard sizing. There are also a number of optional measurements. A copy of the full survey questionnaire can be found [here](survey_questionnaire.md).
+- A copy of the participation information can be found [here](body_measurements_2026_participation_information_sheet.md).
+- The survey at minimum collects [14 required measurements](questionnaire_images/required%20measurements%20-%20the%20bare%20minimum.png) and data about the respondents' bodies and relationship to standard sizing. There are also a number of optional measurements. A copy of the full survey questionnaire can be found [here](body_measurements_2026_questionnaire.md).
 - The initial 2026 survey collects our first main data set, but another version of it will keep running 2027-onward to ensure people can still provide measurements over time to make the eventual final data set as big as we can get it.
-- In summer 2026 we attended pride events across the UK to measure people in person and/or spread the word to get more respondents. A list of the events can be found [here](pride_events_2026.md).
+- [In summer 2026 we attended pride events across the UK](events_2026.md) to measure people in person and/or spread the word to get more respondents.
 
 The resulting fully anonymous anthropometry data set will be open access published in relevant academic outlets/repositories to make it available to other researchers in fashion and any other fields it may be useful to.
 

@@ -358,7 +358,7 @@ Its scope excludes:
 # Other Methodology
 
 ## Measuring
-Measuring instructions and visual guidance are provided with the [survey questions](survey_questionnaire.md).
+Measuring instructions and visual guidance are provided with the [survey questions](body_measurements_survey/body_measurements_2026_questionnaire.md).
 
 No ease is built into these measurements, as we are trying to assess people's actual bodies. The only measurements with tension instructions are transfemme bra measurements, following the instructions from [ABraThatFits](https://www.abrathatfits.org/calculator.php).
 

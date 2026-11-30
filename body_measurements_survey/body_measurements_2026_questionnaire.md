@@ -5,7 +5,7 @@
 
 ## Trans Standard Sizing
 
-(...) [ ✨ [participation information](survey_participation_information_sheet.md) ✨ ] (...)
+(...) [ ✨ [participation information](body_measurements_survey/body_measurements_2026_participation_information_sheet.md) ✨ ] (...)
 
 ### **Please confirm:** 📌 
 

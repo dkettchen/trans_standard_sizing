@@ -1,17 +1,20 @@
 # Participation Information Sheet
 
-## Trans Body Measurements
+## Trans Body Measurements Survey - 2027 onward
 <!-- project description / abstract -->
 
 A lot of trans people struggle to find properly fitting clothes off-the-rack. Even existing sewing resources rely heavily on cis proportions hence don't work for most of us, and getting one's entire wardrobe professionally tailored is simply not accessible to a lot of people in a community nearly 3 times as likely to experience poverty and nearly 6 times as likely to be unemployed as the general population (US Transgender Survey, 2022).
 
-This project aims to make it easier to make clothes for trans people by producing free, accessible sewing resources and guidance.
+This project aims to make it easier to make clothes for trans people by producing free, accessible sewing resources and guidance, from trans-sized patterns, trans standard measurements to grade such patterns for different sizes, and guidance on designing, adjusting, and styling gender appropriate well-fitting clothes for trans people.
 
-These will include pattern drafting methods that work for both cis and trans proportions with minimal fitting required, trans standard measurements to enable making patterns and garments in multiple sizes, and guidance on procuring/adjusting work wear for trans workers.
+## About this survey
+<!-- context for this survey in particular -->
 
-For this purpose, we are collecting the body measurements of trans people who have been on HRT for at least 3 years and some context data about their bodies and relationship to cis standard sizing.
+In 2026 we started collecting the body measurements of trans people who have been on HRT for at least 3 years, and exceeded our minimum goal of 50 responses per direction necessary to get started on creating our resources.
 
-This data set will not only give insight into trans proportions, and allow us to extract standard measurements that will fit the average trans person as well as cis sizing fit them pre-transition, but also provide an invaluable data set about post-transitional trans bodies to other research and data analysis.
+Between the ongoing nature of this project and how difficult it is to gather large-scale trans data sets like this, we want to ensure that qualifying trans people can still contribute data after 2026 in order to make our data set as big and robust as it can be for any future researchers, analysts, and practitioners who will use it down the line.
+
+This survey is a modified and abbreviated version of the original 2026 version and its anonymous data will be published yearly as an extension of the 2026 data until the end of the project.
 
 ## Who is running this project?
 <!-- about me -->
@@ -41,7 +44,7 @@ You are invited to take part in this survey if you:
 ### Clarifications:
 
 - We are trying to capture the full range of relevant trans people's measurements can take, so even if you didn't quite fit standard sizes pre-transition or if you struggle less to fit them now, you are still invited to participate if you meet the criteria above.
-- I also particularly want to encourage plus-sized people to take part, as I hope to also extract trans plus-sizes from this data set!
+- I also particularly want to encourage plus-sized people to take part, as I intend to also extract trans plus-sizing from this data set!
 - This project is label agnostic. I don't care what you identify as or what pronouns you use, as long as you meet the above criteria, you can participate.
 - If you had your initial puberty partially blocked or replaced, as long as your proportions are still different from what they would've been if you had been cis due to it, you can participate.
 - The following groups can participate but will be asked to mark this specific in the survey:
@@ -58,7 +61,7 @@ This survey asks you to engage with your body more than usual, so if you struggl
 
 Only 14 measurements are required. You can leave out as many optional measurements as you need to.
 
-If even the minimum required survey questions and measurements will cause you more stress than they are worth you may not be in a place to take this survey and that is ok. Your wellbeing is more important and we can find other participants to create this data set. Consider sharing the survey instead if you still want to help the project out! :)
+If even the minimum required survey questions and measurements will cause you more stress than they are worth you may not be in a place to take this survey and that is ok. Your wellbeing is more important and this survey is only providing supplementary data at this point anyway. Consider sharing the survey instead if you still want to help the project out! :)
 
 ## What will I be asked to do?
 **Fill out a survey**, part of which will involve **taking your measurements**. This should take around **20-45 minutes**.
@@ -72,7 +75,8 @@ It will be helpful if you can stand for a few of the required measurements, but 
 ### Technical difficulties:
 The survey is hosted on Google Forms and we've had reports that sometimes it crashes and deletes your progress, so consider writing down your measurements on a separate computer file or piece of paper so it'll be easier to fill them back in in case this happens to you.
 
-You can find [a copy of the questionnaire questions (including all the measurements and pictures) here](survey_questionnaire.md) and [an excel file to download and enter your values into here](survey_questions_and_measurements_list.xlsx).
+<!-- TODO update these files for new survey -->
+You can find [a copy of the questionnaire questions (including all the measurements and pictures) here](body_measurements_2027_questionnaire.md) and [an excel file to download and enter your values into here](survey_questions_and_measurements_list.xlsx).
 
 If the form is giving you any other trouble, please do let me know on tumblr or bluesky (@dkettchen).
 
@@ -86,8 +90,8 @@ You will be asked to provide at least these 14 measurements:
 
 - Your transition direction based on birth sex (transmasc/transfemme), as this project is label agnostic and that will be our only gender metric to group respondents by.
 - Generic info about your physical body, including age, medical transition state, and body type, as this will provide valuable context for your measurements and responses.
-- Your measurements. We will use everyone's measurements to analyse trans proportions and determine trans standard measurements later.
-- Your relationship to standard sizing, pre-transition and now, including pre-transition sizes if known, how well they fit you, how that relationship has changed since, and common fit issues you experience now, if any. This will help us make sure our trans sizing ends up equivalent, and provide valuable insights and stats on trans people's relationship to (cis) standard sizing.
+- Your measurements.
+- Your relationship to standard sizing, pre-transition and now, including pre-transition sizes if known, how well they fit you, how that relationship has changed since, and common fit issues you experience now, if any.
 - (Optionally) How you found the survey, to tell how it spread from the places it was posted/shared.
 
 This data is collected in the public interest, as this project aims to benefit the global trans and gender diverse community, and to make its anonymised data publicly available.
@@ -95,24 +99,17 @@ This data is collected in the public interest, as this project aims to benefit t
 ## What will happen to my information after the survey?
 <!-- explain data stuff incl github, publishing, anonymity & that we won't be able to delete/update it-->
 
-The responses will be published on [the project's github repository](https://github.com/dkettchen/trans_standard_sizing), where they will remain publicly available indefinitely for anyone who may find them useful. They may also be added to other Open Access Research repositories down the line.
+These additional responses will be published annually on [the project's github repository](https://github.com/dkettchen/trans_standard_sizing) alongside the original 2026 data, where they will remain publicly available indefinitely for anyone who may find them useful. The final data set will also be open access published in academic outlets eventually to make it easier to find for researchers.
 
 The responses will be anonymous and published for open access, so your data won't be able to be deleted or updated after the fact.
 
-## How will you use my information?
-<!-- explain abt data processing? -->
-
-I will clean the data and use the collected measurements and context data to determine trans standard measurements for "regular" sizing as well as our "special" categories (ex. plus-size, extra tall, extra short/petit(e), etc).
-
-I will also do some statistical data analysis to draw basic insights from the responses. (ex. How do trans proportions differ from those of cis people? ex. Just how common are these trans fit issues? ex. Does unusual height alleviate/aggravate certain fit issues? etc)
+The data will be used to add robustness to any insights gained and resources based on the measurements from previous years.
 
 ## What will happen to the results of the project?
-<!-- explain abt open publishing, mailing list, possible paper -->
+<!-- explain abt open publishing, possible paper -->
 
-The resulting sewing resources will be published for anyone to use.
-
-They will be available on [the project's github repository](https://github.com/dkettchen/trans_standard_sizing), [my website](https://www.dkettchen.com) and socials (@dkettchen) and free to be shared and reposted as much as people like.
-
-I plan on making sample garments to present the project at relevant fashion/lgbt+/tech events and publishing the results in relevant academic/industry/community outlets.
+The resulting sewing resources will be published for anyone to use. They will be available on [the project's github repository](https://github.com/dkettchen/trans_standard_sizing), [my website](https://www.dkettchen.com) and socials (@dkettchen) and free to be shared and reposted as much as people like.
 
 If you would like to keep up with the project, feel free to follow or bookmark the github repo or any of my socials (I am @dkettchen everywhere: [tumblr](https://www.tumblr.com/dkettchen) • [bluesky](https://bsky.app/profile/dkettchen.bsky.social) • [instagram](https://www.instagram.com/dkettchen/) • [youtube](https://www.youtube.com/@DKettchen)).
+
+<!-- TODO add coven tumblr in here too -->
