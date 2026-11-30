@@ -21,6 +21,7 @@ from code_folder.src.refactor.vis_letter_sizes import vis_letter_sizes
 from code_folder.src.refactor.vis_crotch_vol import vis_crotch_volume
 from code_folder.src.refactor.vis_two_ratios import vis_ratios
 from code_folder.src.refactor.vis_scars import vis_scars
+from code_folder.src.refactor.vis_scar_placement import vis_scar_placement
 
 from re import sub
 
@@ -149,7 +150,7 @@ check_cups(data) # for transfemmes who supplied all abrathatfits required measur
 # get prospective sizes of people to check their actual measurements by size
 print("Assigning letter sizes...")
 find_size_meas(data)
-if True:
+if vis_things:
     letter_size_fig_dict = vis_letter_sizes()
     for direction in letter_size_fig_dict:
         meas_fig = letter_size_fig_dict[direction]["measurements"]
@@ -281,6 +282,14 @@ if vis_things:
             width=1000,
             height=600,
         )
+# transmasc scar placement visualised
+print("Visualising transmasc scar placement...")
+scar_fig = vis_scar_placement(data)
+scar_fig.write_image(
+    f"{charts_folder}/transmasc_scar_shapes.png",
+    width=800,
+    height=800,
+)
 
 # quadrants comparing biggest or average torso measurement & height 
 # -> as grading assumes going from small/small to big/big 
