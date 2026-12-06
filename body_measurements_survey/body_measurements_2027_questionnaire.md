@@ -393,9 +393,7 @@ Ex. I would consider myself short compared to cis men but am very much average h
 ### **How well did standard sizing (in your birth sex's aisle) fit you pre-transition (in terms of physical body fit, not style/gender expression)?** 📌
 ⚪ Very well, I could easily find clothes off-the-rack that fit me in most shops
 <br>⚪ Somewhat well, I could usually find clothes off-the-rack, but experienced certain fit issues (ex. wrong length, ex. wrong circumference, etc)
-<br>⚪ Poorly, so I had to use specialist shops/sections (plus-size, extra tall, etc), but could easily find clothes there
-<br>⚪ Poorly, so I had to use specialist shops/sections (plus-size, extra tall, etc), but still experienced certain fit issues there (ex. wrong length, ex. wrong circumference, etc)
-<br>⚪ Poorly, so I would have had to use specialist shops/sections (plus-size, extra tall, etc), but I didn't (very often; ex. because they weren't available to me).
+<br>⚪ Poorly, I couldn't usually find properly fitting clothes off-the-rack
 <br>⚪ Very poorly, I have never had properly fitting clothes/I needed custom tailoring to have any clothes that fit correctly
 <br>⚪ Not applicable (ex. I didn't shop in birth sex aisle, I only wore homemade clothes, etc)
 
