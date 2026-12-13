@@ -2,24 +2,23 @@
 ## Useful links, site map, and how to download files from github
 
 ### Follow the project
-You can follow my own socials (@dkettchen) for now, but I am also working on making accounts (on tumblr and insta) for my fashion projects (coven), including this project:
+Most of these are just my personal accounts (@dkettchen). Coven is my fashion-dedicated tumblr side blog.
 - Tumblr 
     - [coven](https://renzoller-coven.tumblr.com/)
     - [dkettchen](https://dkettchen.tumblr.com/) 
-- Instagram 
-    - coven [coming soon]
-    - [dkettchen](https://www.instagram.com/dkettchen/)
-- [Bsky](https://bsky.app/profile/dkettchen.bsky.social)
+- [Instagram](https://www.instagram.com/dkettchen/)
 - [Youtube](https://www.youtube.com/@DKettchen)
+<!-- - [Bsky](https://bsky.app/profile/dkettchen.bsky.social) -->
 
 Find us at events:
-- [List of events 2026](events_2026.md) (concluded)
-- [List of events 2027](events_2027.md) (upcoming)
+- [List of events 2027](events_2027.md)
+
+Previous events:
+- [List of events 2026](events_2026.md)
 
 ### Trans body measurements survey
 - For trans people who have been 3+ years on HRT (see participation info for more details)
-- Runs until end of 2026 (another version will be opened afterwards, to keep collecting measurements 2027-onwards to add to the data set over time)
-- Link to the 2026 survey: https://www.tinyurl.com/trans-standard-sizing
+- Link to the survey: https://www.tinyurl.com/trans-standard-sizing
 - [Copy of the participation info](body_measurements_survey/body_measurements_2026_participation_information_sheet.md)
 - [Copy of the questionnaire](body_measurements_survey/body_measurements_2026_questionnaire.md)
 - [Excel file with measurements list](body_measurements_survey/body_measurements_2026_survey_questions_and_measurements_list.xlsx) - there is a download button on github you can click in the top-right of the file page (see [below](README.md#downloading-files) for a screenshot)
@@ -67,32 +66,38 @@ Existing sewing resources also heavily rely on these cis standard measurements, 
 
 However, most trans people did fit into their birth sex's sizes pre-transition, so trans proportions are no more inconsistent than cis ones. Current sewing resources and commercial sizing just weren't made for them!
 
-If there were standard measurements and drafting methods that work for trans proportions, one could make sewing patterns (custom or ready-made) and create clothes that fit trans people as well as what cis people can expect from store-bought clothes.
+If there were standard measurements that work for trans proportions, one could make standardised sizing that fits trans people as well as what cis people can expect from store-bought clothes.
 
-> Ex. Getting a suit made-to-measure by a professional tailor is incredibly expensive, but if we had a drafting method and/or ready-made pattern for a transmasc suit, any transmasc with sewing skills (or access to someone else's sewing skills) could make a suit that fits them as well as what cis men can buy at the store for essentially just material costs.
+> Ex. Getting a suit made-to-measure by a professional tailor is incredibly expensive, but if we had a ready-made pattern for a transmasc suit, any transmasc with sewing skills (or access to someone else's sewing skills) could make a suit that fits them as well as what cis men can buy at the store for essentially just material costs.
 
 This will not only be useful to trans people and their loved ones making them clothes at home, but also to anyone in fashion industry/clothing manufacturing who has (or could have) trans customers.
 
-> Ex. I need high-vis at work, but don't fit standard issue. Ill-fitting PPE is not regulation, so I need custom-adjusted or -made high-vis clothing whose design still has to conform to regulation. Our supplier offers alterations but has *literally given up* on my case as they can't provide the level of custom drafting/in person fitting required, so we have to use a professional tailor instead. If there was guidance based on our precedent, other companies with trans employees could have an easier time in future.
+> Ex. I need high-vis at work, but don't fit standard issue. Ill-fitting PPE is not regulation-compliant, but our supplier who offers alterations has *literally given up* on my case due to how extensive the adjustment would need to be. In the end we had to dig up the text of the standards in question and I got permission to resew my PPE using my own patterns. With guidance and premade sewing resources other companies with trans employees could have an easier time with this in future.
 
-> Ex. Currently the only option for transmascs to get a men's suit is to get it custom-made, which is not financially viable for the vast majority of people. Most services that offer this, whether local tailors or high street men's wear chains, work off a (cis-sized) block pattern they alter to create these suits. If they had a trans-sized block on file, they could make generic trans-sized suits to order, either removing the need to alter the pattern altogether or reducing final alterations to the same amount their much cheaper alteration service is used to from cis customers.
+> Ex. Custom-made suits are not financially viable for most people. Most services that offer this work off a (cis-sized) block pattern they alter as needed. If they had a transmasc-sized block on file, it would remove the need for pattern alteration beyond the amount their much cheaper alteration services are used to from cis customers.
 
-> Ex. With free, data-based resources, queer and allied small business owners and makers (including those who are themselves trans/gender diverse) will be able to make ready-made clothes and patterns for trans and other gender diverse people without the need to fit in person on an individual, increasing their potential customer reach, the reliability of their fit, and the amount of money they can make while serving their community.
+> Ex. With free resources based on real data, queer and allied small businesses will be able to make ready-made clothes and patterns for trans and gender diverse customers without the need to fit on each individual, increasing their customer reach, reliability of fit, and amount of money they can make while serving their community.
 
 ### Goal of the project
 
-The goal of this project is to make it easier to size clothing for trans people who struggle to find gender-appropriate clothes off-the-rack.
+The goal of this project is to make it easier to make clothing for trans people who struggle to find gender-appropriate clothes off-the-rack.
 
 It will primarily involve:
-- providing an evidence base of post-transitional trans adults' body measurements, and data-informed trans standard measurements to use for pattern drafting ready-made trans sizing
-- guidance and resources for making, adjusting, and otherwise navigating clothes for trans people, which should include:
-    - pattern drafting methods and/or ready-made trans-sized patterns for our most-requested garment types (ex. transmasc suitwear, transfemme one pieces like maxi-dresses) as well as block patterns for upper and lower body garments
-    - guidance specific to work wear (ex. uniforms, business wear, PPE), and on adjusting the fit of high-vis while remaining compliant with UK regulations
+- documenting the body measurements of post-transitional trans adults
+- creating a table of trans standard measurements to grade trans-sized patterns to multiple sizes
+- creating ready-made trans-sized patterns that fit trans people post-transition as well as their birth sex' cis standard sizing would've fit them pre-transition
+    - a suit pattern for transmascs (jacket, shirt, trousers, ideally also a waistcoat)
+    - a one piece pattern for transfemmes (maxi-dress / jumpsuit mix and match)
+    - a bodice/torso block pattern for either direction
+    - a trouser block pattern for either direction
+- documenting other information about trans people's clothing issues, habits and preferences
+- creating guidance on designing, styling, altering, and making clothes for trans and other gender diverse people
 
 Ideally the results of this project will also be useful to:
-- create trans sized garments in textile crafts other than sewing/tailoring (f.e. knit wear)
-- other fields where body measurements make a difference and trans people's measurements are currently not accounted for (f.e. calculating chest volume in cardiovascular science)
-- cis people with custom fit needs (f.e. anyone of unusual height, plus sized, and/or with certain disabilities)
+- other textile crafts (ex. knit wear)
+- other fields that use anthropometry data and currently lack trans data (ex. calculating chest volume in cardiovascular science)
+- crossdressing cis people (who have the same bone fit issues as trans people)
+- cis people with custom fit needs (ex. guidance on how to adjust PPE while staying regulation-compliant)
 
 ### Additional information
 
@@ -106,7 +111,7 @@ For any other questions, please check our [FAQ](faq.md).
 ## Who is running this project?
 <!-- about me -->
 
-Hi! My name is Ren Zoller (@dkettchen). I'm a gender non-conforming trans man in my late 20s based in Manchester, UK. 
+Hi! My name is Ren Zoller (@dkettchen). I'm a gender non-conforming trans man based in Manchester, UK. 
 
 I was a femme-presenting nonbinary for about a decade and only started successfully being able to pass as male as recently as 2024 (5+ years into medical transition). 
 With misgendering suddenly no longer being unavoidable, I had to actually seriously engage with men's fashion for the first time in my life.
@@ -126,72 +131,6 @@ I want to make fashion more accessible and fun for us again (*without* every las
 This research project will form the foundation for that.
 
 In my day job I work as a data engineer at Metrolink, and am a degree apprentice in data analysis at Manchester Metropolitan University. I also have a background in art/visual storytelling and trans community work/LGBT+ awareness training.
-
-## What does the project entail?
-
-### Trans patterning
-
-This aspect of the project intends to:
-
-1) Demonstrate that currently available sizing, including pattern drafting methods, are inadequate for trans proportions.
-
-2) Develop a means to create patterns that work for trans proportions that will require minimal fitting and pattern manipulation. The base patterns we want to cover include:
-    - A transmasc suit (pants, shirt, and a jacket), as appropriate suitwear is a core style of menswear and currently inaccessible to most transmascs outside of custom made-to-measure. Suit wear was the most-requested item for transmascs in our survey.
-    - One piece garments (ex. maxi dress, jumpsuit) for transfemmes, as this was one of the most requested item types for transfemmes in our survey so far.
-    - A bodice/torso and pant block pattern for transmascs and transfemmes, as these will enable drafting any other styles from there.
-
-3) Prototype garments and verify their fit on the community in person.
-    - To assure our final standard sizing patterns do actually fit the average trans person as well as intended.
-    - To gain insights to share in our guidance for pattern drafting for trans people.
-    - To document information about the trans bodies we interact with in person (ex. photos of people wearing our prototypes, documenting fit issues we found, etc) to assure that other researchers and makers using this project's data later, who won't have easy access to dozens of willing trans people themselves, can still learn the same insights we gained from those in person interactions.
-
-4) Produce final sample garments.
-    - To present the project at relevant events.
-    - Pictures of final garments, modelled on a fit model or trans-sized mannequin/dress form, will be included in the project data where possible.
-
-These patterning resources will be published for anyone to use.
-
-### Trans body measurements
-
-A survey to gather post-transitional trans people's body measurements, as well as context data.
-- The survey is currently live at this link: https://tinyurl.com/Trans-Standard-Sizing - Any sharing is appreciated.
-- A copy of the participation information can be found [here](body_measurements_2026_participation_information_sheet.md).
-- The survey at minimum collects [14 required measurements](questionnaire_images/required%20measurements%20-%20the%20bare%20minimum.png) and data about the respondents' bodies and relationship to standard sizing. There are also a number of optional measurements. A copy of the full survey questionnaire can be found [here](body_measurements_2026_questionnaire.md).
-- The initial 2026 survey collects our first main data set, but another version of it will keep running 2027-onward to ensure people can still provide measurements over time to make the eventual final data set as big as we can get it.
-- [In summer 2026 we attended pride events across the UK](events_2026.md) to measure people in person and/or spread the word to get more respondents.
-
-The resulting fully anonymous anthropometry data set will be open access published in relevant academic outlets/repositories to make it available to other researchers in fashion and any other fields it may be useful to.
-
-### Trans standard measurements
-
-1) Survey data will be processed, analysed and compared to existing anthropometry data sets to gain insights and determine trans standard measurements using custom code that will be created for this purpose.
-
-2) The resulting standard measurements will be tested using our patterning methods and fit models to assure they fit as well as cis standard measurements do for cis people.
-
-3) The resulting insights will be written up in an appropriate format to be published as an article/paper on the subject. 
-
-4) The standard measurements will be published for anyone to use.
-
-### Trans and gender diverse PPE and work wear guidance
-
-This part of the project intends to:
-
-1) Develop a recommended process for sourcing trans-sized PPE/work wear/uniform garments for relevant trans workers.
-
-2) Develop recommendations on navigating trans and gender diverse workers' needs, circumstances, and timelines when it comes to gendered fashion at work.
-
-3) Provide information for making trans-sized garments to pass along to a tailor or manufacturer. This should include regulatory information, trans-inclusive drafting methods, etc.
-    - While the guidance will largely focus on PPE/trade work wear, it should also include advice on formal wear as business casual is required for a lot of office jobs.
-    - The guidance on how to navigate customisation while adhering to PPE regulations should also be applicable to non-trans workers in need of a custom fit for their PPE, as this is not a problem exclusive to trans workers, and everyone deserves (and is required by regulations to have) well-fitting work wear.
-
-4) Establish an evidence base to strengthen the business case for companies to use this guidance.
-
-5) Publish the resulting guidance in industry outlets and present it at industry events.
-
-6) Ask lgbt+ organisations to include this guidance on their resource lists, so that employers and trans workers can easily find it.
-
-This part of the project will require the collaboration of relevant stakeholders in the UK transport sector.
-
 
 ## Acknowledgements
 

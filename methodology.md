@@ -52,7 +52,7 @@
 **DYSPHORIA** = the opposite of euphoria, the *worst* feeling. In this context: Gender dysphoria - the strong negative feeling most trans people feel about their birth sex. Dysphoria can have a severe impact on one's ability to do everyday tasks, navigate everyday situations, and anything to do with one's body.
 Note: Not all trans people are motivated by *dys*phoria, some are motivated by *eu*phoria about their target gender instead. Either way those feelings are what motivates them to seek transition.
 
-**GENDER INCONGRUENCE** = The boring new phrasing for the medical diagnosis trans people get for their condition. This project will instead be using the word **transgenderism** for trans people's condition as it is more accessible to the average reader.
+**TRANSGENDERISM** = the word this project will be using for the medical diagnosis trans people receive for their condition, as opposed to "gender dysphoria" or "gender incongruence", as it is the most accessible way to refer to it for a general audience.
 
 **GENDER AFFIRMING (HEALTHCARE)** = Any medical treatment meant to affirm one's gender. Largely used in trans healthcare contexts, but can also refer to gender affirming healthcare for intersex and cis people. 
 Note: Gender affirming treatment must have the informed consent of the people undergoing it. F.e. correctional surgery on intersex infants is mutilation, not gender affirming treatment.
@@ -152,7 +152,7 @@ Thank you for coming to my TED talk. You may now continue to the more project-sp
 
 2) Unisex is a lie
     - In the vast majority of contexts, unisex means "works for both cis men and cis women", not that it is gender diverse inclusive/friendly or gender neutral.
-    - In fashion it often relies on the person's underlying body and/or gendered styling to provide the appropriate gendered shape language which is the opposite effect of what trans people with misgendering worries need.
+    - In fashion it often relies on the person's underlying body and/or gendered styling to provide the appropriate gendered shape language which is the opposite effect of what people with misgendering worries need.
 
 3) Data-informed standardisation
     - Standardised sizing and fit should be based on actual statistical data of the group it's catering to.
@@ -168,6 +168,10 @@ Thank you for coming to my TED talk. You may now continue to the more project-sp
     - TSS should expect the medical interventions people of the relevant direction usually do (and do not) get.
         - ex. Most transmascs (eventually) get top surgery and if they (voluntarily) forgo it it's usually because they only had a small amount of breast tissue to begin with, so transmasc sizing should suppose flat(ter) chests, same as cis-male fashion.
         - ex. A lot of trans people don't get bottom surgery (or get it as one of the last things in their transition), so trans-sized pants should work for people with and without extra crotch volume present.
+    - TSS should try to accomodate pre-op body parts people have to live with for extended periods of time wherever possible.
+        - ex. transmasc sizing should aim to also work adequately for bound chests
+        - ex. transfemme pants should have adequate crotch space by default
+    - Common gender affirming treatment should *improve* TSS fit, not worsen it.
 
 2) Shared bone fit issues as shaped by first puberty
     - TSS should also fit better than cis-sized options on:
@@ -188,7 +192,7 @@ Thank you for coming to my TED talk. You may now continue to the more project-sp
 ## Sewing resources
 
 1) Accessible patterning
-    - Should require minimal effort and expertise to acquire a base pattern made to trans proportions.
+    - Should require minimal effort and expertise to produce a well-fitting base pattern.
     - Should be home sewist friendly.
     - Should save pros (industry or indie) time and effort.
 
@@ -198,7 +202,7 @@ Thank you for coming to my TED talk. You may now continue to the more project-sp
 
 3) Socio-economically accessible
     - The trans community isn't swimming in money, due to troubles with employment, healthcare, and safe housing (among other things).
-        - In 2022, over a third (34%) of trans people in the US were experiencing poverty, which is nearly 3 times as much as the country's general population at the time (11.5%), and 18% were unemployed, which is nearly *6 times* as much as the general popuation (3.65%). (US Transgender Survey, 2022)
+        - According to the US Trans survey (2024), in 2022 over a third (34%) of trans people in the US were experiencing poverty, which is nearly 3 times as much as the country's general population at the time (11.5%) (Shrider et al., 2023), and 18% were unemployed, which is nearly *6 times* as much as the general popuation (3.65%) (Macrotrends, no date). 
     - All sewing resources made by this project will be free to access and use.
     - They should be low-budget friendly and require minimal tools, material specificity, and prior training.
     - Users will be allowed to use them for commercial purposes to empower the community to profit off this knowledge beyond their own closets.
@@ -218,40 +222,16 @@ Thank you for coming to my TED talk. You may now continue to the more project-sp
     - Trans people should not be disadvantaged in accessing stable employment or being safe at their work place by things like lack of availability of appropriate work wear.
 
 ## Surveys
-1) Our surveys in general should
-    - not pry more than needed for data protection, safeguarding and privacy reasons
-    - collect information as generically as reasonably possible to still provide the insights we seek
-    - be open to as many people as they can be in light of the inquiry subject
-        - ex. we're interested in measurements as impacted by medical transition -> measurements survey requires HRT but only HRT (people who have/haven't had surgery/use nonbinary labels/are on non-standard doses can still participate)
-        - ex. everyone wears waistlines, regardless of gender, label, transition stage -> anyone can participate and provide useful data to compare to each other
-
-2) Anthropometry survey 
-    - measurement data should
-        - at a minimum cover measurements to assess proportions
-        - be as accessible as possible to measure
-        - cover measurements useful for pattern drafting
-    - context data should
-        - give a picture of the respondents' body type category and shapes to facilitate grouping them
-        - give an idea of respondents' proportion compared to (cis) standard sizing
-
-3) Waistline survey should
-    - account for standard as well as non-standard waistline heights found in contemporary men's and women's fashion
-    - account for and assure adequate cover of all gender categories
-        - ensure enough participation from both cis women and cis men
-            - it is assumed that trans people will provide adequate coverage as this project is in their direct interest and they are more likely to know and send it to other trans people
-        - ensure birth sex and physical goals are collected for nonbinary label users
-        - allow people to provide context data on things like transition stage and gnc-ity
-    - allow people to provide context data on other common causes of fit issues
-
-<!-- 4) Transmasc pant fit survey should
-    - give a good idea of which kinds of pant fits transmascs prefer
-    - give insight into whether junk volume/packing would be required to achieve that look
-    - allow people to provide context data on relevant aspects about their gender and fit
--->
-
-<!-- 5) Work wear survey 
-[coming at some point down the line]
--->
+Our surveys should:
+1) not pry more than necessary
+    - data protection, safeguarding and privacy
+    - collect information as generically as possible
+2) collect context information
+    - ex. transition status information for trans body measurements
+3) be appropriate to their audience
+    - ex. certain vocabulary or concepts may need more explanation or more generic paraphrases when cis people are part of the target audience while they may not when it's only trans people who can be assumed to already be familiar
+4) be open to as broad an audience as reasonably possible for the subject it investigates
+    - ex. only requiring HRT for body measurements while allowing for different surgery statuses
 
 # Scope 
 
@@ -276,7 +256,6 @@ This means it excludes or deprioritises where reasonable to:
     - ex. masc underwear without extra junk space, femme underwear with extra junk space
     - ex. masc shoes in smaller sizes, femme shoes in bigger sizes
 
-
 ### This project primarily concerns itself with contemporary everyday wear and clothing that will help prevent misgendering where possible.
 
 This means it:
@@ -297,40 +276,47 @@ This means it:
 ## Of demographic representation in our anthropometry data set
 
 ### This anthropometry data set will not be representative of the entire global trans and gender diverse community.
+Some known factors contributing to this include:
+- The project is in english
+- The surveys run online
+- Any events attended so far have been in the UK and mainland Europe.
+- The project is transmasc-led
+- The project focuses on helping people pass as something other than their birth sex
 
-- Sharing an english speaking survey online will bias the data set towards the english speaking world not only in location, language and cultural background but also in terms of racial distribution associated with it.
-    - So far it's been most shared on tumblr, which adds a strong transmasc bias as well.
-    - An online survey also requires people to have access to electronics to find and fill it out on, meaning people from lower-income backgrounds may be underrepresented.
-- Any project-internal in-person data gathering will happen in the UK, which will further contribute to the anglo- and euro-centric bias.
-- Any cis, no-med and pre-med gender diverse folks are excluded from the measurements survey as unmodified bodies are already covered by existing anthropometry data sets.
-    - [This includes no-HRT only-top-surgery transmascs being excluded, as explained in our FAQ.](faq.md#why-no-transmasc-respondants-who-only-got-top-surgery-and-dont-want-testosterone)
-- Some subsets of the trans community are less likely to qualify than others due to age, location, or gender complexity.
-- Some people dislike the buzz word of standard sizing or have less stake in the issue we're trying to solve and will be less likely to respond.
+This biases the project towards the english-speaking world, not only in location, language, and cultural background, but also in terms of racial distribution associated. Race is not a data point we track, so we cannot quantify the extent of this bias in our data, however to give an anecdotal point of reference: the vast majority of people (albeit not all of them) we measured at events were white.
 
-We are not tracking data points like location, race, socio-economic background, or gender labels/pronouns, so their bias won't be able to be properly quantified.
+Online responses tend to lean towards a younger demographic (than say in person events) and people with good access to electronic devices. 
 
-We assume these things won't interfere with our ability to analyse trans proportions.
-- ex. Sizing may vary between countries, like f.e. asian sizes being smaller than western ones, but in racially diverse countries sizing isn't segregated by race, so we assume that race doesn't impact proportions significantly enough to matter beyond not excluding anyone based on it.
+The project's spread on tumblr as well as it being run by a transmasc makes transmasc and other afab data easier to access than amab data.
+- for any survey that includes both trans directions or both trans and cis people, direction/birth sex is a data point we track to ensure we have enough responses from each sub category
+- where additional transfemme input or other amab data is required, appropriate outreach activities will be undertaken to ensure this
+
+Our body measurement data excludes cis, no-med, and pre-med gender diverse people, as unmodified bodies are already covered by existing anthropometry data sets.
+- [This includes no-HRT only-top-surgery transmascs being excluded, as explained in our FAQ.](faq.md#why-no-transmasc-respondants-who-only-got-top-surgery-and-dont-want-testosterone)
+
+Some subsets of the trans community are less likely to qualify for relevant parts of the project than others due to age, location, or gender complexity.
+
+Some people dislike the buzz word of standard sizing or have less stake in the issue we're trying to solve and therefore will be less likely to participate even if they qualify.
+
+We are not tracking data points like location, race, socio-economic background, or gender labels/pronouns beyond the bare minimum, so their bias cannot be properly quantified in the final data sets.
+
+It is assumed these things won't interfere with our ability to complete the project's aims to analyse trans proportions and create standardised trans sizing and sewing resources.
+- ex. standard sizing varies between countries (ex. asian sizes being smaller) but in racially diverse countries sizing isn't race-segregated, so it is assumed that race does not impact proportions significantly enough to matter beyond not excluding people based on it 
     <!-- cite that old anthropometry data set that only included white women for some godforsaken reason -->
-- ex. Someone who is f.e. plus sized should have similar proportions to other plus sized people regardless of whether their size is related to their class or not.
-
-We are tracking transition direction, and aim to get a minimum of 50 responses from either direction, so any directional bias should have minimal impact.
+- ex. if someone is plus size, their proportions will be similar to those of other plus sized people regardless of whether their size is related to their socio-economic background or not
 
 ## Of physical body types we record in our anthropometry data set
 
-### This survey is about post-transitional trans bodies. 
+### The body measurements survey is about post-transitional trans bodies. 
 It excludes unmodified bodies as those are covered by existing anthropometry data sets.
 
 Working with (a specific subset of) post-transitional bodies means:
-
 - being aware of what those body types entail
     - ex. anyone who has been on E for 3+ years has grown breasts
     - ex. anyone who has had double incision top surgery will have big horizontal chest scars
-
 - not having to worry about certain things
     - ex. to physically reproduce, transmascs would have to go off T, which would auto-disqualify them from our survey, so we don't need to worry about waist measurements being impacted by that
     - ex. any controversy around categorisation as trans or not and questions around passing goals that may exist within certain labels are eliminated by only including people who have been and remain on cross-sex HRT for several years
-
 - being mindful of dysphoria
     - ex. any measurements that may trigger dysphoria and are not required for comparing proportions should be optional
 
@@ -338,11 +324,11 @@ Working with (a specific subset of) post-transitional bodies means:
 This means it is only interested in commercially available categories (ex. plus-size, extra tall, petit(e)) and aspects known to require special pattern drafting considerations (ex. muscularity, age).
 
 Its scope excludes:
-
 - Transfemme muscularity, as transfemmes this far into HRT are unlikely to be muscular enough for it to cause patterning problems compared to more common highly muscular transmascs.
     - E doesn't let you build as much muscle as T.
     - Most transfemmes are actively trying not to be too muscular for dysphoria, passing, and transphobic harassment reasons.
     - This is a project about fashion, not trans people in sport (sportswear not withholding), so transfemme muscle mass should not be a relevant data point.
+    - As an anecdotal reference point: I would not qualify a single transfemme we measured in person as "muscular" (to the extent you may see in f.e. cis female athletes)
 - Whether or not people are intersex.
     - Intersex is an umbrella term for like 40 wildly different conditions, with very different anatomy.
         - Some intersex people have gone through a different medical pathway/may be more limited in their trans medical options due to their condition.
@@ -362,7 +348,7 @@ Measuring instructions and visual guidance are provided with the [survey questio
 
 No ease is built into these measurements, as we are trying to assess people's actual bodies. The only measurements with tension instructions are transfemme bra measurements, following the instructions from [ABraThatFits](https://www.abrathatfits.org/calculator.php).
 
-Due to relying on individuals measuring themselves and the chaotic environment of measuring event attendees at prides, rather than in a controlled environment studies surveying the general population may be able to provide, we are expecting a certain level of human error and inaccuracies in the final measurements.
+Due to relying on individuals measuring themselves and the chaotic environment of measuring event attendees at pride events, rather than in a controlled environment studies surveying the general population may be able to provide, we are expecting a certain level of human error and inaccuracies in the final measurements.
 
 The author aims to remove as many identifiably unrealistic measurements as possible via data cleaning, but the measurement data should still not be assumed to be 100% accurate or exact. This data set is intended to give approximate and generaliseable insights into trans proportions.
 
@@ -385,22 +371,15 @@ To get a base idea of what kind of measurements might be needed for pattern draf
 
 ## Other bibliography
 
-Merriam-Webster Dictionary (no date) *Anthropometry*. Available at: https://www.merriam-webster.com/dictionary/anthropometry (Accessed 12 February 2026)
+Bolze, A., Bruce, L., Khouri, A.N., et al. (2023) *Long-Term Regret and Satisfaction With Decision Following Gender-Affirming Mastectomy*. Available at: https://jamanetwork.com/journals/jamasurgery/fullarticle/2808129 (Accessed: 21 February 2026)
 
 Dreijerink, K. and Geels, R. (2025) *Addition of Progesterone Leads to Increased Breast Growth for Transgender Women*. Available at: https://www.amsterdamumc.org/en/spotlight/addition-of-progesterone-leads-to-increased-breast-growth-for-transgender-women.htm (Accessed: 21 February 2026)
 
-Bolze, A., Bruce, L., Khouri, A.N., et al. (2023) *Long-Term Regret and Satisfaction With Decision Following Gender-Affirming Mastectomy*. Available at: https://jamanetwork.com/journals/jamasurgery/fullarticle/2808129 (Accessed: 21 February 2026)
+James, S.E., Herman, J.L., Durso, L.E., & Heng-Lehtinen, R. (2024). *Early Insights: A Report of the 2022 U.S. Transgender Survey.* National Center for Transgender Equality, Washington, DC. 
 
-<!--  
-more sources to add:
-- ... do I need to cite myself????
-- more on that gender affirming healthcare as recommended
-    - check the list from finnster's anne health video
-    - check the charities that have lists like that too
-- cite some transmasc comics?
-    - ex boys run the riot has a bit about gendered uniforms (as does the one shot that preceded it iirc)
-        - TODO buy boys run the riot hard copies for myself anyway
-    - ex nd stevenson's substack ones
-- cite boscos ffs video?
-- sources about PPE regulations! re require appropriate fit & gendering & that the latter was introduced to help cis women
--->
+Macrotrends (no date) *U.S. Unemployment Rate (1990-2026).* Available at: https://www.macrotrends.net/global-metrics/countries/usa/united-states/unemployment-rate (Accessed: 25 November 2026).
+
+Merriam-Webster Dictionary (no date) *Anthropometry*. Available at: https://www.merriam-webster.com/dictionary/anthropometry (Accessed 12 February 2026)
+
+Shrider, E. A., Creamer, J. (2023) *Poverty in the United States: 2022.* Available at: https://www.census.gov/library/publications/2023/demo/p60-280.html (Accessed: 25 November 2026).
+
