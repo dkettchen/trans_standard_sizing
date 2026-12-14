@@ -42,8 +42,9 @@ The project doesn't require machine learning to achieve what we are trying to do
     - Please do not cross the picket line if you are an ally or member of this community.
 
 ### If you want to use this data in your own research/project that involves ML
+- You may not use any image files from this repo as training data for genAI that generates new images as that is not the intended purpose of the images included in the project's data.
 - You may use small-scale ML that wasn't trained on stolen data and does not feed data back to a third party data set.
     - This may include things like non-generative AI, custom-built, and locally/self-run software (including small-scale, custom-built, locally run generative AI).
     - In such cases, it is your own responsibility to optimise the data for your use.
 - By using our data for your project, you are also subject to our [licensing](license.md). You must give credit to us as your data source and open access publish your own project/results under the same CC BY-SA license.
-- Additionally, if you used our data, you must publicly declare how much and what kind of AI you used in your project, ideally including a [REAL rating](https://www.realgoodai.org/real-rating), for transparency.
+- Additionally, if you used our data, you must publicly declare how much and what kind of AI you used in your project, ideally including a [REAL rating](https://www.realgoodai.org/real-rating) or similar, for transparency.

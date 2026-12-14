@@ -18,18 +18,18 @@ Standard sizing works well enough for a lot of people. That is why it exists. To
 
 Cis men's and women's bodies demonstrably differ in size and proportion (we do already have anthropometry data about this, which existing standard sizing is based on). After first puberty, your bones don't change anymore, meaning the vast majority of trans people also differ from their respective cis peers, even post-transition. This renders standard sizing's usefulness void in our case, as it's not made for our proportions.
 
-While this is well-known community wisdom, we currently lack quantifyable data about it, so this project's body measurements survey, in part, is meant to provide that. (So far the data coming in seems to support the idea!)
+While this is well-known community wisdom, we currently lack quantifyable data about it, so this project's body measurements survey, in part, is meant to provide that.
 
-[The primary goal of this project is to make clothing more accessible for trans people](README.md/#goal-of-the-project), regardless of whether or not they fit standard sizing pre-transition.
+In creating standardised trans sizing we can reinstate that base usefulness of standard sizing for our community.
 
-However I also want to recreate commercially available sizing for those trans people it did work for pre-transition, in order to enable ready-made patterns and clothes that work for most of us and reinstate that base usefulness of standard sizing for us.
+For those who didn't fit standard sizing well pre-transition, we still aim to provide an inclusive sizing range (ex. including plus sizes, sizing for unusual heights, etc) and guidance on how to grade between sizes. Trans-sized patterns should also form a better base to work off when altering patterns for custom fit than cis-sized patterns would.
 
 ### Is this project only for trans people/post-transitional people/people on HRT?
 No! While the project's [primary focus is on trans people and their typical physical endstates](methodology.md#guiding-principles), the only part exclusive to trans people on HRT is the body measurements survey/anthropometry data aspect. 
 
-The drafting methods and work wear guidance aim to eventually improve fashion accessibility for a wide variety of people within and far beyond the trans and gender diverse community. 
+The final data, patterns, and guidance aim to eventually improve fashion accessibility for a wide variety of people within and far beyond the trans and gender diverse community. 
 
-Even the trans standard sizing we aim to create from the survey data will still fit non-qualifying trans people and cis crossdressers better than cis sized options as the bones remain the same. 
+The trans standard sizing we aim to create will still fit non-qualifying trans people and cis crossdressers better than cis-sized options as the bones remain the same. 
 > ex. Transmasc sizing will have more room for hips and slimmer shoulders than cis men's sizing.
 
 ### The heck is anthropometry?
@@ -47,6 +47,18 @@ There are no clothes yet. This is a research project. We aim to create data, sew
 Once those are done, you are welcome to use them to make your own clothes, make patterns or clothes to sell to others, or get your employer to provide appropriately fitting work-required clothing (ex. PPE, uniforms, etc). 
 
 All our resources will be published for free [under a Creative Commons license](license.md).
+
+### So when can we get the patterns?
+
+I intend to release a very, very rudimentary version of the patterns I'll be prototyping in 2027 as soon as possible (likely by summer 2027). This will at the very least include the transmasc suit jacket, but hopefully also button-up shirts for both directions and a dress bodice pattern for the transfemmes.
+
+This early version will only include very limited sizes, no instructions, and won't have been tested on anyone other than myself/my friends yet, it is merely intended to provide interim patterns for anyone who needs them urgently. 
+
+> ex. If someone is getting married this year, I don't want them to be left without a transmasc suit jacket I'd literally have the pattern lying around for!
+
+The first proper finished patterns are expected by 2028.
+
+You can follow my patterning progress on [instagram](https://www.instagram.com/dkettchen/) or my [tumblr side blog](https://renzoller-coven.tumblr.com/).
 
 ## Trans body measurements survey
 
@@ -73,11 +85,13 @@ It takes around 3-5 years for all the HRT meat changes (ex. muscle and fat redis
 
 To some extent, but it's mostly self-funded.
 
-The project was awarded £1000 in seed funding by MMU's Making Great Community Incubator 2026, which I am using for the parts of the project I am working on in summer 2026 (ex. covering costs for attending/tabling at pride events: travel, stall fees, materials, etc).
+In 2026, the project was awarded £1000 in seed funding by MMU's Making Great Community Incubator, which I used for the parts of the project done that summer (ex. covering costs for attending/tabling at pride events: travel, stall fees, materials, etc).
 
 The project doesn't need a huge budget, and I have a full-time tech job, so I am able to cover my own living expenses and any costs arising from the project (ex. sewing material costs, etc) without issue, unlike a PhD student or staff researcher who would rely on research funding alone for their income and budget.
 
 I decided not to apply to public research funding, as neither I nor the project need it and it would have delayed the project. I want to get trans people, myself included, clothes as soon as possible, as they are an everyday necessity.
+
+We will have a tip jar and stickers to sell at event stalls starting in 2027 for anyone who wants to financially support the project. All proceeds will go right back into the project budget (ex. event fees, etc). Any other costs will be self-funded for the foreseeable future.
 
 ### Are you institutionally backed?
 
