@@ -18,8 +18,8 @@ def vis_letter_sizes():
     for direction in ["transmasc", "transfemme"]:
         df = pd.read_csv(f"{processed_data_folder}/letter_sizes_measurements_{direction}.csv").set_index("letter_sizes")
 
-        avg_meas = df.get(["chest", "waist", "hip"]).iloc[::-1]
-        art_meas = df.get(["artificial chest", "artificial waist", "artificial hip"]).iloc[::-1]
+        avg_meas = df.get(["chest", "underbust", "waist", "low waist", "hip"]).iloc[::-1]
+        art_meas = df.get(["artificial chest", "artificial underbust", "artificial waist", "artificial low waist", "artificial hip"]).iloc[::-1]
         ratios = df.get(["waist_to_chest", "waist_to_hip", "chest_to_hip"])
 
         meas_fig = go.Figure()
@@ -68,7 +68,8 @@ def vis_letter_sizes():
                     y = art_meas.loc[letter_size],
                     mode = "lines+markers",
                     name = "artificial " + letter_size,
-                    marker_color = "black",
+                    marker_color = "black" if letter_size != "M" else "red", 
+                        # mark M with a different colour as we don't have a legend for this one
                 )
             )
             counter_1 += 1

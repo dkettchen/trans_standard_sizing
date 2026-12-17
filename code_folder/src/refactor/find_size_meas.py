@@ -95,7 +95,8 @@ def find_size_meas(data):
         df = df.dropna(how="all", axis=1).rename(columns=renaming_dict)
         
         # get main measurements & height
-        get_columns = ["chest","waist","hip","height"]
+        measurements_list = ["chest", "underbust", "waist", "low waist", "hip"]
+        get_columns = measurements_list + ["height"]
         df = df.get(get_columns)
 
         df["avg_torso_meas"] = (df["chest"] + df["waist"] + df["hip"]) / 3
@@ -138,21 +139,23 @@ def find_size_meas(data):
             height_counter += increment_height
 
         # get average measurements for each letter size
-        avg_meas = df.groupby("letter_sizes").mean().apply(round, args=[2]).get(["chest", "waist", "hip", "height"])
+        avg_meas = df.groupby("letter_sizes").mean().apply(round, args=[2]).get(get_columns)
         avg_meas["count"] = df.groupby("letter_sizes").count()["height"]
         avg_meas["%"] = ((avg_meas["count"] / avg_meas["count"].sum()) * 100).apply(round, args=[2])
         # add ratios between the measurements
         for a, b in [["waist", "chest"], ["waist", "hip"], ["chest", "hip"]]:
             avg_meas[f"{a}_to_{b}"] = (avg_meas[a] / avg_meas[b]).apply(round, args=[4])
         
-
         # calculate increments & articial measurements based on them
-        total_sizes = len(avg_meas)
-        increment = (avg_meas.get(["chest", "waist", "hip"]).iloc[-1] - avg_meas.get(["chest", "waist", "hip"]).iloc[0]) / (total_sizes-1)
+        # remove sizes that didn't have enough people to make a good average
+        rep_meas = avg_meas.where(avg_meas["count"] >= 3).dropna(how="all")
+
+        total_sizes = len(rep_meas)
+        increment = (rep_meas.get(measurements_list).iloc[-1] - rep_meas.get(measurements_list).iloc[0]) / (total_sizes-1)
         increment = increment.apply(lambda x: round(x*20) / 20) # round to nearest 0.05
         for col in increment.index:
             incr = increment[col]
-            biggest_size = avg_meas[col].max()
+            biggest_size = rep_meas[col].max()
             biggest_size = round(biggest_size*2) / 2
             art_sizes = []
             # start from biggest size & increment down from there
@@ -162,10 +165,15 @@ def find_size_meas(data):
                 art_sizes.append(round(curr_size,2))
                 curr_size -= incr
             art_sizes = art_sizes[::-1]
-            avg_meas[f"artificial {col}"] = art_sizes
+            rep_meas[f"artificial {col}"] = art_sizes
+
+        # low waist has too much variation, 
+        # but the most consistent shape seems to be a straight-ish line between waist & hip
+        # so we just replace it
+        rep_meas["artificial low waist"] = ((rep_meas["artificial waist"] + rep_meas["artificial hip"]) / 2).apply(round, args=[2])
 
         # save average measurements to file
-        avg_meas.to_csv(f"{processed_data_folder}/letter_sizes_measurements_{direction}.csv")
+        rep_meas.to_csv(f"{processed_data_folder}/letter_sizes_measurements_{direction}.csv")
 
 
 
