@@ -5,16 +5,16 @@
 
 A lot of trans people struggle to find properly fitting clothes off-the-rack. Even existing sewing resources rely heavily on cis proportions hence don't work for most of us, and getting one's entire wardrobe professionally tailored is simply not accessible to a lot of people in a community nearly 3 times as likely to experience poverty and nearly 6 times as likely to be unemployed as the general population (US Transgender Survey, 2022).
 
-This project aims to make it easier to make clothes for trans people by producing free, accessible sewing resources and guidance, from trans-sized patterns, trans standard measurements to grade such patterns for different sizes, and guidance on designing, adjusting, and styling gender appropriate well-fitting clothes for trans people.
+This project aims to make it easier to make clothes for trans people and other gender diverse people by producing free, accessible sewing resources and guidance, from trans-sized patterns, trans standard measurements to grade such patterns for different sizes, and guidance on designing and styling gender appropriate, well-fitting clothes for us.
 
 ## About this survey
 <!-- context for this survey in particular -->
 
-In 2026 we started collecting the body measurements of trans people who have been on HRT for at least 3 years, and exceeded our minimum goal of 50 responses per direction necessary to get started on creating our resources.
+We have been collecting the body measurements of trans people who have been on HRT for 3+ years since the beginning of 2026 to create a data set we can use to analyse trans proportions and create trans standard measurements from it. We have now successfully exceeded our minimum goal of 50 responses per direction necessary to analyse the data and create our standard sizing.
 
-Between the ongoing nature of this project and how difficult it is to gather large-scale trans data sets like this, we want to ensure that qualifying trans people can still contribute data after 2026 in order to make our data set as big and robust as it can be for any future researchers, analysts, and practitioners who will use it down the line.
+However to make the final data set as big and robust as it can be, we want to ensure that qualifying trans people can still contribute their measurements until the end of the project, even after 2026. Trans data of this scale is hard to come by, so we want to make the most of the opportunity this project offers to produce valuable data for any future researchers, analysts and practitioners who will use it down the line.
 
-This survey is a modified and abbreviated version of the original 2026 version and its anonymous data will be published yearly as an extension of the 2026 data until the end of the project.
+This survey is a slightly modified version of [the original 2026 version](body_measurements_2026_questionnaire.md) (i.e. streamlining certain questions, removing some measurements) and its anonymous data will be published yearly as an extension of the 2026 data until the end of the project (expected 2029-2030).
 
 ## Who is running this project?
 <!-- about me -->
@@ -61,7 +61,11 @@ This survey asks you to engage with your body more than usual, so if you struggl
 
 Only 14 measurements are required. You can leave out as many optional measurements as you need to.
 
-If even the minimum required survey questions and measurements will cause you more stress than they are worth you may not be in a place to take this survey and that is ok. Your wellbeing is more important and this survey is only providing supplementary data at this point anyway. Consider sharing the survey instead if you still want to help the project out! :)
+If even the minimum required survey questions and measurements will cause you more stress than they are worth you may not be in a place to take this survey and that is ok. Your wellbeing is more important. 
+
+Also remember that we have already reached our minimum goal, this survey is only collecting supplementary data at this point, so you can rest easy knowing the resources can be made with or without your measurements.
+
+Consider sharing the survey instead if you still want to help the project out! :)
 
 ## What will I be asked to do?
 **Fill out a survey**, part of which will involve **taking your measurements**. This should take around **20-45 minutes**.
@@ -78,12 +82,12 @@ The survey is hosted on Google Forms and we've had reports that sometimes it cra
 <!-- TODO update these files for new survey -->
 You can find [a copy of the questionnaire questions (including all the measurements and pictures) here](body_measurements_2027_questionnaire.md) and [an excel file to download and enter your values into here](survey_questions_and_measurements_list.xlsx).
 
-If the form is giving you any other trouble, please do let me know on tumblr or bluesky (@dkettchen).
+If the form is giving you any other trouble, please do let me know on tumblr, instagram, or bluesky (@dkettchen).
 
 ###
 
 You will be asked to provide at least these 14 measurements:
-![image](questionnaire_images/required%20measurements%20-%20the%20bare%20minimum.png)
+![image](../questionnaire_images/required%20measurements%20-%20the%20bare%20minimum.png)
 
 ## What information about me will you collect and why?
 <!-- explain what survey will ask about and reasons for each -->
@@ -103,13 +107,11 @@ These additional responses will be published annually on [the project's github r
 
 The responses will be anonymous and published for open access, so your data won't be able to be deleted or updated after the fact.
 
-The data will be used to add robustness to any insights gained and resources based on the measurements from previous years.
+This data will be used to add robustness to any insights gained and resources based on the measurements from previous years.
 
 ## What will happen to the results of the project?
 <!-- explain abt open publishing, possible paper -->
 
-The resulting sewing resources will be published for anyone to use. They will be available on [the project's github repository](https://github.com/dkettchen/trans_standard_sizing), [my website](https://www.dkettchen.com) and socials (@dkettchen) and free to be shared and reposted as much as people like.
+The resulting sewing resources will be published for anyone to use. They will be available on [the project's github repository](https://github.com/dkettchen/trans_standard_sizing), [my website](https://www.dkettchen.com) and socials (@dkettchen) and free to be shared and reposted as much as people like. You can already find the 2026 data set on there.
 
-If you would like to keep up with the project, feel free to follow or bookmark the github repo or any of my socials (I am @dkettchen everywhere: [tumblr](https://www.tumblr.com/dkettchen) • [bluesky](https://bsky.app/profile/dkettchen.bsky.social) • [instagram](https://www.instagram.com/dkettchen/) • [youtube](https://www.youtube.com/@DKettchen)).
-
-<!-- TODO add coven tumblr in here too -->
+If you would like to keep up with the project, feel free to follow or bookmark the github repo or any of my socials (I am @dkettchen everywhere: [tumblr](https://www.tumblr.com/dkettchen) • [bluesky](https://bsky.app/profile/dkettchen.bsky.social) • [instagram](https://www.instagram.com/dkettchen/) • [youtube](https://www.youtube.com/@DKettchen)). I also have a dedicated fashion side blog on tumblr: [renzoller-coven](https://www.tumblr.com/renzoller-coven)
