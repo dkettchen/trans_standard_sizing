@@ -70,14 +70,14 @@ Required measurements will be marked with 📏
 | 📏 **Chest circumference** 📌 <br>The widest part of your chest ![](questionnaire_images/transmasc_measurements/transmasc_chest_circumference.png) | All chest measurements in this section and beyond, other than the underbust measurement, are optional for you, please do not feel obliged if you struggle or do not feel comfortable with any of them. | The only required measurements in this section are bust and underbust circumference. <br><br> The optional ones will include a bunch of intricate bust measurements used for drafting bras and determining bra size using tools like [ABraThatFits' bra size calculator](https://www.abrathatfits.org/calculator.php). <br><br> Please take the measurements in this section without a bra on if possible. If that is not possible, please wear a well-fitting, non-padded bra or bralette. <br><br> For any single-breast measurements, please measure on the same breast for all of them. If your breasts are very asymmetrical, you can measure both sides and put in the average if you prefer. <br><br> If you have had one breast removed or reduced such as for cancer treatment, use the other breast. If you have had both breasts fully removed for any reasons, feel free to leave out the optional bra-specific measurements entirely. |
 | **Front chest** <br> The front "half" of your chest measurement from side to side (to where your side seams will be). ![](questionnaire_images/transmasc_measurements/transmasc_front_chest.png) | 📏 **Underbust circumference** 📌 <br> Circumference of your ribcage under your bust <br><br> **(this can be taken while wearing a binder or shirt if needed)** ![](questionnaire_images/transmasc_measurements/transmasc_underbust.png) | 📏 **Underbust circumference** (loose) 📌 <br> Circumference of your ribcage under your breasts. Loose enough that the measuring tape doesn't cut into your skin. <br><br> You may want to mark this with some string. ![](questionnaire_images/transfemme_measurements/transfemme_underbust.png) |
 | **Underbust circumference** <br> (recommended if you have notable chest volume (from fat, leftover breast tissue, and/or muscle) <br><br> Most of men's fashion doesn't use this but just in case someone needs it for their pattern drafting) <br><br> Measure under chest volume (ex. under pecs) ![](questionnaire_images/transmasc_measurements/transmasc_top_surgery_underbust.png) | **Bust circumference** (without binder) <br> The biggest circumference of your chest <br><br> (this can be taken while wearing a shirt or non-compressing bra, just no binder (including compressing sports bras) please) ![](questionnaire_images/transmasc_measurements/transmasc_bust_without_binder.png) | **Underbust circumference** (snug) <br> Same measurement as before: this time the tape should cut in a little, but feel as snug as you want a bra to feel. |
-| **Overbust circumference** <br> Circumference of your ribcage at armpit level. | **Bust circumference** (with binder)<br> The biggest circumference of your chest (squished edition) <br><br> (this can be taken while wearing either a binder or a compressing sports bra if you are small-chested enough for that to have a similar effect as a binder (usually up to a B or C cup)) ![](questionnaire_images/transmasc_measurements/transmasc_bust_with_binder.png) | **Underbust circumference** (tight) <br> Same measurement as the previous two, but now as tight as possible. |
-| **(Double incision or anchor) scar measurements** <br> We are asking for scar measurements in case anyone wants to design clothes that show them off using the measurements from this project! <br><br> (If you had keyhole/periareolar surgery or other surgery that didn't leave you with the long horizontal-ish scars under your pectoral area you can skip these and continue to the next page) <br><br> If your scars look similar to any of these shapes, please consider measuring them! <br>![](questionnaire_images/transmasc_measurements/transmasc_scars.png) | **Front bust** (with binder) <br> The front "half" of your bust measurement from side to side (to where your side seams will be).<br><br> (Please only fill this in if you also filled in the previous measurement.) ![](questionnaire_images/transmasc_measurements/transmasc_front_bust_with_binder.png) | **Strap length to underbust** (front) <br> From the middle of your shoulder to your underbust line along the outside of your breast. ![](questionnaire_images/transfemme_measurements/transfemme_shoulder_to_underbust_front.png) |
-| **Distance from clavicle to inner end of the scar** <br> From the centerpoint of your collarbones to the inner-most end of your scars. <br><br> If your scars meet in the middle just measure down to that middle point. ![](questionnaire_images/transmasc_measurements/scar_measurement_1.png) | **Overbust circumference** <br> Circumference of your ribcage above your bust. | **Strap length to underbust** (back) <br> From the middle of your shoulder to your underbust line in the back. ![](questionnaire_images/transfemme_measurements/transfemme_shoulder_to_underbust_back.png) |
-| **Distance between inner ends of your scars** <br> If your scars meet in the middle just put 0 here. ![](questionnaire_images/transmasc_measurements/scar_measurement_2.png) | | 📏 **Bust circumference** (standing) 📌 <br> The largest part of your chest, measured standing/sitting up straight. ![](questionnaire_images/transfemme_measurements/transfemme_bust.png) |
-| **Distance from clavicle to outer end of the scar** <br> From the centerpoint of your collarbones to the outer-most end of your scars. ![](questionnaire_images/transmasc_measurements/scar_measurement_3.png) | | **Front Bust** (standing) <br> The front "half" of your bust measurement from side to side (to where your side seams will be). ![](questionnaire_images/transfemme_measurements/transfemme_front_bust.png) |
-| **Distance between outer ends of your scars** ![](questionnaire_images/transmasc_measurements/scar_measurement_4.png) | | **Bust circumference** (bent over) <br> Circumference of the largest part of your chest, measured while bending over at a 90° angle. ![](questionnaire_images/transfemme_measurements/transfemme_bust_bending.png) |
-| **Distance from clavicle to the lowest/bending/middle point of the scar** <br> From the centerpoint of your collarbones to the relevant turning or middle point of your scars. <br><br>- If your scars dip below both their inner and outer end point in the middle, measure to their lowest point. <br>- If they bend at a certain point, measure to that point. <br>- If they are straight lines all the way across, use the middle point of the scar for this. ![](questionnaire_images/transmasc_measurements/scar_measurement_5.png) | | **Bust circumference** (lying down) <br> Circumference of the largest part of your chest, measured while lying down on your back. ![](questionnaire_images/transfemme_measurements/transfemme_bust_lying_down.png) |
-| **Distance between lowest/bending/middle points of your scars** <br> Same points you used for the previous measurement. ![](questionnaire_images/transmasc_measurements/scar_measurement_6.png) | | **Overbust circumference** <br> Circumference of your ribcage above your breasts. ![](questionnaire_images/transfemme_measurements/transfemme_overbust.png) |
+| **(Double incision or anchor) scar measurements** <br> We are asking for scar measurements in case anyone wants to design clothes that show them off using the measurements from this project! <br><br> (If you had keyhole/periareolar surgery or other surgery that didn't leave you with the long horizontal-ish scars under your pectoral area you can skip these and continue to the next page) <br><br> If your scars look similar to any of these shapes, please consider measuring them! <br>![](questionnaire_images/transmasc_measurements/transmasc_scars.png) | **Bust circumference** (with binder)<br> The biggest circumference of your chest (squished edition) <br><br> (this can be taken while wearing either a binder or a compressing sports bra if you are small-chested enough for that to have a similar effect as a binder (usually up to a B or C cup)) ![](questionnaire_images/transmasc_measurements/transmasc_bust_with_binder.png) | **Underbust circumference** (tight) <br> Same measurement as the previous two, but now as tight as possible. |
+| **Distance from clavicle to inner end of the scar** <br> From the centerpoint of your collarbones to the inner-most end of your scars. <br><br> If your scars meet in the middle just measure down to that middle point. ![](questionnaire_images/transmasc_measurements/scar_measurement_1.png) | **Front bust** (with binder) <br> The front "half" of your bust measurement from side to side (to where your side seams will be).<br><br> (Please only fill this in if you also filled in the previous measurement.) ![](questionnaire_images/transmasc_measurements/transmasc_front_bust_with_binder.png) | **Strap length to underbust** (front) <br> From the middle of your shoulder to your underbust line along the outside of your breast. ![](questionnaire_images/transfemme_measurements/transfemme_shoulder_to_underbust_front.png) |
+| **Distance between inner ends of your scars** <br> If your scars meet in the middle just put 0 here. ![](questionnaire_images/transmasc_measurements/scar_measurement_2.png) | |  **Strap length to underbust** (back) <br> From the middle of your shoulder to your underbust line in the back. ![](questionnaire_images/transfemme_measurements/transfemme_shoulder_to_underbust_back.png) |
+| **Distance from clavicle to outer end of the scar** <br> From the centerpoint of your collarbones to the outer-most end of your scars. ![](questionnaire_images/transmasc_measurements/scar_measurement_3.png) | | 📏 **Bust circumference** (standing) 📌 <br> The largest part of your chest, measured standing/sitting up straight. ![](questionnaire_images/transfemme_measurements/transfemme_bust.png) |
+| **Distance between outer ends of your scars** ![](questionnaire_images/transmasc_measurements/scar_measurement_4.png) | | **Front Bust** (standing) <br> The front "half" of your bust measurement from side to side (to where your side seams will be). ![](questionnaire_images/transfemme_measurements/transfemme_front_bust.png) |
+| **Distance from clavicle to the lowest/bending/middle point of the scar** <br> From the centerpoint of your collarbones to the relevant turning or middle point of your scars. <br><br>- If your scars dip below both their inner and outer end point in the middle, measure to their lowest point. <br>- If they bend at a certain point, measure to that point. <br>- If they are straight lines all the way across, use the middle point of the scar for this. ![](questionnaire_images/transmasc_measurements/scar_measurement_5.png) | | **Bust circumference** (bent over) <br> Circumference of the largest part of your chest, measured while bending over at a 90° angle. ![](questionnaire_images/transfemme_measurements/transfemme_bust_bending.png) |
+| **Distance between lowest/bending/middle points of your scars** <br> Same points you used for the previous measurement. ![](questionnaire_images/transmasc_measurements/scar_measurement_6.png) | | **Bust circumference** (lying down) <br> Circumference of the largest part of your chest, measured while lying down on your back. ![](questionnaire_images/transfemme_measurements/transfemme_bust_lying_down.png) |
+| | | **Overbust circumference** <br> Circumference of your ribcage above your breasts. ![](questionnaire_images/transfemme_measurements/transfemme_overbust.png) |
 | | | **Clavicle to overbust** ![](questionnaire_images/transfemme_measurements/transfemme_clavicle_to_overbust.png) |
 | | | **Clavicle to nipple/apex** ![](questionnaire_images/transfemme_measurements/transfemme_clavicle_to_nip.png) |
 | | | **Top cup** <br> From nipple/apex to upper end of breast. ![](questionnaire_images/transfemme_measurements/transfemme_top_cup.png) |
@@ -178,6 +178,10 @@ Same measurement but in the back.
 
 ![](questionnaire_images/coed_measurements/shoulder_width.png)
 
+### **Clavicle to shoulder point distance**
+
+![](questionnaire_images/coed_measurements/clavicle_to_shoulder_point.png)
+
 ### 📏 **Natural waist circumference** 📌
 Your natural waist is located somewhere between your ribcage and hip bone. <br><br> For some people the natural waist is the smallest part of their torso which forms a more-or-less pronounced indent/"hourglass" shape. <br> For anyone else: see where your elbow creases, your torso bends, or your back curves in. <br><br> Once you have found your natural waist, you may want to mark it by tying some string around it or similar as we will need it again in a minute for other measurements. 
 
@@ -228,6 +232,16 @@ From the middle of your shoulder down to your natural waist. <br><br> Please mea
 
 ![](questionnaire_images/transfemme_measurements/transfemme_underbust_to_nat_waist.png)
 
+### **Shoulder to natural waist** (diagonal, front)
+From your shoulder point (from earlier) to the front middle of your natural waist. <br><br> Where relevant please measure this across nipple/bust point. 
+
+![](questionnaire_images/coed_measurements/diagonal_shoulder_to_nat_waist.png)
+
+### **Shoulder to natural waist** (diagonal, back)
+Same measurement in the back. 
+
+![](questionnaire_images/coed_measurements/diagonal_shoulder_to_nat_waist_back.png)
+
 ### **Distance from nape of the neck to natural waist** (back)
 Follow your back's shape. 
 
@@ -237,6 +251,16 @@ Follow your back's shape.
 From the middle of your shoulder down. Follow your back's shape. 
 
 ![](questionnaire_images/coed_measurements/shoulder_to_nat_waist_back.png)
+
+### **Nape of the neck to end of ribcage/sternum**
+(recommended for transmascs <br><br> These next few measurements are used for drafting waistcoats and suit jackets.) <br><br> From the middle back of your neck to the middle bottom of your ribcage. <br><br> If you put your ruler on your chest earlier to make the bridge, please do this here as well. 
+
+![](questionnaire_images/transmasc_measurements/vest_to_sternum.png)
+
+### **End of ribcage/sternum to natural waist**
+(recommended for transmascs) <br><br> From the previous measurement's end-point straight down to your natural waist. 
+
+![](questionnaire_images/transmasc_measurements/vest_sternum_to_nat_waist.png)
 
 ### **Nape of the neck to front natural waist**
 (recommended for transmascs) <br><br> From the middle back of your neck to the middle of your natural waist. <br><br> If you put your ruler on your chest earlier to make the bridge, please do this here as well. 
@@ -392,8 +416,8 @@ Ex. I would consider myself short compared to cis men but am very much average h
 
 ### **How well did standard sizing (in your birth sex's aisle) fit you pre-transition (in terms of physical body fit, not style/gender expression)?** 📌
 ⚪ Very well, I could easily find clothes off-the-rack that fit me in most shops
-<br>⚪ Somewhat well, I could usually find clothes off-the-rack, but experienced certain fit issues (ex. wrong length, ex. wrong circumference, etc)
-<br>⚪ Poorly, I couldn't usually find properly fitting clothes off-the-rack
+<br>⚪ Somewhat well, I could find clothes off-the-rack, but experienced certain fit issues (ex. wrong length, ex. wrong circumference, etc)
+<br>⚪ Poorly, I would get clothes off-the-rack, but they never fit properly
 <br>⚪ Very poorly, I have never had properly fitting clothes/I needed custom tailoring to have any clothes that fit correctly
 <br>⚪ Not applicable (ex. I didn't shop in birth sex aisle, I only wore homemade clothes, etc)
 
