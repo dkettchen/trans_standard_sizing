@@ -8,8 +8,8 @@ charts_folder = f"{file_folder}/charts"
 gen_pop_folder = f"{file_folder}/gen_pop_data"
 clean_gen_pop_folder = f"{gen_pop_folder}_clean"
 
-source_raw_file = "responses_19_october_2026.csv" # latest download -> not final data yet!
-"""raw response data file as downloaded from google forms/sheets"""
+source_raw_file = "raw_responses_2026.csv" # complete 2026 data
+"""file name of raw response data file as downloaded from google forms/sheets"""
 
 response_file = f"{file_folder}/{source_raw_file}"
 clean_columns_file = f"{full_file_folder}/raw_responses_cleaned_columns.csv"
