@@ -1,23 +1,25 @@
 smallest,count,%,study,year,gender
-waist,46,83.64,TSS,2026,transmasc - top surgery
-chest,8,14.55,TSS,2026,transmasc - top surgery
-chest & waist,1,1.82,TSS,2026,transmasc - top surgery
-waist,15,88.24,TSS,2026,transmasc - no top surgery
-chest,1,5.88,TSS,2026,transmasc - no top surgery
-waist & hip,1,5.88,TSS,2026,transmasc - no top surgery
-waist,21,100.0,TSS,2026,transfemme - progesterone only
+waist,50,83.33,TSS,2026,transmasc - top surgery
+chest,9,15.0,TSS,2026,transmasc - top surgery
+chest & waist,1,1.67,TSS,2026,transmasc - top surgery
+waist,16,88.9,TSS,2026,transmasc - no top surgery
+chest,1,5.56,TSS,2026,transmasc - no top surgery
+waist & hip,1,5.56,TSS,2026,transmasc - no top surgery
+waist,21,95.46,TSS,2026,transfemme - progesterone only
+chest,1,4.55,TSS,2026,transfemme - progesterone only
 waist,2,100.0,TSS,2026,transfemme - progesterone and breast augmentation
-waist,23,100.0,TSS,2026,transfemme - progesterone
-waist,22,88.0,TSS,2026,transfemme - no progesterone or breast augmentation
-chest,1,4.0,TSS,2026,transfemme - no progesterone or breast augmentation
-chest & waist,1,4.0,TSS,2026,transfemme - no progesterone or breast augmentation
-waist & hip,1,4.0,TSS,2026,transfemme - no progesterone or breast augmentation
+waist,23,95.84,TSS,2026,transfemme - progesterone
+chest,1,4.17,TSS,2026,transfemme - progesterone
+waist,23,88.46,TSS,2026,transfemme - no progesterone or breast augmentation
+chest,1,3.85,TSS,2026,transfemme - no progesterone or breast augmentation
+chest & waist,1,3.85,TSS,2026,transfemme - no progesterone or breast augmentation
+waist & hip,1,3.85,TSS,2026,transfemme - no progesterone or breast augmentation
 waist,4,100.0,TSS,2026,transfemme - breast augmentation only
 waist,6,100.0,TSS,2026,transfemme - breast augmentation
-waist,49,94.23,TSS,2026,transfemme
-chest,1,1.92,TSS,2026,transfemme
-chest & waist,1,1.92,TSS,2026,transfemme
-waist & hip,1,1.92,TSS,2026,transfemme
+waist,50,92.59,TSS,2026,transfemme
+chest,2,3.7,TSS,2026,transfemme
+chest & waist,1,1.85,TSS,2026,transfemme
+waist & hip,1,1.85,TSS,2026,transfemme
 waist,1087,96.53,CAESAR,2002,male
 chest,20,1.77,CAESAR,2002,male
 hip,19,1.69,CAESAR,2002,male
